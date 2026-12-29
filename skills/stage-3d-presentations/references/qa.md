@@ -1,0 +1,8 @@
+# Rehearsal and verification
+
+1. Check totals and units against supplied evidence. Confirm speaker names and labels. Check the intent and exact destination of every action. Do not submit forms during testing.
+2. Open the generated file offline in a modern browser. For repeatable screenshots add `?proof=1` to the file URL. Wait for `window.__ready`. Call `window.stage3D.go(0)` with the index of each cue and finish browser animations for stills. Inspect `stage3D.state()`. A true low flag means WebGL is unavailable or disabled, so a text fallback does not verify 3D.
+3. Inspect a 16:9 viewport and a 4:3 projector. Check contrast, long strings, crop, chart labels, headline wrapping, clipping during transitions and the position of the pointer. Run the live presentation without the proof parameter. Test reduced motion, reveal timing, a rapid backtrack, switching tabs and reopening from disk.
+4. Use Space, left arrow, mouse, swipe, G and H. Verify each reachable choice, shared conclusion, + and − at both limits, R, A, P, B and L. Include time for audience silence. Validate both the active canvas and the lightweight view. N shows notes to the whole audience. P opens a separate window.
+5. Rehearse on the target hardware. Use L if rendering falls behind. The basic fallback uses images, chart bars or type. On a graphics-capable machine, use the optional poster capture procedure in the release tools when a full static illustration is needed on weaker hardware.
+6. Ensure a portable export has no remote media calls, local file paths, access tokens or private material. Verify the exact saved HTML file again after the final build. Report checks actually run.

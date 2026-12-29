@@ -1,0 +1,255 @@
+[
+  {
+    "id": "precision-launch",
+    "name": "Precision Launch",
+    "tags": [
+      "luxury launch",
+      "mechanical watch",
+      "horology",
+      "product photography",
+      "macro",
+      "craftsmanship",
+      "industrial finish",
+      "bezel",
+      "mechanical movement",
+      "premium product",
+      "craft"
+    ],
+    "fit": "Open a premium product story on a single detail the audience can see, such as the finish, tolerances, or motion of a mechanical part.",
+    "avoid": "Choose a broader object for a portfolio overview or a launch centered on software features.",
+    "story": "Let the dial turn into view, point to the visible balance wheel as the evidence of craft, then advance to the specific design decision it illustrates.",
+    "camera": "Allow the tilted opening angle to settle into a readable three-quarter portrait before cueing the next cut.",
+    "palette": [
+      "#122320",
+      "#f8eddb",
+      "#edbd77",
+      "#a7c3b7",
+      "#668980"
+    ],
+    "layout": "poster",
+    "typography": "editorial",
+    "example": "Precision you can see"
+  },
+  {
+    "id": "exploded-lens",
+    "name": "Exploded Lens",
+    "tags": [
+      "exploded view",
+      "optical assembly",
+      "lens barrel",
+      "aperture",
+      "engineering",
+      "manufacturing",
+      "assembly sequence",
+      "mechanical design",
+      "modularity",
+      "component architecture",
+      "tolerances"
+    ],
+    "fit": "Use the part separation to explain the order, interfaces, or dependencies in a physical assembly.",
+    "avoid": "Choose a topology diagram when the audience needs to trace a branching process or compare numerical performance.",
+    "story": "Start on the closed barrel, describe the function of each exposed layer in order, then follow with the integration or test cue.",
+    "camera": "Hold a diagonal three-quarter axis so the stacked elements, open aperture, and guide lines read together.",
+    "palette": [
+      "#ecf1f4",
+      "#102642",
+      "#1549bd",
+      "#36496a",
+      "#879aad"
+    ],
+    "layout": "right",
+    "typography": "mono",
+    "example": "Every layer has a job"
+  },
+  {
+    "id": "device-demo",
+    "name": "Device Demo",
+    "tags": [
+      "laptop",
+      "interface",
+      "dashboard",
+      "prototype",
+      "product demo",
+      "software launch",
+      "onboarding",
+      "workflow",
+      "desktop app",
+      "digital product",
+      "analytics interface"
+    ],
+    "fit": "Introduce a desktop workflow or feature with a device opening onto a recognizable application window.",
+    "avoid": "Use the actual interface when the audience must read controls, values, or screenshots.",
+    "story": "Let the laptop open, name the user task as the display comes into view, then advance to the workflow or annotated screen.",
+    "camera": "Keep the screen close to frontal while the elevated angle exposes the keyboard and hinge.",
+    "palette": [
+      "#eff1fb",
+      "#101836",
+      "#353bcb",
+      "#3f4561",
+      "#a1a6b9"
+    ],
+    "layout": "left",
+    "typography": "grotesk",
+    "example": "A clearer place to work"
+  },
+  {
+    "id": "material-study",
+    "name": "Material Study",
+    "tags": [
+      "lighting design",
+      "industrial design",
+      "furniture",
+      "luminaire",
+      "brass",
+      "surface finish",
+      "material palette",
+      "craftsmanship",
+      "interior design",
+      "design review",
+      "lighting prototype",
+      "product photography"
+    ],
+    "fit": "Use the luminaire to present a material concept through its finish, joints, and response to light.",
+    "avoid": "Use measured samples for exact color matching, photometry, or procurement specifications.",
+    "story": "Give the warm diffuser time to light up, tie the visible finish to a design choice, then cut to the material sample or treatment.",
+    "camera": "Keep the shallow orbit and near-front angle so the cantilever, fluted shade, and stacked base stay distinct.",
+    "palette": [
+      "#f5eee0",
+      "#38220d",
+      "#8c3d13",
+      "#624a38",
+      "#c19653"
+    ],
+    "layout": "center",
+    "typography": "editorial",
+    "example": "Light reveals the finish"
+  },
+  {
+    "id": "retail-counter",
+    "name": "Retail Counter",
+    "tags": [
+      "retail",
+      "point of sale",
+      "merchandising",
+      "checkout",
+      "payment terminal",
+      "store design",
+      "packaging",
+      "shop floor",
+      "store operations",
+      "retail experience",
+      "receipt printer",
+      "commerce"
+    ],
+    "fit": "Frame a checkout, packaging, or store operations cue around the connection between the product shelf and transaction.",
+    "avoid": "Choose a journey diagram for storewide circulation or a chart for sales volume.",
+    "story": "Start with the assortment, follow the eye to the terminal as the receipt prints, then introduce the next customer touchpoint.",
+    "camera": "Use a lifted three-quarter view so the countertop devices and layered product display remain visible.",
+    "palette": [
+      "#282f2e",
+      "#fcf0d9",
+      "#a7e0c0",
+      "#efa487",
+      "#b9815d"
+    ],
+    "layout": "left",
+    "typography": "display",
+    "example": "The last step shapes the visit"
+  },
+  {
+    "id": "cloud-rack",
+    "name": "Cloud Rack",
+    "tags": [
+      "server rack",
+      "data center",
+      "infrastructure",
+      "cloud operations",
+      "observability",
+      "rackmount",
+      "hardware",
+      "platform engineering",
+      "network cables",
+      "maintenance",
+      "capacity planning",
+      "deployment"
+    ],
+    "fit": "Ground an infrastructure or maintenance story in a physical rack with patch connections, status lights, and a serviceable tray.",
+    "avoid": "Use a network diagram when the audience needs to follow routing, ownership, or regional dependencies.",
+    "story": "Reveal the service tray as you introduce the operational task, then hand off to the deployment, maintenance, or monitoring cue.",
+    "camera": "Keep enough side angle to read the departing tray and routed patch cables while the front indicators remain visible.",
+    "palette": [
+      "#111c29",
+      "#e6f3f9",
+      "#6ce8d2",
+      "#bacceb",
+      "#869fb5"
+    ],
+    "layout": "right",
+    "typography": "mono",
+    "example": "Designed for the service window"
+  },
+  {
+    "id": "orbital-lab",
+    "name": "Orbital Lab",
+    "tags": [
+      "satellite",
+      "orbital mechanics",
+      "aerospace",
+      "space science",
+      "earth observation",
+      "remote sensing",
+      "solar arrays",
+      "mission design",
+      "telemetry",
+      "planet",
+      "instrumentation",
+      "ground track"
+    ],
+    "fit": "Introduce a satellite mission, instrument, or observation story with the spacecraft and planet visible in one frame.",
+    "avoid": "Use a calibrated visualization for actual trajectories, coverage, or instrument dimensions.",
+    "story": "Let the arrays settle and trace the orbital relationship before advancing to the instrument, pass, or data cue.",
+    "camera": "Hold the gold spacecraft forward of the planet and preserve the diagonal from the orbit ring to the solar wings.",
+    "palette": [
+      "#11182f",
+      "#edf4ff",
+      "#e9be77",
+      "#acc8f8",
+      "#8c9dbf"
+    ],
+    "layout": "poster",
+    "typography": "display",
+    "example": "A wider view from orbit"
+  },
+  {
+    "id": "field-kit",
+    "name": "Field Kit",
+    "tags": [
+      "equipment case",
+      "field operations",
+      "portable tools",
+      "rugged hardware",
+      "inspection",
+      "service technician",
+      "toolkit",
+      "readiness",
+      "field deployment",
+      "logistics",
+      "protective case",
+      "crew training"
+    ],
+    "fit": "Introduce field readiness or a deployment checklist with an open fitted case and individually recognizable tools.",
+    "avoid": "Use the actual inventory or specification when tool compatibility, packing dimensions, or equipment certification matters.",
+    "story": "Open on the fitted case, call out the tools that match the task, then advance to the sequence of work in the field.",
+    "camera": "Use the high front angle to show the latches and handle alongside the interior tray and raised lid.",
+    "palette": [
+      "#232b25",
+      "#f7f1db",
+      "#f3c46a",
+      "#b9d8ab",
+      "#a7ad99"
+    ],
+    "layout": "right",
+    "typography": "grotesk",
+    "example": "Ready for work in the field"
+  }
+]

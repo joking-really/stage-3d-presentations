@@ -1,0 +1,262 @@
+[
+  {
+    "id": "data-columns",
+    "name": "Ledger Plinth",
+    "tags": [
+      "bar chart",
+      "column chart",
+      "category comparison",
+      "signed values",
+      "zero baseline",
+      "profit and loss",
+      "variance",
+      "benchmark",
+      "distribution",
+      "performance",
+      "financial results",
+      "operating metrics"
+    ],
+    "fit": "Use for one to eight categories on a common signed scale when the audience needs to compare magnitudes.",
+    "avoid": "Avoid for cumulative change or ordered samples whose sequence carries the argument.",
+    "story": "Introduce the comparison from a shared zero line and follow with the decision prompted by the largest gap.",
+    "camera": "Keep the value plane frontal, let the columns extend from zero, then cut to the decision cue.",
+    "palette": [
+      "#eaf4fa",
+      "#132841",
+      "#045b9c",
+      "#3d4f64",
+      "#648099"
+    ],
+    "layout": "right",
+    "typography": "mono",
+    "example": "The gaps are in the middle"
+  },
+  {
+    "id": "trend-ribbon",
+    "name": "Time Trace",
+    "tags": [
+      "time series",
+      "trend line",
+      "line chart",
+      "ordered samples",
+      "longitudinal",
+      "growth",
+      "decline",
+      "inflection",
+      "momentum",
+      "monthly results",
+      "trajectory",
+      "zero reference"
+    ],
+    "fit": "Use for one to eight evenly spaced observations when direction and changes of slope matter.",
+    "avoid": "Avoid for irregular time intervals or when a single ranked comparison is the point.",
+    "story": "Give the audience time to follow the samples in order before moving into the cause of a change.",
+    "camera": "Keep numerical samples frontal and reserve a slow yaw for the decorative ribbon before cutting to the source of the trend.",
+    "palette": [
+      "#210E1B",
+      "#FFEFF9",
+      "#FF88BD",
+      "#FFC579",
+      "#994C72"
+    ],
+    "layout": "right",
+    "typography": "mono",
+    "example": "Watch the slope change"
+  },
+  {
+    "id": "network-atlas",
+    "name": "Relay Constellation",
+    "tags": [
+      "distributed architecture",
+      "network topology",
+      "network graph",
+      "node links",
+      "wireless",
+      "routing",
+      "data centers",
+      "infrastructure",
+      "edge computing",
+      "systems map",
+      "dependencies",
+      "relay"
+    ],
+    "fit": "Use for a conceptual introduction to connected devices, distributed systems, or a federated organization.",
+    "avoid": "Avoid when the audience must identify named nodes, read a dependency graph, or verify a precise topology.",
+    "story": "Use the moving pulses to convey repeated exchanges and follow with a closer look at the connection that matters.",
+    "camera": "Hold the low orbit long enough to see a pulse cross a link, then cut to the focal service or endpoint.",
+    "palette": [
+      "#0D1423",
+      "#F4F5FF",
+      "#F69E66",
+      "#B3C4F5",
+      "#626D9E"
+    ],
+    "layout": "left",
+    "typography": "grotesk",
+    "example": "Every link carries a dependency"
+  },
+  {
+    "id": "logistics-port",
+    "name": "Quayside Transfer",
+    "tags": [
+      "port",
+      "shipping",
+      "logistics",
+      "intermodal",
+      "container ship",
+      "crane",
+      "freight",
+      "supply chain",
+      "import",
+      "export",
+      "cargo",
+      "transfer",
+      "dock"
+    ],
+    "fit": "Use for a change in custody, an intermodal handoff, or a presentation about trade and port capacity.",
+    "avoid": "Avoid when the actual vessel, port geometry, tonnage, or container count is evidence for the claim.",
+    "story": "Hold the suspended cargo through the handoff and use the next cue to name who owns the transfer.",
+    "camera": "Open at quay level with the spreader and bow visible, then hold for trolley travel before cutting to the next handoff.",
+    "palette": [
+      "#0C2028",
+      "#F7ECDD",
+      "#FFAF55",
+      "#83D9CE",
+      "#4E8293"
+    ],
+    "layout": "poster",
+    "typography": "grotesk",
+    "example": "The handoff happens at the quay"
+  },
+  {
+    "id": "city-block",
+    "name": "District Model",
+    "tags": [
+      "urban planning",
+      "city block",
+      "mixed use",
+      "zoning",
+      "real estate",
+      "public space",
+      "streetscape",
+      "mobility",
+      "housing",
+      "transit",
+      "placemaking",
+      "neighborhood",
+      "municipal"
+    ],
+    "fit": "Use when the interaction of a street network, a built edge, and open space helps explain a planning decision.",
+    "avoid": "Avoid for a site that needs to be geographically accurate or a plan with measured setbacks and boundaries.",
+    "story": "Orient the audience around the central crossing and follow with the parcel, route, or public space that will change.",
+    "camera": "Start from the elevated corner to expose all four plots, then cut in on the area affected by the proposal.",
+    "palette": [
+      "#f4f3e8",
+      "#193427",
+      "#155c44",
+      "#415a4d",
+      "#719e88"
+    ],
+    "layout": "left",
+    "typography": "editorial",
+    "example": "Plan at the scale of a block"
+  },
+  {
+    "id": "floor-cutaway",
+    "name": "Open Section",
+    "tags": [
+      "architecture",
+      "interior",
+      "floor plan",
+      "cutaway",
+      "section",
+      "housing",
+      "apartment",
+      "space planning",
+      "furniture",
+      "residential",
+      "circulation",
+      "building model"
+    ],
+    "fit": "Use for an architectural concept that depends on the relationship between rooms, partitions, and everyday use.",
+    "avoid": "Avoid for construction details or a client layout that needs to match a measured drawing.",
+    "story": "Let the audience locate the living and private areas before moving to the room or interface under discussion.",
+    "camera": "Keep the open edge in front and transition to the next cue once the interior circulation reads clearly.",
+    "palette": [
+      "#201918",
+      "#FAEBDD",
+      "#EBA07D",
+      "#ABC3AD",
+      "#788481"
+    ],
+    "layout": "right",
+    "typography": "editorial",
+    "example": "A home shaped around daily routines"
+  },
+  {
+    "id": "process-line",
+    "name": "Workcell Sequence",
+    "tags": [
+      "manufacturing",
+      "factory",
+      "conveyor",
+      "production line",
+      "automation",
+      "assembly",
+      "workcell",
+      "quality assurance",
+      "operations",
+      "industrial design",
+      "throughput",
+      "lean manufacturing",
+      "inspection"
+    ],
+    "fit": "Use when work advances through a repeatable physical sequence with an identifiable transfer or inspection point.",
+    "avoid": "Avoid for branched workflows or a claim about capacity that requires measured throughput.",
+    "story": "Follow one carrier through successive stations and finish on the handoff that changes the process outcome.",
+    "camera": "Keep the conveyor path readable from end to end while the tool heads cycle, then cut to the station needing attention.",
+    "palette": [
+      "#1D1724",
+      "#EEE9F3",
+      "#FFB95F",
+      "#B3BFFC",
+      "#696884"
+    ],
+    "layout": "poster",
+    "typography": "grotesk",
+    "example": "Follow one part through the line"
+  },
+  {
+    "id": "energy-grid",
+    "name": "Renewable Field",
+    "tags": [
+      "wind energy",
+      "wind farm",
+      "turbine",
+      "solar array",
+      "photovoltaic",
+      "renewables",
+      "energy transition",
+      "clean energy",
+      "power generation",
+      "infrastructure",
+      "distributed generation",
+      "utility",
+      "land use"
+    ],
+    "fit": "Use to introduce renewable generation, illustrate a mixed technology site, or frame the project footprint.",
+    "avoid": "Avoid as evidence for a specific farm layout, turbine count, energy yield, or dispatch behavior.",
+    "story": "Show wind and solar within one landscape and follow with the generation, grid, or siting question the deck will answer.",
+    "camera": "Let the rotor silhouettes turn across the sky before lowering attention toward the panel rows and cutting to the next cue.",
+    "palette": [
+      "#eaf2e8",
+      "#133331",
+      "#035f51",
+      "#405c57",
+      "#83a399"
+    ],
+    "layout": "left",
+    "typography": "grotesk",
+    "example": "Wind and solar share the site"
+  }
+]

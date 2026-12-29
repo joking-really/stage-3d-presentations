@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.py[cod]
+*.html
+posters/
+.env
+.env.*
+!skills/stage-3d-presentations/assets/page.html
+!examples/Stage-3D-Gallery.html
+!examples/Stage-Open-Lab.html

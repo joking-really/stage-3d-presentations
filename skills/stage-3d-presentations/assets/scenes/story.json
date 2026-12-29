@@ -1,0 +1,253 @@
+[
+  {
+    "id": "gallery-walk",
+    "name": "Suspended Gallery",
+    "tags": [
+      "museum",
+      "gallery walk",
+      "exhibit",
+      "portrait",
+      "mentor",
+      "artist",
+      "curation",
+      "showcase",
+      "suspended passes",
+      "photography",
+      "work samples"
+    ],
+    "fit": "Use the hanging panels to introduce a featured person, a collection, or an exhibit visitors are about to explore.",
+    "avoid": "Choose a simpler portrait layout when a headshot or artwork needs to remain large enough to inspect across the room.",
+    "story": "Open on the three suspended exhibits, let the center panel settle, and cut to the full portrait or work sample as you introduce it.",
+    "camera": "Keep the close three-quarter view that shows the suspension cables and the different panel depths.",
+    "palette": [
+      "#f3f2eb",
+      "#0e1c37",
+      "#1647dd",
+      "#364258",
+      "#81909b"
+    ],
+    "layout": "right",
+    "typography": "editorial",
+    "example": "Meet the people behind the work"
+  },
+  {
+    "id": "crossroads",
+    "name": "Three Doors",
+    "tags": [
+      "branching",
+      "decision",
+      "tradeoff",
+      "doors",
+      "crossroads",
+      "audience choice",
+      "scenario",
+      "fork",
+      "roleplay",
+      "alternatives",
+      "training"
+    ],
+    "fit": "Use the three unmarked doors when the group needs to choose among distinct scenarios or next steps.",
+    "avoid": "Use a comparison slide when the audience needs to compare detailed tradeoffs before choosing.",
+    "story": "Introduce the options in the slide copy as the door leaves ease open, then cut to the chosen scenario.",
+    "camera": "Keep all three doorways equally visible from the shallow stage view so perspective does not imply a preferred choice.",
+    "palette": [
+      "#1e1427",
+      "#fff3e2",
+      "#ffc487",
+      "#d1b2df",
+      "#86637f"
+    ],
+    "layout": "right",
+    "typography": "grotesk",
+    "example": "Which door would you open?"
+  },
+  {
+    "id": "stopwatch",
+    "name": "Mechanical Stopwatch",
+    "tags": [
+      "stopwatch",
+      "timer",
+      "timed challenge",
+      "countdown",
+      "time pressure",
+      "speed",
+      "workshop",
+      "exercise",
+      "practice",
+      "competition",
+      "audience participation"
+    ],
+    "fit": "Use the stopwatch to open a quick exercise, a time-boxed discussion, or a live demonstration.",
+    "avoid": "Use a dedicated countdown display when participants need an exact synchronized reading.",
+    "story": "Let the hand start sweeping as you announce the time limit, then cut to the exercise instructions.",
+    "camera": "Frame the watch in a slight three-quarter close-up so the brushed bezel and the moving hand stay legible together.",
+    "palette": [
+      "#11202b",
+      "#f3f5ef",
+      "#ff895c",
+      "#aacee1",
+      "#627e88"
+    ],
+    "layout": "poster",
+    "typography": "mono",
+    "example": "Make a choice in nine seconds"
+  },
+  {
+    "id": "paper-trail",
+    "name": "The Case File",
+    "tags": [
+      "case study",
+      "evidence",
+      "case file",
+      "documentary",
+      "investigation",
+      "reporting",
+      "research",
+      "editorial",
+      "archive",
+      "paper trail",
+      "materials"
+    ],
+    "fit": "Use the layered dossier to open a case study, establish a paper trail, or introduce somebody’s working documents.",
+    "avoid": "Use an enlarged scan for primary material that the audience needs to read.",
+    "story": "Let the top sheet slide into view, then reveal the relevant excerpt on the next slide as you explain what changed.",
+    "camera": "Keep the dossier at a shallow diagonal and retain a clear view of the tabs, page corners, and wire clip.",
+    "palette": [
+      "#f5eedc",
+      "#302215",
+      "#994222",
+      "#62513c",
+      "#917968"
+    ],
+    "layout": "left",
+    "typography": "editorial",
+    "example": "Follow the evidence"
+  },
+  {
+    "id": "theatre-seat",
+    "name": "After the House Lights",
+    "tags": [
+      "theatre",
+      "cinema",
+      "performance",
+      "upholstery",
+      "rehearsal",
+      "training",
+      "live event",
+      "watching",
+      "workshop",
+      "premiere",
+      "audience",
+      "screening"
+    ],
+    "fit": "Use the opening theatre seat to welcome an audience, start a role-play, or introduce a screening or performance segment.",
+    "avoid": "Use a venue diagram when the slide needs to communicate seating, exits, or event logistics.",
+    "story": "Let the center cushion lower as the audience settles, then cut to the first line or visual of the performance.",
+    "camera": "Frame the center seat from slightly above to keep its cushions, armrests, and the dim rows behind it visible.",
+    "palette": [
+      "#f5eee8",
+      "#25121d",
+      "#b32247",
+      "#5a3542",
+      "#96798a"
+    ],
+    "layout": "right",
+    "typography": "editorial",
+    "example": "Take your seat"
+  },
+  {
+    "id": "midnight-orbit",
+    "name": "Midnight Orbit",
+    "tags": [
+      "orbit",
+      "space",
+      "vision",
+      "ambition",
+      "future",
+      "strategy",
+      "systems",
+      "momentum",
+      "concentric",
+      "exploration",
+      "celestial",
+      "horizon"
+    ],
+    "fit": "Use the orbiting assembly for an ambition, a long-range perspective, or the idea that several efforts share a center.",
+    "avoid": "Choose a real diagram when relative scale, timing, or dependency is a factual claim.",
+    "story": "Let the satellite paths settle around a common center, then cut to the first concrete milestone.",
+    "camera": "Use a still shallow three-quarter view so the crossing arcs give a clear sense of depth.",
+    "palette": [
+      "#0e162d",
+      "#f2f0ff",
+      "#ffc57e",
+      "#b6bfff",
+      "#575ea3"
+    ],
+    "layout": "right",
+    "typography": "display",
+    "example": "How far can this take us?"
+  },
+  {
+    "id": "kinetic-type",
+    "name": "Flip-Type Poster",
+    "tags": [
+      "kinetic type",
+      "large type",
+      "poster",
+      "signage",
+      "print",
+      "metric",
+      "headline",
+      "typography",
+      "split flap",
+      "reveal",
+      "graphic design",
+      "key message"
+    ],
+    "fit": "Use a short metric or headline when a single statement deserves the ceremony of a flip-board reveal.",
+    "avoid": "Keep long headlines and detailed figures in live slide copy where every character stays legible.",
+    "story": "Hold for the letters to settle, then cut from the finished sign to the evidence or story behind it.",
+    "camera": "Keep the sign nearly front facing so the letterforms read instantly and the beveled tile edges remain visible.",
+    "palette": [
+      "#192125",
+      "#faf4df",
+      "#f6cd58",
+      "#dfd7ac",
+      "#6c7978"
+    ],
+    "layout": "poster",
+    "typography": "display",
+    "example": "GO"
+  },
+  {
+    "id": "origami-flight",
+    "name": "Paper Flight",
+    "tags": [
+      "origami",
+      "paper plane",
+      "growth",
+      "trajectory",
+      "takeoff",
+      "motion",
+      "launch",
+      "learning",
+      "iteration",
+      "transformation",
+      "folds"
+    ],
+    "fit": "Use the folded paper plane for a small start, an experiment gaining momentum, or the launch of a new idea.",
+    "avoid": "Use a data view when the presentation needs to show a measured trajectory or forecast.",
+    "story": "Let the plane bank and climb as you describe the first move, then cut to the action the audience can take today.",
+    "camera": "Keep enough space around the nose and trail to let the audience read the direction of flight.",
+    "palette": [
+      "#dceff0",
+      "#0a3338",
+      "#045b5f",
+      "#365256",
+      "#82aaa8"
+    ],
+    "layout": "left",
+    "typography": "editorial",
+    "example": "Small ideas can travel far"
+  }
+]

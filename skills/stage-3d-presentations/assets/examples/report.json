@@ -1,0 +1,13 @@
+{
+  "title":"Where did the delay move?",
+  "brand":"Harbour study",
+  "audience":"Operations managers",
+  "brief":"An illustrative port logistics briefing, monthly throughput and signed differences to plan.",
+  "style":"logistics-port",
+  "slides":[
+    {"kicker":"Fictional case","title":"A queue at the *quay.*","body":"Shipments are moving again. Is the terminal back on plan?","seconds":11,"notes":"These are fictional numbers for an operations exercise."},
+    {"title":"The queue *shrank.*","kicker":"Waiting containers · sample","style":"trend-ribbon","labels":["January","February","March","April"],"values":[94,106,62,35],"unit":"boxes","seconds":15,"notes":"Read the change from February to April. This is a month-end count, not throughput."},
+    {"title":"One shift *missed plan.*","style":"data-columns","kicker":"Departures minus plan","labels":["Morning","Afternoon","Night"],"values":[8,0,-12],"unit":"loads","seconds":15,"notes":"A negative number is a shortfall. The three shifts add up to four loads below plan."},
+    {"title":"Watch the next *handoff.*","body":"Log every incomplete transfer on the night shift for one week. Assign a dispatcher to review the log.","seconds":14,"notes":"Do not infer a cause from the two charts. Ask for a test."}
+  ]
+}
