@@ -261,10 +261,13 @@
       cyl(pusher, .139, .157, .027, caseMetal, 0, .211, 0, 26);
     }
 
+    if (ctx.slide.timer && (matchMedia('(prefers-reduced-motion: reduce)').matches ||
+        new URLSearchParams(location.search).has('proof'))) sweep.visible = false;
     return (t, u) => {
       watch.rotation.set(.17 - .07 * u, -.42 + .24 * u + .065 * Math.sin(t * .39), -.15 + .055 * u);
       watch.position.y = -.13 + .045 * Math.sin(t * .85);
-      sweep.rotation.z = -t * Math.PI / 30;
+      const duration = ctx.slide.timer || 60;
+      sweep.rotation.z = -Math.min(t, duration) * 2 * Math.PI / duration;
       smallHand.rotation.z = -.82 - t * Math.PI / 1800;
       crown.position.y = 1.671 - (1 - u) * .058;
     };

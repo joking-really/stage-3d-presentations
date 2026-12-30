@@ -15,7 +15,7 @@ A = ROOT / "assets"
 SCENES = A / "scenes"
 FIELDS = ['bg', 'fg', 'accent', 'soft', 'metal']
 LAYOUT = {'right', 'left', 'poster', 'center'}
-SCHEMA = {'id','title','body','metric','kicker','notes','source','seconds','timer','style','layout','values','labels','image','alt','link','choices','next','model','unit','palette','lang','variant'}
+SCHEMA = {'id','title','body','metric','kicker','notes','source','seconds','timer','style','layout','values','labels','image','alt','link','choices','next','model','unit','palette','lang','variant','audio','captions','backdrop'}
 GENERIC = set('the and with from into how why one what new for pitch deck animation animated slides presentation design html visual visuals slide about company brand data product project audience team business people make create interactive show professional style student students explain'.split())
 SIGNALS = {
  'precision-launch':'watch watches showroom watchmaking wristwatch precision luxury timepiece craftsmanship',
@@ -132,19 +132,21 @@ def picture(name,base):
 
 def prepare(data,base,styles,override=None):
     need(isinstance(data,dict),'Provide a JSON object')
-    need(set(data)<={'title','brief','audience','goal','style','slides','lang','palette','brand'},'Unknown deck fields. Check references/format.md')
+    need(set(data)<={'title','brief','audience','goal','style','slides','lang','palette','brand','cinema'},'Unknown deck fields. Check references/format.md')
     for k in ('title','audience','goal','brief','brand','lang','style'):
         need(isinstance(data.get(k,''),str),'Expected text for '+k)
     need(data.get('title','').strip(),'A deck title is required')
     slides=data.get('slides')
     need(isinstance(slides,list) and 1<=len(slides)<=100,'Use 1 to 100 cues')
+    need(type(data.get('cinema',False)) is bool,'cinema must be true or false')
+    clips={}
     ids={}
     warnings=[]
     for i,s in enumerate(slides):
         where='Cue '+str(i+1)+' — '
         need(isinstance(s,dict),where+'expected an object')
         need(not set(s)-SCHEMA,where+'unknown fields '+str(set(s)-SCHEMA))
-        for k in SCHEMA-{'seconds','timer','values','labels','choices','model','palette','link'}:
+        for k in SCHEMA-{'seconds','timer','values','labels','choices','model','palette','link','audio','captions'}:
             need(isinstance(s.get(k,''),str),where+k+' should be text')
         ident=s.setdefault('id','cue-'+str(i+1))
         need(re.fullmatch('[A-Za-z0-9][A-Za-z0-9_-]{0,60}',ident) and ident not in ids,where+'missing, unsafe or duplicate ID')
@@ -155,6 +157,40 @@ def prepare(data,base,styles,override=None):
         s.setdefault('seconds',12)
         need(finite(s['seconds']) and 1<=s['seconds']<=3600,where+'seconds must be 1–3600')
         if 'timer' in s: need(finite(s['timer']) and 0<s['timer']<=s['seconds'],where+'timer must fit inside cue')
+        if 'audio' in s:
+            a=s['audio']
+            need(isinstance(a,dict) and set(a)<={'music','voice','effects','live','loop'}
+                 and any(k in a for k in ('music','voice','effects')),where+'check audio fields')
+            for k,source in [('live','voice'),('loop','music')]:
+                if k in a: need(source in a and type(a[k]) is bool,where+k+' requires '+source+' and true or false')
+            for k in ('music','voice','effects'):
+                if k in a:
+                    need(isinstance(a[k],str) and a[k].strip(),where+'expected a local audio path')
+                    file=(base/a[k]).resolve()
+                    need(base in file.parents and file.is_file(),where+'keep audio files inside the brief directory')
+                    if file not in clips:
+                        need(0<file.stat().st_size<=24_000_000,where+'compress each audio file to 24 MB or less')
+                        need(sum(q.stat().st_size for q in clips)+file.stat().st_size<=96_000_000,where+'compress total audio to 96 MB or less')
+                        buf=file.read_bytes()
+                        wave=buf[:4]==b'RIFF' and buf[8:12]==b'WAVE'
+                        mp3=buf[:3]==b'ID3' or (len(buf)>3 and buf[0]==255 and buf[1]&224==224)
+                        need(wave or mp3,where+'use MP3 or WAV audio')
+                        clips[file]=str(len(clips))
+                        data.setdefault('clips',{})[clips[file]]=base64.b64encode(buf).decode('ascii')
+                    a[k]=clips[file]
+            if 'voice' in a and 'captions' not in s: warnings.append(where+'add timed captions for this voice')
+        if 'captions' in s:
+            lines=s['captions']
+            need(isinstance(lines,list) and 0<len(lines)<=500,where+'provide a list of timed captions')
+            end=0
+            for line in lines:
+                need(isinstance(line,list) and len(line)==3 and all(finite(x) for x in line[:2])
+                     and end<=line[0]<line[1]<=s['seconds'] and isinstance(line[2],str)
+                     and line[2].strip() and len(line[2])<=120,where+'captions must fit the cue without overlap')
+                end=line[1]
+        if 'backdrop' in s:
+            need(s.get('alt','').strip() and not any(k in s for k in ['image','values','timer']),where+'a backdrop needs alt text and a separate cue from image, chart or timer')
+            s['backdrop']=picture(s['backdrop'],base)
         if 'model' in s:
             m=s['model']
             need(isinstance(m,dict) and set(m)=={'input','output','min','max','start','step','base','rate'},where+'check model parameters')
@@ -194,7 +230,8 @@ def prepare(data,base,styles,override=None):
             elif 'image' in s: name='gallery-walk'
             else: name=ranking(s['title']+' '+s.get('body',''),styles,[s])[0]['id']
         need(name in styles,'Unknown style '+name)
-        if 'variant' in s: need(name=='floor-cutaway' and s['variant']=='lab','The lab variant requires floor-cutaway')
+        if 'variant' in s:
+            need((name,s['variant']) in [('floor-cutaway','lab'),('network-atlas','payment')],'Use lab with floor-cutaway or payment with network-atlas')
         s['style']=name
         if 'image' in s: need(name=='gallery-walk','Use gallery-walk for image cues')
         if 'values' in s: need(name in ('trend-ribbon','data-columns'),'Use data-columns or trend-ribbon for values')
@@ -202,6 +239,7 @@ def prepare(data,base,styles,override=None):
         if 'palette' in s:check_palette(s['palette'])
         if any(k in s for k in ('timer','choices','values','model','link')) and s.get('layout',styles[name]['layout'])=='center':s['layout']='right'
     if 'palette' in data:check_palette(data['palette'])
+    if clips or any('backdrop' in s or 'captions' in s for s in slides): data['cinema']=True
     data['style']=main
     # Follow the default route once. Alternative branches can share a close.
     visited=set();i=0;total=0
@@ -241,7 +279,7 @@ def embed(data):
 def compile_deck(data,styles):
     used={s['style']:styles[s['style']] for s in data['slides']}
     code='\n'.join(text(SCENES/(m+'.js')) for m in sorted(set(c['module'] for c in used.values())))
-    js='\n'.join([text(A/'three.js'),'const SCENES=Object.create(null);',code,text(A/'player.js')])
+    js='\n'.join([text(A/'three.js'),'const SCENES=Object.create(null);',code,text(A/'mix.js'),text(A/'player.js')])
     payload={'deck':data,'styles':used}
     pieces={'TITLE':html.escape(data['title']),'STYLE':text(A/'fonts.css')+text(A/'theme.css'),'DATA':embed(payload),'CODE':re.sub('</script',r'<\\/script',js,flags=re.I),'NOTICE':text(A/'NOTICE.txt').replace('--','- -')}
     return re.sub(r'@@([A-Z]+)@@',lambda m:pieces[m[1]],text(A/'page.html'))

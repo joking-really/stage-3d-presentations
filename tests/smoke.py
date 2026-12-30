@@ -63,6 +63,41 @@ class Stage(unittest.TestCase):
         with self.assertRaises(ValueError):
             prepare(dict(id='same',title='A'),dict(id='same',title='B'))
 
+    def test_discovery_route(self):
+        path = S/'assets/examples/human-advantage.json'
+        d = json.loads(path.read_text(encoding='utf-8'))
+        stage['prepare'](d,path.parent,styles)
+        self.assertEqual((len(d['slides']),d['duration']),(13,180))
+        self.assertEqual(sum(c['seconds'] for c in d['slides'][:4]),60)
+        exercise = d['slides'][4]
+        self.assertEqual(exercise['timer'],20)
+        self.assertNotIn('captions',exercise)
+        self.assertEqual(d['slides'][6]['variant'],'payment')
+        self.assertTrue(d['cinema'])
+
+    def test_narrated_demo(self):
+        path = ROOT/'examples/twenty-seconds/talk.json'
+        d = json.loads(path.read_text(encoding='utf-8'))
+        d['slides'][-1]['audio']['music'] = d['slides'][0]['audio']['music']
+        stage['prepare'](d,path.parent,styles)
+        self.assertEqual(d['duration'],60)
+        self.assertEqual(len(d['clips']),8)
+        self.assertEqual(d['slides'][0]['audio']['music'],d['slides'][-1]['audio']['music'])
+        self.assertTrue(d['slides'][0]['backdrop'].startswith('data:image/webp'))
+        html = stage['compile_deck'](d,styles)
+        self.assertNotIn('media/ask.mp3',html)
+        self.assertIn('createStageMix',html)
+
+    def test_invalid_media(self):
+        for cue in [dict(audio={'voice':'../voice.mp3'}),dict(audio={'music':'LICENSE'}),
+                    dict(audio={'loop':True}),dict(audio={'music':'https://example.org/track.mp3'}),
+                    dict(audio={'voice':'fake','external':True}),dict(backdrop='file.png'),
+                    dict(captions=[[0,2,'a'],[1,3,'overlap']]),dict(captions=[[0,15,'late']]),
+                    dict(captions=[[3,3,'empty']]),dict(captions=[[-1,3,'early']]),
+                    dict(style='device-demo',variant='payment')]:
+            with self.assertRaises(ValueError):
+                prepare(dict(title='Media',**cue))
+
     def test_escaping(self):
         d = prepare(dict(title='</script><script>BAD()</script>'))
         doc = stage['compile_deck'](d,styles)
@@ -73,7 +108,7 @@ class Stage(unittest.TestCase):
     def test_cli(self):
         with tempfile.TemporaryDirectory() as td:
             file = Path(td) / 'a talk.html'
-            for name in ['pitch','report']:
+            for name in ['pitch','report','human-advantage']:
                 brief = S/'assets'/'examples'/(name+'.json')
                 run(CLI,'check',brief)
                 run(CLI,'build',brief,'-o',file,'--force')

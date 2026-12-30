@@ -1,0 +1,50 @@
+{
+  "title": "Twenty Seconds",
+  "brand": "Discovery lab",
+  "brief": "A fictional admissions call. Ask one question before selling an AI agent.",
+  "audience": "Trainee sales engineers",
+  "goal": "Find the broken handoff before proposing a solution",
+  "cinema": true,
+  "palette": ["#06161A", "#FFF9EE", "#FFCD81", "#D4E2DD", "#CE9C56"],
+  "slides": [
+    {
+      "id":"request","seconds":10,"style":"theatre-seat","layout":"right",
+      "backdrop":"media/director.webp","alt":"Fictional university admissions director across a conference table",
+      "kicker":"Admissions director  /  Role-play",
+      "title":"“We want an *AI agent.*”","body":"Can you sell us one?",
+      "audio":{"voice":"media/director.mp3","music":"media/ask.mp3","loop":true,"live":true},
+      "captions":[[0.1,4.65,"We have thousands of students contacting our admissions office."],[4.75,6.65,"We want an AI agent."],[6.7,9.5,"Can you sell us one?"]],
+      "notes":"Let the director finish. Tell the room they have twenty seconds to ask one question. In manual mode, start the clock with Space."
+    },
+    {
+      "id":"challenge","seconds":20,"timer":20,"style":"stopwatch","layout":"right",
+      "kicker":"Your turn  /  Twenty seconds","title":"What would *you ask?*",
+      "body":"One question before you pitch.",
+      "audio":{"music":"media/wait.mp3","effects":"media/ticks.mp3"},
+      "notes":"Let the full twenty seconds pass. Repeat a volunteer’s question before you reveal the problem. R resets the clock."
+    },
+    {
+      "id":"evidence","seconds":11.5,"style":"paper-trail","layout":"right",
+      "kicker":"Applicant  /  11:47 pm","title":"“I paid. Why am I *blocked?*”",
+      "body":"Receipt TX–4081 says paid. The portal says unpaid. The AI asks her to pay again.",
+      "audio":{"voice":"media/reply.mp3","music":"media/doubt.mp3"},
+      "captions":[[0.2,3,"The AI answered in one second."],[3.3,6.2,"The student’s problem is still there."],[6.7,11.31,"Someone needed to understand the business before recommending the technology."]],
+      "notes":"The reply came back in one second. It said to pay again. Would making the reply even faster help this applicant?"
+    },
+    {
+      "id":"trace","seconds":13.5,"style":"network-atlas","variant":"payment","layout":"right",
+      "kicker":"Follow the receipt  /  TX–4081","title":"Where do students *get stuck?*",
+      "body":"The bank has her payment. Finance checks the reference and clears the hold.",
+      "audio":{"voice":"media/resolution.mp3","music":"media/trace.mp3"},
+      "captions":[[0,3,"The bank confirmed her payment."],[3,6.1,"The university portal still says unpaid."],[6.1,7.8,"Connect the records."],[7.8,10.98,"Let finance verify the match."],[11,12.85,"Now she can apply."]],
+      "notes":"Ask the buyer where applicants get stuck. The bank accepted this payment. Match the receipt to the fee ledger. Once finance confirms it, the portal can accept the application."
+    },
+    {
+      "id":"close","seconds":5,"style":"origami-flight","layout":"right",
+      "kicker":"The acceptance test","title":"Can she *apply now?*",
+      "body":"One payment. One completed application.",
+      "audio":{"music":"media/resolve.mp3"},
+      "notes":"Now switch roles. Ask your partner to name a test the buyer could run before signing."
+    }
+  ]
+}

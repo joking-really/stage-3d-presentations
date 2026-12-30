@@ -10,6 +10,37 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
 let index=0,entered=0,play=false,history=[],last=0,sc=1,quality=1,stageFrame,renderer,scene,cam,assembly
 let current=null,previous=null,drawn=false,low=param.has('lite'),message,aux,who=0,lastClock='',cycle=0
 let forceFinish=false,prevDirection=1
+let waiting=!!deck.cinema&&!proof&&!param.has('cue'),pausedAt=null,finished=false,cc=false
+let resumeMenu=false,resumeBlack=false
+const mix=createStageMix(deck.clips,s=>{cc=true;toast(s)})
+const position=()=>Math.max(0,(pausedAt??now())-entered)
+function nextCue(){
+ const s=slides[index],next=s.next||s.choices?.[0]?.to
+ return slides[next?ids.get(next):index+1]
+}
+function sound(){
+ if(!waiting&&!proof&&pausedAt===null&&!finished)mix.start(slides[index],position(),nextCue())
+}
+function pause(on){
+ if(waiting||finished||on===(pausedAt!==null))return
+ if(on){pausedAt=now();mix.stop()}
+ else {entered+=now()-pausedAt;pausedAt=null;sound()}
+ paintNotes()
+}
+function startFilm(automatic){
+ mix.unlock();waiting=false;play=automatic;history=[];pausedAt=null
+ go(0)
+}
+function takeOver(){play=false;toast('Manual control');paintNotes()}
+function blackout(){
+ if($('black').hidden){resumeBlack=pausedAt===null;pause(true);$('black').hidden=false}
+ else{$('black').hidden=true;if(resumeBlack)pause(false)}
+}
+function toggleCC(){cc=!cc;updateClock(pausedAt??now());toast(cc?'Captions on':'Captions off')}
+function voiceMode(){
+ mix.cycle();$('voice').textContent='Voice · '+mix.mode
+ sound();paintNotes();toast('Voice · '+mix.mode)
+}
 const cache=new Map(),photos=new Map()
 function node(tag,cls='',s=''){let n=document.createElement(tag);n.className=cls;n.textContent=s;return n}
 function btn(name,fn,cls=''){let b=node('button',cls,name);b.type='button';b.onclick=e=>{e.stopPropagation();fn()};return b}
@@ -17,7 +48,7 @@ function toast(s){clearTimeout(message);$('msg').textContent=s;message=setTimeou
 function resize(){
  sc=Math.min(innerWidth/1920,innerHeight/1080)
  stage.style.transform='translate('+((innerWidth-1920*sc)/2)+'px,'+((innerHeight-1080*sc)/2)+'px) scale('+sc+')'
- if(renderer){let px=Math.round(Math.max(460,Math.min(1440,1016*sc*devicePixelRatio)*quality));renderer.setSize(px,px,false);if(current&&!low&&(proof||reduce))render(now(),true)}
+ if(renderer){let px=Math.round(Math.max(460,Math.min(1440,1016*sc*devicePixelRatio)*quality));renderer.setSize(px,px,false);if(current&&!low&&(proof||reduce||waiting||pausedAt!==null))render(pausedAt??now(),true)}
 }
 function init(){
  renderer=new T.WebGLRenderer({canvas:$('view'),alpha:true,antialias:true,powerPreference:'high-performance',preserveDrawingBuffer:proof})
@@ -82,7 +113,7 @@ function fallback(){
  let s=slides[index],url=s.poster||s.image
  $('view').hidden=low;flat.hidden=!low;$('ground').hidden=low
  flat.replaceChildren()
- if(!low)return
+ if(!low||s.backdrop)return
  flat.className=url?'baked':''
  if(url){let im=node('img');im.src=url;im.alt=s.alt||'';flat.append(im)}
  else if(s.values){
@@ -98,7 +129,7 @@ function fallback(){
  }
 }
 function render(t,stable=false){
- if(low||!current||!renderer)return
+ if(low||!current||!renderer||slides[index].backdrop)return
  const age=t-entered,u=stable||reduce||forceFinish?1:ease(clamp(age/1.08)),out=1-u
  const obj=current.mount
  if(previous){
@@ -112,12 +143,15 @@ function render(t,stable=false){
  }
  obj.visible=true;obj.position.set(prevDirection*7.8*out,Math.sin(Math.PI*u)*.32,-2.25*out)
  obj.rotation.set(.16*out,prevDirection*.95*out,0);obj.scale.setScalar(1-out*.34)
- current.draw(stable||reduce?3:Math.max(0,age),u,index,count)
+ const slide=slides[index]
+ const settled=slide.variant==='payment'?slide.seconds:slide.timer?0:3
+ const pose=proof||reduce||waiting?settled:stable&&!slide.timer&&slide.variant!=='payment'?settled:Math.max(0,age)
+ current.draw(pose,u,index,count)
  renderer.render(scene,cam);drawn=true
 }
 function accessibleText(slide){return slide.title.replace(/\*/g,'')}
 function animate(el,d){
- if(!el||reduce||proof||forceFinish)return
+ if(!el||reduce||proof||forceFinish||slides[index].timer)return
  el.animate([{opacity:0,transform:'translate3d(0,34px,-35px) rotateX(-9deg)'},{opacity:1,transform:'none'}],{duration:660,delay:d,fill:'backwards',easing:'cubic-bezier(.2,.69,.17,1)'})
 }
 function fit(layout){
@@ -161,6 +195,12 @@ function change(d,div=copy.querySelector('.model')){
 function show(s){
  const style=styles[s.style],c=s.palette||deck.palette||style.palette
  let layout=s.layout||style.layout
+ stage.classList.toggle('waiting',waiting)
+ stage.classList.toggle('cinema',!!deck.cinema)
+ stage.classList.toggle('photo',!!s.backdrop)
+ $('launch').hidden=!waiting
+ $('plate').hidden=!s.backdrop
+ if(s.backdrop){$('plate').src=s.backdrop;$('plate').alt=s.alt}
  stage.dataset.layout=layout;stage.dataset.type=style.typography
  ;['bg','fg','accent','soft','metal'].forEach((k,j)=>stage.style.setProperty('--'+k,c[j]))
  stage.style.setProperty('--spot',layout==='left'?'24%':layout==='center'?'50%':'74%')
@@ -177,7 +217,7 @@ function show(s){
  copy.append(h)
  if(s.body)copy.append(node('p','',s.body))
  let tools=node('div','tools');toolsFor(s,tools);if(tools.childNodes.length)copy.append(tools)
- if(s.alt)art.setAttribute('aria-label',s.alt);else art.removeAttribute('aria-label')
+ if(s.alt&&!s.backdrop)art.setAttribute('aria-label',s.alt);else art.removeAttribute('aria-label')
  fit(layout)
  animate(copy.querySelector('.kicker'),55)
  h.querySelectorAll('span').forEach((w,i)=>animate(w,112+Math.min(9,i)*48))
@@ -185,35 +225,49 @@ function show(s){
 }
 function go(i,instant=false,offset=0){
  if(i<0||i>=count)return
+ mix.stop();finished=false
+ const before=now()
  prevDirection=i<index?-1:1
  index=i;forceFinish=proof||instant;lastClock=''
  if(previous)previous.mount.visible=false
  previous=null
  if(current){if(!low&&!instant&&!reduce&&!proof&&current.i!==i)previous=current;else current.mount.visible=false}
  show(slides[i])
- if(!low)try{current=model(i)}catch(e){low=true;console.error(e);toast('Using lightweight view')}
+ if(slides[i].backdrop||low){if(previous)previous.mount.visible=false;previous=null;current=null}
+ else try{current=model(i)}catch(e){low=true;console.error(e);toast('Using lightweight view')}
  fallback()
- entered=now()-offset;cycle++
- render(now(),instant);updateClock(now());paintNotes()
+ entered=before-offset;cycle++
+ if(pausedAt!==null)pausedAt=before
+ sound();render(now(),instant);updateClock(pausedAt??now());paintNotes()
 }
 function choose(j){
  const c=slides[index].choices?.[j];if(!c)return
- play=false;history.push(index);go(ids.get(c.to))
+ if(waiting){mix.unlock();waiting=false}
+ play=false;pausedAt=null;history.push(index);go(ids.get(c.to))
 }
 function step(dir,automatic=false,over=0){
- if(!$('black').hidden){$('black').hidden=true;return}
- if(!automatic&&play){play=false;toast('Manual control');paintNotes();return}
+ if(!$('black').hidden){blackout();return}
+ if(waiting){if(dir>0)startFilm(false);return}
+ if(finished){if(dir>0)return;pausedAt=null;finished=false}
+ if(pausedAt!==null){pause(false);return}
+ if(!automatic&&play){takeOver();return}
  if(dir<0){if(index||history.length)go(history.length?history.pop():index-1);return}
  const s=slides[index],dest=s.next||s.choices?.[0]?.to
- if(!dest&&index===count-1){play=false;paintNotes();return}
+ if(!dest&&index===count-1){
+  if(automatic){finished=true;pausedAt=entered+s.seconds;mix.stop();updateClock(pausedAt);render(pausedAt,true)}
+  play=false;paintNotes();return
+ }
  history.push(index);go(dest?ids.get(dest):index+1,false,over)
 }
 function updateClock(t){
- const s=slides[index],age=Math.max(0,t-entered)
+ const s=slides[index],age=waiting||proof?0:Math.max(0,t-entered)
+ const caption=cc&&!waiting&&s.captions?.find(([from,to])=>age>=from&&age<to)
+ $('caption').hidden=!caption
+ if(caption&&$('caption').textContent!==caption[2])$('caption').textContent=caption[2]
  if(s.timer){
   let b=copy.querySelector('.time'),r=Math.max(0,s.timer-age)
   b.querySelector('b').textContent=num(Math.ceil(r));b.querySelector('i').style.transform='scaleX('+r/s.timer+')'
-  b.querySelector('span').textContent=r?'seconds':'Your turn'
+  b.querySelector('span').textContent=r?Math.ceil(r)===1?'second':'seconds':'Time’s up'
  }
  if(aux&&!aux.closed){
   const stamp=clock(Math.max(0,Math.ceil(s.seconds-age)))
@@ -221,7 +275,8 @@ function updateClock(t){
  }
 }
 function paintNotes(){
- const s=slides[index],text=[num(index+1)+' / '+num(count)+'     ·     '+s.seconds+' s',s.notes||accessibleText(s),s.source?'Source — '+s.source:''].filter(Boolean).join('\n\n')
+ const status=finished?'END':waiting?'READY':pausedAt!==null?'PAUSED':play?'FILM':'MANUAL'
+ const s=slides[index],text=[status+'   /   '+(mix.voiced(s.audio)?'NARRATION':'YOUR TURN'),num(index+1)+' / '+num(count)+'     ·     '+s.seconds+' s',s.notes||accessibleText(s),s.source?'Source — '+s.source:''].filter(Boolean).join('\n\n')
  $('notes').textContent=text
  if(aux&&!aux.closed){
   const v=aux.document,body=v.getElementById('script');if(!body)return
@@ -235,36 +290,46 @@ function speaker(){
  aux=window.open('','_blank','width=860,height=650')
  if(!aux){toast('Allow pop-ups or use N for on-screen notes');return}
  let doc=aux.document;doc.open();doc.write('<!doctype html><meta charset="utf-8"><title>Presenter</title><style>body{padding:4vw;background:#101827;color:#fff7e7;font:clamp(20px,3vw,36px)/1.35 system-ui}#script{white-space:pre-line}#timer{float:right;margin:0 0 20px 20px;font:700 38px monospace;color:#ffab77}#following{font-size:.72em;color:#a9bcdb;border-top:1px solid #a8bcdb55;padding-top:22px;margin-top:45px}</style><div id="timer"></div><div id="script"></div><div id="following"></div>');doc.close()
- aux.addEventListener('keydown',key);lastClock='';paintNotes();updateClock(now())
+ aux.addEventListener('keydown',key);lastClock='';paintNotes();updateClock(pausedAt??now())
 }
-function close(){overlay.hidden=true}
+function close(){if(overlay.hidden)return;overlay.hidden=true;if(resumeMenu)pause(false)}
 function menu(help=false){
- play=false;overlay.hidden=false;overlay.replaceChildren()
+ resumeMenu=pausedAt===null;pause(true);overlay.hidden=false;overlay.replaceChildren()
  overlay.append(btn('Close',close,'close'),node('h2','',help?'Presenter controls':deck.title))
- if(help){for(let line of ['Space or → advances. ← goes back. Scroll, swipe or tap to navigate.','G opens the index. 1–4 selects an answer. + and − adjust a model.','A rehearses from the start. Space returns to manual control. R restarts a cue.','P opens the presenter window. N shows notes on this screen. B blanks the projector.','F toggles fullscreen. L switches rendering mode. Home and End jump. Esc closes menus.'])overlay.append(node('p','',line))}
+ if(help){for(let line of ['Space or → advances. ← goes back. Scroll, swipe or tap to navigate.','G opens the index. 1–4 selects an answer. + and − adjust a model.','A rehearses from the start. Space returns to manual control. R restarts a cue.','P opens the presenter window. N shows notes on this screen. B blanks the projector.','K pauses and resumes. V cycles full, live and no narration. M mutes. C toggles captions.', 'F toggles fullscreen. L switches rendering mode. Home and End jump. Esc closes menus.'])overlay.append(node('p','',line))}
  else{let grid=node('div')
- slides.forEach((s,i)=>{let b=btn('',()=>{close();history=[];go(i)});b.append(node('b','',num(i+1)+'    '+styles[s.style].name),document.createTextNode(accessibleText(s)));grid.append(b)})
+ slides.forEach((s,i)=>{let b=btn('',()=>{resumeMenu=false;close();mix.unlock();play=false;waiting=false;pausedAt=null;history=[];go(i)});b.append(node('b','',num(i+1)+'    '+styles[s.style].name),document.createTextNode(accessibleText(s)));grid.append(b)})
  overlay.append(grid)}
  overlay.querySelector('button').focus()
 }
 function key(e){
  if(e.ctrlKey||e.metaKey||e.altKey||e.repeat)return
  let k=e.key.toLowerCase()
- if(k==='escape'){close();$('black').hidden=$('notes').hidden=true;return}
- if(!overlay.hidden){if(k==='g'||k==='h'||k==='?')close();return}
+ if(!$('black').hidden){blackout();e.preventDefault();return}
+ if(k==='escape'){close();$('notes').hidden=true;return}
+ if(!overlay.hidden){if(['g','h','?',' '].includes(k)){close();e.preventDefault()}return}
  if(k==='enter'&&e.target.closest?.('button,a'))return
  switch(k){
  case ' ':case 'arrowright':case 'arrowdown':case 'pagedown':case 'enter':step(1);break
  case 'arrowleft':case 'arrowup':case 'pageup':case 'backspace':step(-1);break
- case 'home':case 'end':play=false;history=[];go(k==='home'?0:count-1);break
+ case 'home':case 'end':
+  waiting=k==='home'&&!!deck.cinema;play=false;pausedAt=null;history=[]
+  if(!waiting)mix.unlock()
+  go(k==='home'?0:count-1);break
  case 'g':menu();break
  case '?':case 'h':menu(true);break
- case 'a':play=!play;if(play){history=[];go(0)}toast(play?'Rehearsal · Space for manual control':'Manual control');break
- case 'r':go(index);break
+ case 'a':if(play)takeOver();else startFilm(true);break
+ case 'k':if(!waiting&&!finished){pause(pausedAt===null);toast(pausedAt===null?'Resumed':'Paused · K resumes')}break
+ case 'm':toast(mix.mute()?'Muted':'Sound on');break
+ case 'c':toggleCC();break
+ case 'v':voiceMode();break
+ case 'r':if(!waiting){pausedAt=null;go(index)}break
  case 'p':speaker();break
  case 'n':$('notes').hidden=!$('notes').hidden;paintNotes();break
- case 'b':case '.':play=false;$('black').hidden=!$('black').hidden;break
- case 'l':if(renderer){low=!low;go(index,true,now()-entered);toast(low?'Lightweight view':'Live 3D')}else toast('WebGL unavailable');break
+ case 'b':case '.':blackout();break
+ case 'l':if(renderer){low=!low
+   if(!low&&!slides[index].backdrop){current=model(index);render(pausedAt??now(),true)}
+   fallback();toast(low?'Lightweight view':'Live 3D')}else toast('WebGL unavailable');break
  case 'f':if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen?.().catch(()=>{});break
  case '1':case '2':case '3':case '4':choose(+k-1);break
  case '=':case '+':case '-':case '_':change(k==='='||k==='+'?1:-1);break
@@ -273,6 +338,15 @@ function key(e){
  e.preventDefault()
 }
 function bind(){
+ $('begin').onclick=()=>startFilm(false);$('film').onclick=()=>startFilm(true)
+ $('voice').hidden=!slides.some(s=>s.audio?.voice)
+ $('voice').textContent='Voice · '+mix.mode;$('voice').onclick=voiceMode
+ $('cc').hidden=!slides.some(s=>s.captions);$('cc').onclick=toggleCC
+ document.addEventListener('visibilitychange',()=>{
+   if(document.hidden&&!waiting&&!finished){resumeMenu=resumeBlack=false;pause(true)}
+   else if(pausedAt!==null&&!finished)toast('Paused · K resumes')
+ })
+ addEventListener('pagehide',()=>{mix.stop();if(aux&&!aux.closed)aux.close()})
  $('menu').onclick=()=>menu();$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
  addEventListener('keydown',key);addEventListener('resize',resize)
  let px=0,py=0,ms=-2,amount=0,tail=false
@@ -290,11 +364,11 @@ function bind(){
 let slow=0
 function tick(){
  requestAnimationFrame(tick)
- if(document.hidden||!$('black').hidden||!overlay.hidden)return
+ if(document.hidden||waiting||pausedAt!==null||finished||!$('black').hidden||!overlay.hidden)return
  const t=now(),age=t-entered,s=slides[index]
- if(play&&age>=s.seconds){step(1,true,Math.min(.7,age-s.seconds));return}
+ if(play&&age>=s.seconds){step(1,true,age-s.seconds);return}
  updateClock(t)
- if(low||reduce||proof||forceFinish&&age<.2)return
+ if(low||reduce||proof||s.backdrop||forceFinish&&age<.2)return
  if(t-last<.013)return
  if(last&&t-last>.049&&age>1.6&&quality>.62){
   if(++slow>=15){quality=Math.max(.6,quality-.2);resize();slow=0}
@@ -305,10 +379,10 @@ function tick(){
 async function start(){
  resize();document.documentElement.lang=deck.lang||'en'
  await Promise.all(['700 48px Body','400 35px Body','400 20px Serial','italic 400 58px Ink'].map(x=>document.fonts.load(x)))
- await Promise.all(slides.map(async(s,i)=>{if(s.image){let im=new Image();im.src=s.image;try{await im.decode();photos.set(i,im)}catch{toast('Image could not be decoded')}}}))
+ await Promise.all(slides.map(async(s,i)=>{if(s.image||s.backdrop){let im=new Image();im.src=s.image||s.backdrop;try{await im.decode();photos.set(i,im)}catch{toast('Image could not be decoded')}}}))
  try{if(!low)init()}catch{renderer=null;low=true}
  bind();go(Math.max(0,Math.min(count-1,(Number(param.get('cue'))||1)-1)),true)
- window.stage3D={go:i=>{play=false;go(i,true)},state:()=>({index,low,play,count,model:who}),frame:(time=3)=>{if(current&&!low){current.draw(time,1,index,count);renderer.render(scene,cam)}},get style(){return slides[index].style}}
+ window.stage3D={go:i=>{waiting=false;pausedAt=null;play=false;go(i,true)},state:()=>({index,low,play,count,model:who,waiting,paused:pausedAt!==null&&!finished,finished,age:waiting?0:position(),voice:mix.mode,muted:mix.muted,audio:mix.state,cc}),frame:(time=3)=>{if(current&&!low){current.draw(time,1,index,count);renderer.render(scene,cam)}},get style(){return slides[index].style}}
  window.__ready=true;requestAnimationFrame(tick)
 }
 start().catch(e=>{console.error(e);$('msg').textContent=e.message})

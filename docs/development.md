@@ -31,3 +31,9 @@ python3 tests/smoke.py
 ```
 
 Keep the license header. Verify the result visually as well as running the smoke suite.
+
+## Narrated playback test
+
+After installing the optional Playwright dependency and Chromium, run `node tests/cinema.cjs`. Allow about 100 seconds. The test opens the shipped narrated HTML offline. It measures the one-minute film, checks audio with a Web Audio analyser and rehearses mid-clock takeover, pausing, replay, menus and lightweight mode. The WebGL pass requires a browser with WebGL 2. Audio levels confirm output, so listen separately for clarity and pronunciation.
+
+The shared player uses a monotonic timeline. It carries frame delays into the next cue, pauses when hidden and cancels stale audio decodes. Voice, music and effects stay separate. Trigger audio from a real gesture. Leave narration disabled for audience silence. Use `?proof` for settled poster capture. Capture each new visual with its own storyboard, then rebuild with `--posters` for detailed lightweight stills.

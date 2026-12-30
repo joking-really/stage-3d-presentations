@@ -6,3 +6,7 @@
 4. Use Space, left arrow, mouse, swipe, G and H. Verify each reachable choice, shared conclusion, + and − at both limits, R, A, P, B and L. Include time for audience silence. Validate both the active canvas and the lightweight view. N shows notes to the whole audience. P opens a separate window.
 5. Rehearse on the target hardware. Use L if rendering falls behind. The basic fallback uses images, chart bars or type. On a graphics-capable machine, use the optional poster capture procedure in the release tools when a full static illustration is needed on weaker hardware.
 6. Ensure a portable export has no remote media calls, local file paths, access tokens or private material. Verify the exact saved HTML file again after the final build. Report checks actually run.
+
+## Film and manual handoff
+
+When media is present, start with a real keypress. Listen for clipped speech, repeated effects and music masking quieter voices. Check all caption windows against the actual takes. Exercise A → Space halfway through a countdown → K → K. The first Space preserves elapsed time. Wait beyond zero, advance once and confirm one reveal. Test V, C and M, a return from another tab, a rapid backward step while decoding, and repeated restarts. A failed clip should leave a readable presentation. Confirm the last cue holds the action until the speaker leaves it.

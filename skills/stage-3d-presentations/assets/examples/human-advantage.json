@@ -1,0 +1,325 @@
+{
+  "title": "The human advantage",
+  "cinema": true,
+  "brand": "Discovery lab",
+  "audience": "Students practising their first technology sales conversation",
+  "goal": "Ask a useful discovery question before proposing a product.",
+  "brief": "Fictional workshop. A buyer asks for an AI agent. Investigate why an application is blocked.",
+  "style": "kinetic-type",
+  "palette": [
+    "#07191D",
+    "#FFF8E9",
+    "#FFCB7E",
+    "#CEDFDD",
+    "#B89058"
+  ],
+  "slides": [
+    {
+      "id": "dream",
+      "captions": [
+        [
+          0.5,
+          5,
+          "Picture the first morning of your dream job."
+        ],
+        [
+          6,
+          10,
+          "Or the day someone signs your first proposal."
+        ],
+        [
+          10.5,
+          17,
+          "Maybe you want a company, or the freedom to work from anywhere."
+        ],
+        [
+          18,
+          23.5,
+          "All three futures start with someone choosing to work with you."
+        ]
+      ],
+      "seconds": 25,
+      "kicker": "One future, three paths",
+      "title": "What would you *build?*",
+      "style": "origami-flight",
+      "body": "A career. A company. A freelance practice.",
+      "notes": "Picture your first day in the job you want. Or the first client who trusts you enough to pay for your idea. What would you build for them?"
+    },
+    {
+      "id": "doubt",
+      "captions": [
+        [
+          0.4,
+          6,
+          "Your competitor can build a prototype overnight."
+        ],
+        [
+          6.5,
+          12,
+          "AI can draft the whole proposal before breakfast."
+        ],
+        [
+          12.5,
+          16,
+          "So why would the customer choose you?"
+        ]
+      ],
+      "seconds": 17.5,
+      "title": "AI can draft the *proposal.*",
+      "style": "device-demo",
+      "body": "It can even build a prototype. Would the client buy it?",
+      "notes": "A competitor can produce a demo overnight. Think about the moment before the first screen goes up. What do you need to know?"
+    },
+    {
+      "id": "question",
+      "captions": [
+        [
+          0.5,
+          5.8,
+          "If AI can do the work on your CV, what makes you valuable?"
+        ]
+      ],
+      "seconds": 7.5,
+      "title": "What makes you *valuable?*",
+      "style": "paper-trail",
+      "notes": "Pause after the question. Let the next customer give the room a problem."
+    },
+    {
+      "id": "buyer",
+      "captions": [
+        [
+          0.2,
+          4.65,
+          "We have thousands of students contacting our admissions office."
+        ],
+        [
+          4.75,
+          6.65,
+          "We want an AI agent."
+        ],
+        [
+          6.7,
+          9.4,
+          "Can you sell us one?"
+        ]
+      ],
+      "seconds": 10,
+      "title": "“We want an *AI agent.*”",
+      "kicker": "Fictional admissions office",
+      "body": "Thousands of applicants call us. Can you sell us one?",
+      "style": "theatre-seat",
+      "notes": "Play the admissions director. Stop after the request. No extra clues yet."
+    },
+    {
+      "id": "timer",
+      "seconds": 20,
+      "timer": 20,
+      "title": "What would *you ask?*",
+      "body": "One question before you pitch.",
+      "notes": "Say nothing. Invite one answer at zero. Repeat the actual question before moving on."
+    },
+    {
+      "id": "receipt",
+      "captions": [
+        [
+          0.2,
+          3,
+          "The AI answered in one second."
+        ],
+        [
+          3.3,
+          6.2,
+          "The student’s problem is still there."
+        ],
+        [
+          6.7,
+          11.31,
+          "Someone needed to understand the business before recommending the technology."
+        ]
+      ],
+      "seconds": 11.5,
+      "title": "“I paid. Why am I *blocked?*”",
+      "kicker": "Applicant  /  11:47 pm",
+      "body": "Receipt TX–4081 says paid. The portal says unpaid. Where do applicants get stuck?",
+      "style": "paper-trail",
+      "notes": "Her automated reply arrives in one second. It asks her to pay again. Would a faster reply help?"
+    },
+    {
+      "id": "trace",
+      "captions": [
+        [
+          0,
+          3,
+          "The bank confirmed her payment."
+        ],
+        [
+          3,
+          6.1,
+          "The university portal still says unpaid."
+        ],
+        [
+          6.1,
+          7.8,
+          "Connect the records."
+        ],
+        [
+          7.8,
+          11,
+          "Let finance verify the match."
+        ],
+        [
+          11,
+          12.85,
+          "Now she can apply."
+        ]
+      ],
+      "seconds": 13.5,
+      "title": "Follow the *payment.*",
+      "body": "Match the bank reference to the fee ledger. Finance verifies the match. The portal clears the hold.",
+      "style": "network-atlas",
+      "variant": "payment",
+      "layout": "right",
+      "notes": "Use the reference on her receipt. Ask who can verify the payment. Only after that check can she submit."
+    },
+    {
+      "id": "reveal",
+      "captions": [
+        [
+          0.1,
+          4,
+          "You changed the question."
+        ],
+        [
+          4.3,
+          9.5,
+          "A sales engineer shows the buyer what the technology changes for a customer."
+        ]
+      ],
+      "seconds": 10,
+      "title": "Show what *changes.*",
+      "metric": "WHY",
+      "body": "That is the work of a sales engineer.",
+      "notes": "You just turned a request for an AI agent into a test. Can a student who paid complete the application?"
+    },
+    {
+      "id": "coaching",
+      "captions": [
+        [
+          0,
+          5,
+          "Try that conversation with two classmates."
+        ],
+        [
+          5.1,
+          9,
+          "One plays the buyer. Another plays the engineer."
+        ],
+        [
+          9.2,
+          14.6,
+          "The third listens for the question that changes the conversation."
+        ]
+      ],
+      "seconds": 15,
+      "title": "Switch *seats.*",
+      "style": "theatre-seat",
+      "body": "One buyer, one engineer, one observer.",
+      "notes": "Have the observer write down the exact moment the engineer found the real problem. Reinforce the question that changed the conversation."
+    },
+    {
+      "id": "practice",
+      "captions": [
+        [
+          0,
+          3.5,
+          "A campus wants more servers."
+        ],
+        [
+          3.6,
+          7.7,
+          "When does registration slow down?"
+        ],
+        [
+          8,
+          11.7,
+          "What would you measure before recommending a purchase?"
+        ]
+      ],
+      "seconds": 12,
+      "title": "Try the *next case.*",
+      "style": "cloud-rack",
+      "body": "A campus wants more servers. When does registration actually slow down?",
+      "notes": "Name the peak load, the failure and a test for improvement. Ask what data you still need."
+    },
+    {
+      "id": "evidence",
+      "captions": [
+        [
+          0,
+          4.5,
+          "Go back to the applicant. Agree on a test."
+        ],
+        [
+          4.7,
+          10,
+          "Can she submit before midnight without paying twice?"
+        ],
+        [
+          10.1,
+          12.8,
+          "Let the customer decide."
+        ]
+      ],
+      "seconds": 13,
+      "title": "Agree on the *test.*",
+      "style": "device-demo",
+      "body": "Can a paid applicant submit before the deadline without paying twice?",
+      "notes": "Distinguish a proposed acceptance test from a result. The customer decides whether the pilot passes."
+    },
+    {
+      "id": "return",
+      "captions": [
+        [
+          0.15,
+          3.6,
+          "Employee, founder or freelancer?"
+        ],
+        [
+          3.8,
+          7.4,
+          "Every path starts with a customer."
+        ]
+      ],
+      "seconds": 8,
+      "title": "Which path is *yours?*",
+      "style": "origami-flight",
+      "body": "Employee, founder or freelancer?",
+      "notes": "Bring back the first image. Every path starts with a customer."
+    },
+    {
+      "id": "action",
+      "captions": [
+        [
+          0,
+          6.1,
+          "Turn to the person next to you. Ask them where a process broke down."
+        ],
+        [
+          6.5,
+          12,
+          "Listen. Write down their exact words."
+        ],
+        [
+          12.1,
+          16,
+          "What would you ask them next?"
+        ]
+      ],
+      "seconds": 17,
+      "title": "Ask one *better question.*",
+      "style": "paper-trail",
+      "body": "Pair up. Ask your partner where the process breaks. Write down their exact words.",
+      "notes": "Leave this prompt visible. Let each person ask, listen and repeat what they heard."
+    }
+  ]
+}

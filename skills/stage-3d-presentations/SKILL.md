@@ -1,6 +1,6 @@
 ---
 name: stage-3d-presentations
-description: Design, build, revise and QA speaker-controlled 3D animated HTML decks. Use for single-file offline presentations, cinematic product reveals, data stories, classroom simulations, pitch decks, interactive choices, timed questions, speaker scripts and adapting an existing HTML presentation. Select from 24 original WebGL styles or extend the scene code.
+description: Design, build, revise and QA speaker-controlled 3D animated HTML decks. Use for single-file offline presentations, cinematic product reveals, data stories, classroom simulations, pitch decks, interactive choices, timed audience questions, adaptive music, voiceover, captions, speaker scripts and adapting an existing HTML presentation. Select from 24 original WebGL styles or extend the scene code.
 ---
 
 # Stage 3D Presentations
@@ -24,6 +24,12 @@ python3 scripts/stage.py gallery -o styles.html
 ```
 
 Use the ranking as a shortlist. Inspect the top candidates' fit and exclusions in [product](assets/scenes/product.json), [story](assets/scenes/story.json) or [systems](assets/scenes/systems.json). Read only relevant records. The selector uses keywords and structured fields, so translate non-English topic keywords for matching while keeping the deck in its requested language. Select a primary direction and report the reason in one sentence. Honour an explicit style. For mixed evidence, pin a separate style to the affected cue. Keep a common palette and visual motif. Avoid unrelated style changes just to exhibit the catalog.
+
+## Direct a narrated talk
+
+Use [cinematic direction](references/cinematic.md) and adapt the [180-second storyboard](assets/examples/human-advantage.json) for talks that move between a timed film and a live speaker. Put the spoken script in time-coded captions. Keep stage directions in notes. Record or generate original speech and music with available tools when requested. Verify pronunciation and timing by listening. Attach local tracks in the [audio contract](references/format.md#narrated-playback). The builder embeds and mixes supplied recordings. It does not synthesize audio.
+
+Keep the discovery question fully readable and the timer free of narration. Let the audience answer, give a stronger example and use the physical model to explain why the difference matters. Test Space takeover mid-countdown, pause, replay and the final hold. Confirm Live keeps the buyer's line and leaves the speaker room. Report missing media honestly.
 
 ## Build the deck
 

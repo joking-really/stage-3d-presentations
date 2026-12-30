@@ -4,16 +4,34 @@ Turn a brief into a speaker-controlled 3D talk that opens from a single HTML fil
 
 ![Six rendered Stage directions, including a watch, an exploded lens, a satellite, three doors, a chart and a city](docs/scenes.jpg)
 
-Stage includes a portable [agent skill](skills/stage-3d-presentations/SKILL.md), a Python builder, 24 Three.js scenes, two editable storyboards and a live presenter view. Python 3.9+ and its standard library are enough to build. A modern browser with WebGL 2 gives full motion. No server, API key or network connection is required for playback.
+Stage includes a portable [agent skill](skills/stage-3d-presentations/SKILL.md), a Python builder, 24 Three.js scenes, four editable storyboards, a cue-based audio mixer and a live presenter view. Python 3.9+ and its standard library are enough to build. A modern browser with WebGL 2 gives full motion. No server, API key or network connection is required for playback.
 
 ## Download a demo
 
-Save the HTML file and open it in Chrome, Edge, Firefox or Safari on a laptop. If GitHub shows source, click **Download raw file**. Keep JavaScript enabled. Both files include stills for devices without WebGL.
+Save the HTML file and open it in Chrome, Edge, Firefox or Safari on a laptop. If GitHub shows source, click **Download raw file**. Keep JavaScript enabled. All three files include stills for devices without WebGL.
 
+- [Twenty Seconds · narrated discovery exercise](examples/Twenty-Seconds.html) · [Download film](https://github.com/joking-really/stage-3d-presentations/raw/refs/heads/main/examples/Twenty-Seconds.html)
 - [24-scene gallery](examples/Stage-3D-Gallery.html) · [Download gallery](https://github.com/joking-really/stage-3d-presentations/raw/refs/heads/main/examples/Stage-3D-Gallery.html)
 - [Three-minute Open Lab simulation](examples/Stage-Open-Lab.html) · [Download simulation](https://github.com/joking-really/stage-3d-presentations/raw/refs/heads/main/examples/Stage-Open-Lab.html)
 
 Press **Space** to advance, **←** to return, **G** for the index or **P** for presenter notes. In Open Lab, press **1**, **2** or **3** at the vote.
+
+## Try the narrated example
+
+A fictional admissions director wants an AI agent. You have twenty seconds to ask a question. Then a receipt turns up. Follow the money from the bank to the fee ledger and see what actually stopped the applicant.
+
+Open **Twenty Seconds** and press **A** to watch the 60-second version. During the countdown press **Space** once to take control. At zero the slide waits for your audience. Press **Space** again for the reveal. Press **V** to switch between full narration, a live presenter mix that keeps the buyer, and voice off. The score drops beneath speech. Use **C** for captions.
+
+The [editable example](examples/twenty-seconds/talk.json) includes its own local speech, music, effects and fictional director image. For a longer session, start with [The Human Advantage](skills/stage-3d-presentations/assets/examples/human-advantage.json), a 13-cue, three-minute script with timed captions and speaker notes. It has no recorded tracks attached. Adapt the words and supply your own recordings. See the [directing guide](skills/stage-3d-presentations/references/cinematic.md) and [audio fields](skills/stage-3d-presentations/references/format.md#narrated-playback).
+
+Build either example from the repository root.
+
+```sh
+python3 skills/stage-3d-presentations/scripts/stage.py build examples/twenty-seconds/talk.json -o exercise.html
+python3 skills/stage-3d-presentations/scripts/stage.py build skills/stage-3d-presentations/assets/examples/human-advantage.json -o workshop.html
+```
+
+The builder uses local MP3 or WAV files. It embeds media for offline playback and never sends your script to an audio provider. Add recordings after checking permission to use them. Playback begins on a user gesture.
 
 ## Build a talk in two commands
 
@@ -91,6 +109,9 @@ These are stylised, procedural models. New subjects may require a new mesh. Read
 | Index, help and jump | G, H, Home, End |
 | Rehearse from the beginning, then take control | A, then Space |
 | Restart the current cue | R |
+| Pause or resume the clock and audio | K |
+| Full, Live or Off narration | V |
+| Mute all audio or toggle timed captions | M or C |
 | Open a separate presenter window | P |
 | Show notes on the shared screen | N |
 | Fullscreen, blackout, lightweight view | F, B, L |
@@ -103,4 +124,4 @@ The exported file contains notes, source text and embedded media. Review it befo
 
 Run `python3 tests/smoke.py` before submitting changes. [Development notes](docs/development.md) cover browser tests and bundling.
 
-Original code and materials use the [MIT License](LICENSE). Bundled Three.js carries its MIT notice. Font software keeps its SIL Open Font License. See [notices](skills/stage-3d-presentations/assets/NOTICE.txt). Your own content keeps its original rights.
+Original code and materials use the [MIT License](LICENSE). Bundled Three.js carries its MIT notice. Font software keeps its SIL Open Font License. See [notices](skills/stage-3d-presentations/assets/NOTICE.txt). The director is fictional. The example uses AI-generated original music, effects, speech and a synthetic photograph. No real customer data or personal contact details are included. Your own content keeps its original rights.

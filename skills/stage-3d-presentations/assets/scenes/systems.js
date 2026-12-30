@@ -203,7 +203,87 @@
     };
   };
 
+  // A receipt, the finance ledger, and the application hold share a reference.
+  function paymentTrace(ctx) {
+    const {T,root,group,mesh,mat,cyl,ring,label,sphere,ink,slide}=ctx;
+    const box=(p,w,h,d,r,m,x,y,z)=>ctx.box(p,w,h,d,m,x,y,z,r);
+    const site=group(root),slab=mat('#20383d',.46,.37),face=mat('#dabf8a',.79,.23)
+    const gold=mat('#ffca76',.74,.23),bronze=mat('#845329',.7,.3)
+    const silk=mat('#fff2d6',.37,.4),ebony=mat('#132128',.42,.32)
+    const graphite=mat('#2d3740',.71,.38),steel=mat('#adbdc5',.77,.25)
+    const mint=ink('#85ffe2'),warm=ink('#ffca79'),bright=ink('#d3e0df')
+    const brick=mat('#b79665',.58,.33),win=mat('#0c242b',.67,.18)
+    const signals=[]
+    const platforms=[[-2.04,.87],[.03,-1.32],[2.17,1.06]]
+    box(site,6.15,.27,5.1,.12,slab,0,-.26,0)
+    box(site,6.18,.043,5.13,.02,gold,0,-.32,0)
+    for(let i=-10;i<=10;i++){
+     box(site,.009,.008,5,0,ebony,i*.293,-.117,0)
+     box(site,6.08,.008,.009,0,ebony,0,-.117,i*.244)
+    }
+    for(let j=0;j<3;j++){
+     const [x,z]=platforms[j],building=group(site,x,0,z)
+     box(building,1.84,.205,1.74,.062,graphite,0,.015,0)
+     box(building,1.78,.047,1.68,.022,bronze,0,.13,0)
+     if(j===0){
+      for(let d=0;d<3;d++)box(building,1.7-d*.105,.068,1.47-d*.17,0,face,0,.21+d*.059,.021)
+      box(building,1.36,.8,.79,0,brick,0,.71,-.157)
+      for(let i=0;i<5;i++){
+       cyl(building,.06,.08,.826,silk,(i-2)*.305,.753,.426)
+       for(let y of [.355,1.134])box(building,.19,.073,.19,.007,gold,(i-2)*.305,y,.426)
+      }
+      box(building,1.64,.13,1.32,.015,face,0,1.22,0)
+      let ped=new T.Shape();ped.moveTo(-.86,0);ped.lineTo(.86,0);ped.lineTo(0,.42);ped.closePath()
+      mesh(building,new T.ExtrudeGeometry(ped,{depth:1.34,bevelEnabled:false}),silk,0,1.29,-.67)
+      ring(building,.096,.024,gold,0,1.43,.685)
+     }else if(j===1){
+      for(let x of [-.47,.47]){
+       box(building,.84,2,1.03,.045,steel,x,1.18,0)
+       box(building,.79,1.86,.08,.028,ebony,x,1.18,.51)
+       for(let k=0;k<9;k++){
+        box(building,.697,.143,.066,.012,graphite,x,.39+.193*k,.579)
+        box(building,.38,.013,.025,0,bright,x-.093,.39+.193*k,.614)
+        box(building,.044,.045,.026,0,k%3?mint:warm,x+.254,.39+.193*k,.614)
+       }
+      }
+     }else{
+      box(building,1.45,1.42,1.02,.025,brick,0,.91,-.076)
+      for(let i=0;i<3;i++)box(building,1.25,.204,.041,0,win,0,.68+i*.329,.44)
+      for(let i=0;i<5;i++)box(building,.052,1.1,.07,0,silk,i*.287-.569,1.053,.461)
+      box(building,1.62,.11,1.32,.015,face,0,1.62,-.06)
+      let sp=cyl(building,.008,.58,.33,bronze,0,1.84,0,4);sp.rotation.y=Math.PI/4
+      box(building,.66,.58,.24,0,silk,0,.48,.56);box(building,.43,.46,.21,0,win,0,.41,.61)
+     }
+     const name=['BANK','FINANCE','PORTAL'][j]
+     label(building,name,1.64,.36,0,.18,.96,'#ffedc7','#09191e')
+     signals.push(sphere(building,.095,graphite,0,j===1?2.44:2.01,0))
+    }
+    const paths=[]
+    for(let j=0;j<2;j++){
+     const [x,z]=platforms[j],[a,b]=platforms[j+1]
+     const path=new T.CatmullRomCurve3([[x,.14,z],[x,.08,0],[(a+x)*.5,-.023,-.12],[a,.08,.08],[a,.14,b]].map(v=>new T.Vector3(...v)))
+     const tube=new T.TubeGeometry(path,64,.048,8,false)
+     mesh(site,tube,graphite)
+     const line=new T.TubeGeometry(path,64,.052,8,false)
+     mesh(site,line,mint)
+     paths.push({path,line,point:sphere(site,.112,warm)})
+    }
+    return (t,u)=>{
+     const phase=Math.min(1,t/slide.seconds)
+     site.rotation.order='YXZ'
+     site.rotation.set(.55+.05*Math.sin(phase*6),-.27+.55*phase-.56*(1-u),0)
+     signals.forEach((s,j)=>{s.material=phase>=[0,.58,.82][j]?mint:graphite})
+     paths.forEach(({path,line,point},j)=>{
+       const pos=Math.max(0,Math.min(1,(phase-[.32,.61][j])/[.26,.21][j]))
+       line.setDrawRange(0,48*Math.floor(64*pos))
+       point.visible=pos>0&&pos<1
+       point.position.copy(path.getPointAt(pos))
+     })
+    }
+  }
+
   SCENES['network-atlas'] = function(ctx) {
+    if (ctx.slide.variant === 'payment') return paymentTrace(ctx);
     const { T, root, p, cyl, mesh, group, mat, rod, sphere, box } = ctx;
     const atlas = group(root);
     atlas.scale.setScalar(.81);
