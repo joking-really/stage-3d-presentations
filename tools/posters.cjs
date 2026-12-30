@@ -22,7 +22,7 @@ async function main () {
       const data = await page.evaluate(i => {
         window.stage3D.go(i)
         if (window.stage3D.state().low) throw new Error('WebGL 2 required for poster capture')
-        return document.querySelector('#view').toDataURL('image/webp', 0.94)
+        return window.stage3D.poster()
       }, i)
       if (errors.length) throw errors[0]
       if (!data.startsWith('data:image/webp;base64,')) throw new Error('No WebP output')

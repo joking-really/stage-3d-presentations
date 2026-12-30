@@ -1,0 +1,2489 @@
+hdri	aarfontein_broken_dam	outdoor nature natural light high contrast clear midday skies
+hdri	aarfontein_dawn	outdoor nature natural light medium contrast clear sunrise-sunset skies
+hdri	aarfontein_dawn_2	outdoor nature natural light low contrast medium contrast partly cloudy sunrise-sunset
+hdri	aarfontein_dirt_road	outdoor nature natural light high contrast clear morning-afternoon
+hdri	aarfontein_dusk	outdoor nature natural light low contrast skies overcast sunrise-sunset
+hdri	aarfontein_night	outdoor nature natural light low contrast clear night skies
+hdri	aarfontein_pan	outdoor nature natural light medium contrast clear sunrise-sunset
+hdri	aarfontein_sunrise	outdoor nature natural light high contrast partly cloudy sunrise-sunset
+hdri	abandoned_bakery	natural light artificial light urban indoor high contrast
+hdri	abandoned_church	outdoor nature morning-afternoon partly cloudy low contrast natural light
+hdri	abandoned_construction	indoor urban natural light medium contrast overcast
+hdri	abandoned_factory_canteen_01	indoor urban low contrast natural light
+hdri	abandoned_factory_canteen_02	indoor urban natural light medium contrast
+hdri	abandoned_games_room_01	indoor urban midday low contrast natural light
+hdri	abandoned_games_room_02	indoor urban midday low contrast natural light
+hdri	abandoned_garage	indoor medium contrast urban natural light midday overcast
+hdri	abandoned_greenhouse	low contrast natural light indoor urban overcast midday
+hdri	abandoned_hall_01	indoor urban low contrast natural light
+hdri	abandoned_hopper_terminal_01	outdoor nature morning-afternoon partly cloudy medium contrast natural light
+hdri	abandoned_hopper_terminal_02	outdoor nature morning-afternoon clear high contrast natural light
+hdri	abandoned_hopper_terminal_03	outdoor nature morning-afternoon partly cloudy medium contrast natural light
+hdri	abandoned_hopper_terminal_04	outdoor nature midday clear high contrast natural light
+hdri	abandoned_parking	outdoor skies urban midday partly cloudy high contrast natural light
+hdri	abandoned_pathway	outdoor skies nature morning-afternoon clear high contrast natural light
+hdri	abandoned_slipway	outdoor urban midday overcast low contrast natural light
+hdri	abandoned_tank_farm_01	outdoor urban nature morning-afternoon partly cloudy high contrast natural light
+hdri	abandoned_tank_farm_02	outdoor urban nature morning-afternoon partly cloudy high contrast natural light
+hdri	abandoned_tank_farm_03	outdoor skies urban midday partly cloudy high contrast natural light
+hdri	abandoned_tank_farm_04	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+hdri	abandoned_tank_farm_05	outdoor nature partly cloudy natural light skies medium contrast sunrise-sunset
+hdri	abandoned_tiled_room	indoor urban natural light medium contrast sunrise-sunset
+hdri	abandoned_waterworks	outdoor nature morning-afternoon overcast low contrast natural light
+hdri	abandoned_workshop	indoor urban medium contrast natural light
+hdri	abandoned_workshop_02	indoor nature midday low contrast natural light urban
+hdri	acoustical_shell	indoor outdoor natural light urban morning-afternoon partly cloudy medium contrast
+hdri	adams_place_bridge	indoor urban high contrast artificial light
+model	adjustable_wrench	collection: project_lighthouse props industrial tools
+material	aerial_asphalt_01	asphalt outdoor floor road man made aerial
+material	aerial_beach_01	terrain sand outdoor natural aerial
+material	aerial_beach_02	terrain sand natural outdoor aerial
+material	aerial_beach_03	outdoor terrain sand natural aerial
+material	aerial_grass_rock	terrain rock outdoor natural aerial
+material	aerial_ground_rock	terrain outdoor natural aerial
+material	aerial_mud_1	terrain road outdoor natural aerial
+material	aerial_rocks_01	terrain outdoor natural rock aerial
+material	aerial_rocks_02	terrain outdoor natural rock aerial
+material	aerial_rocks_04	terrain outdoor natural rock aerial
+material	aerial_sand	terrain sand outdoor natural aerial
+material	aerial_wood_snips	terrain outdoor natural aerial
+hdri	aerodynamics_workshop	indoor urban morning-afternoon medium contrast natural light artificial light
+hdri	afrikaans_church_exterior	outdoor natural light urban low contrast partly cloudy morning-afternoon
+hdri	afrikaans_church_interior	indoor high contrast natural light urban morning-afternoon
+hdri	aft_lounge	indoor urban sunrise-sunset clear high contrast natural light artificial light
+hdri	ahornsteig	outdoor nature midday overcast low contrast natural light
+hdri	air_museum_playground	outdoor nature morning-afternoon partly cloudy natural light high contrast
+hdri	aircraft_workshop_01	indoor urban morning-afternoon medium contrast natural light artificial light
+model	alarm_clock_01	props decorative rigged
+hdri	alkantstrand_breakwater	outdoor nature urban natural light high contrast clear skies sunrise-sunset
+hdri	alkantstrand_dawn	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	alkantstrand_radio_station	outdoor nature natural light high contrast partly cloudy midday
+hdri	alkantstrand_sunrise	outdoor nature natural light medium contrast clear sunrise-sunset
+hdri	alkantstrand_sunset	outdoor nature natural light high contrast clear sunrise-sunset
+model	all_purpose_cleaner	props containers collection: the_shed
+hdri	aloe_farm_shade_house	outdoor nature natural light medium contrast partly cloudy morning-afternoon
+hdri	alps_field	natural light outdoor nature high contrast partly cloudy morning-afternoon
+hdri	altanka	outdoor urban sunrise-sunset partly cloudy medium contrast natural light
+hdri	alte_veste_station	outdoor urban natural light low contrast overcast midday
+model	american_football	props
+material	american_walnut_veneer	wood raw wood
+model	ammo_box	industrial tools collection: project_lighthouse
+hdri	amphitheatre_zanzibar_fort	natural light outdoor urban low contrast morning-afternoon partly cloudy
+material	angli_veneer	wood raw wood
+hdri	anniversary_lounge	indoor urban medium contrast natural light artificial light
+hdri	ansteys_beach_evening	outdoor nature urban natural light artificial light low contrast overcast morning-afternoon
+model	anthurium_botany_01	plants nature collection: the_shed collection: smugglers_cove
+material	anti_skid_tiles	floor man made
+material	anti_slip_concrete	floor man made concrete plaster-concrete
+model	antique_ceramic_vase_01	decorative containers vases
+model	antique_estoc	props
+model	antique_katana_01	props
+hdri	approaching_storm	outdoor skies nature morning-afternoon partly cloudy low contrast natural light
+hdri	arboretum	outdoor nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	aristea_wreck	outdoor skies nature midday partly cloudy medium contrast natural light
+hdri	aristea_wreck_puresky	outdoor skies nature midday partly cloudy medium contrast natural light pure skies
+model	ArmChair_01	furniture seating
+hdri	art_studio	indoor urban medium contrast natural light artificial light
+hdri	artist_workshop	indoor urban midday low contrast natural light
+material	asbestos_sheet	wall man made
+material	asbestos_sheet_02	wall man made
+material	ash_veneer	wood raw wood
+material	asphalt_01	asphalt floor outdoor road
+material	asphalt_02	terrain road man made outdoor floor
+material	asphalt_03	outdoor man made dirty road asphalt
+material	asphalt_04	man made outdoor road
+material	asphalt_05	floor asphalt
+material	asphalt_06	asphalt outdoor floor road
+material	asphalt_07	floor asphalt man made road
+material	asphalt_floor	outdoor man made floor clean concrete road asphalt plaster-concrete
+material	asphalt_pit_lane	floor asphalt road
+material	asphalt_snow	outdoor man made asphalt snow
+material	asphalt_track	asphalt
+hdri	auto_service	indoor urban medium contrast artificial light
+hdri	autoshop_01	indoor urban low contrast artificial light
+hdri	autumn_crossing	outdoor nature overcast low contrast natural light
+hdri	autumn_field	outdoor natural light nature skies high contrast clear morning-afternoon
+hdri	autumn_field_puresky	outdoor natural light nature skies high contrast clear morning-afternoon pure skies
+hdri	autumn_forest_01	outdoor nature morning-afternoon low contrast natural light
+hdri	autumn_forest_02	outdoor nature midday overcast low contrast natural light
+hdri	autumn_forest_03	outdoor nature morning-afternoon overcast low contrast natural light
+hdri	autumn_forest_04	natural light outdoor nature high contrast clear sunrise-sunset
+hdri	autumn_ground	outdoor nature morning-afternoon partly cloudy medium contrast natural light
+hdri	autumn_hill_view	outdoor natural light nature skies partly cloudy morning-afternoon high contrast
+hdri	autumn_hilly_field	outdoor natural light nature skies high contrast clear morning-afternoon
+hdri	autumn_hockey	outdoor nature overcast midday low contrast natural light
+hdri	autumn_meadow	outdoor nature morning-afternoon clear high contrast natural light
+hdri	autumn_park	outdoor skies nature morning-afternoon clear high contrast natural light
+hdri	autumn_road	outdoor nature morning-afternoon overcast low contrast natural light
+hdri	aviation_museum	outdoor nature sunrise-sunset clear medium contrast natural light urban
+hdri	aviation_museum_hill	natural light outdoor skies nature clear morning-afternoon high contrast
+hdri	balcony	outdoor nature urban partly cloudy morning-afternoon medium contrast natural light
+hdri	ballawley_park	outdoor natural light nature partly cloudy high contrast morning-afternoon
+hdri	ballito_rocky_beach	outdoor nature natural light high contrast partly cloudy midday
+hdri	ballroom	indoor urban medium contrast artificial light natural light
+hdri	bambanani_sunset	outdoor natural light nature skies partly cloudy medium contrast sunrise-sunset
+hdri	bamboo_tunnel	outdoor medium contrast natural light nature midday
+material	bamboo_veneer	wood raw wood
+material	bamboo_wall	wall wood raw wood
+material	bamboo_wall_02	wood
+material	bamboo_wall_03	wood
+model	bananas	food collection: project_lighthouse nature
+hdri	bank_vault	indoor urban artificial light medium contrast
+model	bar_chair_round_01	seating furniture
+model	BarberShopChair_01	furniture seating
+material	bark_bluegum	bark natural
+material	bark_brown_01	wood outdoor natural bark
+material	bark_brown_02	wood outdoor natural bark
+model	bark_debris_01	nature ground cover plants collection: namaqualand
+material	bark_platanus	natural bark
+material	bark_willow	outdoor natural bark wood
+material	bark_willow_02	outdoor natural wood raw wood bark
+hdri	barnaslingan_01	outdoor natural light nature partly cloudy high contrast midday
+hdri	barnaslingan_02	outdoor natural light nature partly cloudy low contrast midday
+model	Barrel_01	industrial containers
+model	Barrel_02	industrial containers collection: the_shed
+model	barrel_03	industrial containers
+model	barrel_stove	industrial containers collection: hidden_alley
+model	baseball_01	props
+model	baseball_bat	props collection: hidden_alley
+material	baseball_playground	outdoor terrain sand
+hdri	basement_boxing_ring	indoor urban artificial light medium contrast
+hdri	bathroom	indoor urban medium contrast artificial light
+hdri	beach_cloudy_bridge	outdoor natural light nature urban low contrast overcast midday
+hdri	beach_parking	outdoor skies urban sunrise-sunset overcast low contrast natural light
+material	beam_wall_01	wood outdoor man made wall
+material	beige_wall_001	man made wall plaster outdoor indoor plaster-concrete
+material	beige_wall_002	man made wall plaster outdoor indoor plaster-concrete
+hdri	belfast_farmhouse	natural light outdoor nature high contrast partly cloudy morning-afternoon
+hdri	belfast_open_field	natural light outdoor nature low contrast overcast morning-afternoon
+hdri	belfast_sunset	natural light outdoor nature low contrast partly cloudy sunrise-sunset skies
+hdri	belfast_sunset_puresky	natural light outdoor nature low contrast partly cloudy sunrise-sunset skies pure skies
+hdri	bell_park_dawn	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	bell_park_pier	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	bell_tower	indoor natural light urban medium contrast morning-afternoon
+hdri	bellapais_abbey_cloister	indoor urban natural light medium contrast morning-afternoon
+hdri	bellapais_abbey_ruins	outdoor urban natural light clear morning-afternoon medium contrast
+hdri	belvedere	outdoor urban morning-afternoon partly cloudy high contrast natural light
+model	bench_vice_01	tools industrial rigged collection: the_shed
+hdri	bergen	outdoor nature morning-afternoon clear high contrast natural light
+hdri	bethnal_green_entrance	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	between_bridges	outdoor urban sunrise-sunset partly cloudy medium contrast natural light
+material	bi_stretch	fabric stretchy
+material	bicolour_gravel	floor gravel
+hdri	billiard_hall	indoor urban natural light artificial light medium contrast morning-afternoon
+model	binder_notebook	collection: project_lighthouse books props
+hdri	binnenalster	outdoor urban morning-afternoon overcast low contrast natural light
+model	binoculars	collection: project_lighthouse props tools
+hdri	birbeck_street_underpass	indoor urban morning-afternoon medium contrast natural light artificial light
+hdri	birchwood	outdoor nature sunrise-sunset clear low contrast natural light
+hdri	bismarckturm	outdoor nature sunrise-sunset partly cloudy low contrast natural light
+hdri	bismarckturm_hillside	outdoor low contrast nature natural light partly cloudy sunrise-sunset
+material	bitumen	roofing
+material	black_oak_veneer	wood raw wood
+material	black_painted_planks	wood
+material	black_walnut_veneer_01	wood raw wood
+material	black_walnut_veneer_02	wood raw wood
+material	black_walnut_veneer_03	raw wood wood
+hdri	blau_river	outdoor nature morning-afternoon partly cloudy low contrast natural light
+hdri	blaubeuren_church_square	outdoor urban night overcast medium contrast artificial light
+hdri	blaubeuren_hillside	outdoor nature morning-afternoon clear high contrast natural light
+hdri	blaubeuren_night	outdoor urban night partly cloudy high contrast artificial light
+hdri	blaubeuren_outskirts	outdoor nature morning-afternoon overcast low contrast natural light
+model	bleach_bottle	props containers collection: the_shed
+hdri	blender_institute	indoor urban low contrast artificial light
+hdri	blinds	indoor urban morning-afternoon medium contrast natural light
+hdri	blocky_photo_studio	urban indoor studio artificial light natural light low contrast
+hdri	bloem_field_sunrise	outdoor natural light nature skies clear medium contrast sunrise-sunset
+hdri	bloem_hill_01	outdoor natural light nature skies low contrast overcast midday
+hdri	bloem_hill_02	outdoor natural light nature skies low contrast overcast midday
+hdri	bloem_hill_03	outdoor natural light nature skies low contrast overcast midday
+hdri	bloem_olive_house	outdoor urban natural light high contrast midday clear
+hdri	bloem_train_track_clear	outdoor natural light nature clear high contrast morning-afternoon
+hdri	bloem_train_track_cloudy	nature outdoor natural light partly cloudy low contrast morning-afternoon urban
+hdri	blouberg_sunrise_1	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light collection: smugglers_cove
+hdri	blouberg_sunrise_2	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+material	blue_floor_tiles_01	floor man made outdoor dirty brick
+hdri	blue_grotto	outdoor nature morning-afternoon clear low contrast natural light
+hdri	blue_lagoon	outdoor skies urban morning-afternoon partly cloudy high contrast natural light
+hdri	blue_lagoon_night	outdoor urban night partly cloudy high contrast artificial light
+hdri	blue_lagoon_sunny	outdoor urban natural light high contrast partly cloudy midday
+material	blue_metal_plate	metal industrial
+material	blue_painted_planks	wood wall man made dirty
+hdri	blue_photo_studio	studio indoor artificial light natural light urban medium contrast midday
+material	blue_plaster_wall	outdoor wall plaster-concrete
+material	blue_plaster_weathered	wall man made plaster outdoor
+hdri	boiler_room	indoor urban low contrast natural light artificial light
+model	bolt_action_rifle_7_62	collection: project_lighthouse weapons firearms
+model	bolt_cutters_01	tools industrial props rigged collection: the_shed
+hdri	boma	indoor urban natural light medium contrast morning-afternoon
+model	book_encyclopedia_set_01	props decorative books
+material	book_pattern	fabric cotton
+model	boombox	appliances electronics collection: hidden_alley
+hdri	borghese_gardens	outdoor nature morning-afternoon partly cloudy high contrast natural light
+model	boulder_01	rocks nature collection: verdant_trail
+material	box_profile_metal_sheet	wall outdoor roofing
+model	brass_blowtorch	props tools
+model	brass_candleholders	decorative lighting
+model	brass_diya_lantern	decorative lighting
+model	brass_goblets	props dishes decorative containers
+model	brass_pan_01	props containers decorative dishes
+model	brass_pot_01	props containers decorative
+model	brass_pot_02	props dishes containers decorative
+model	brass_vase_01	decorative vases
+model	brass_vase_02	decorative vases
+model	brass_vase_03	containers props decorative vases
+model	brass_vase_04	containers props vases dishes
+hdri	braustuble_alley	outdoor urban natural light low contrast overcast midday
+material	brick_4	wall man made dirty outdoor brick
+material	brick_crosswalk	floor brick
+hdri	brick_factory_01	outdoor nature morning-afternoon clear high contrast natural light
+hdri	brick_factory_02	clear high contrast morning-afternoon natural light nature outdoor
+material	brick_floor	floor man made dirty outdoor brick
+material	brick_floor_003	floor brick man made outdoor indoor clean wall
+material	brick_floor_02	floor man made
+material	brick_floor_04	outdoor wall brick dirty man made
+material	brick_gravel	outdoor gravel brick
+material	brick_moss_001	outdoor floor man made brick road
+material	brick_pavement	brick cobblestone dirty man made road
+material	brick_pavement_02	floor man made brick
+material	brick_pavement_03	floor brick man made
+material	brick_pavement_04	outdoor man made floor
+material	brick_villa_floor	floor man made outdoor
+material	brick_wall_001	brick man made outdoor indoor clean wall
+material	brick_wall_003	brick wall man made outdoor indoor clean
+material	brick_wall_005	man made wall brick
+material	brick_wall_006	outdoor man made wall brick
+material	brick_wall_02	wall brick outdoor man made
+material	brick_wall_04	outdoor man made wall brick plaster-concrete
+material	brick_wall_07	wall brick man made
+material	brick_wall_08	brick wall outdoor man made
+material	brick_wall_09	wall man made brick
+material	brick_wall_10	wall brick
+material	brick_wall_11	wall brick
+material	brick_wall_12	wall brick
+material	brick_wall_13	wall brick indoor
+material	broken_brick_wall	wall brick
+material	broken_wall	rock outdoor indoor wall man made
+model	bronze_ray_statue	decorative collection: project_lighthouse
+model	bronze_shark_statue	decorative collection: project_lighthouse
+model	bronze_whale_statue	decorative collection: project_lighthouse
+material	brown_brick_02	brick wall outdoor indoor clean man made
+material	brown_floor_tiles	tiles floor
+material	brown_leather	fabric leather
+material	brown_mud	terrain natural outdoor
+material	brown_mud_02	terrain natural outdoor
+material	brown_mud_03	terrain natural outdoor
+material	brown_mud_dry	terrain natural outdoor collection: the_shed
+material	brown_mud_leaves_01	terrain natural outdoor
+material	brown_mud_rocks_01	terrain natural outdoor
+hdri	brown_photostudio_01	indoor urban natural light artificial light medium contrast studio low contrast
+hdri	brown_photostudio_02	urban studio indoor artificial light natural light medium contrast
+hdri	brown_photostudio_03	indoor studio natural light urban low contrast morning-afternoon
+hdri	brown_photostudio_04	studio natural light indoor urban midday low contrast
+hdri	brown_photostudio_05	indoor natural light urban morning-afternoon low contrast studio
+hdri	brown_photostudio_06	indoor studio urban natural light medium contrast
+hdri	brown_photostudio_07	natural light studio indoor medium contrast urban
+material	brown_planks_03	wood man made indoor outdoor clean wall
+material	brown_planks_04	wood man made indoor outdoor clean wall
+material	brown_planks_05	wood outdoor indoor clean wall man made
+material	brown_planks_07	wood outdoor indoor clean wall man made
+material	brown_planks_08	wood outdoor indoor clean wall man made
+material	brown_planks_09	wood outdoor indoor clean wall man made
+material	brushed_concrete	man made dirty floor plaster-concrete concrete
+material	brushed_concrete_03	outdoor man made floor plaster-concrete concrete
+material	brushed_concrete_04	outdoor man made plaster-concrete concrete
+material	brushed_concrete_2	man made dirty concrete floor plaster-concrete
+hdri	bryanston_park_sunrise	outdoor natural light nature partly cloudy low contrast sunrise-sunset
+hdri	buikslotermeerplein	outdoor urban partly cloudy natural light low contrast morning-afternoon
+model	bull_head	decorative
+model	bunsen_burner	collection: project_lighthouse props industrial tools
+material	burned_ground_01	terrain outdoor natural
+hdri	burnt_warehouse	natural light indoor urban medium contrast
+hdri	bush_restaurant	indoor urban medium contrast natural light
+material	byzantine_stone_wall	wall outdoor man made plaster-concrete
+material	caban	fabric wool fleece
+hdri	cabin	indoor urban high contrast artificial light
+model	caged_hanging_light	collection: project_lighthouse lighting industrial
+model	calathea_orbifolia_01	plants nature ground cover collection: smugglers_cove
+hdri	cambridge	outdoor urban midday overcast low contrast natural light
+hdri	camdeboo_road	outdoor nature natural light high contrast clear sunrise-sunset
+model	Camera_01	props electronics
+model	can_rusted	containers collection: the_shed
+hdri	canary_wharf	outdoor urban morning-afternoon partly cloudy low contrast natural light
+hdri	cannon	outdoor skies nature midday overcast low contrast natural light
+model	cannon_01	props rigged collection: smugglers_cove
+hdri	cape_hill	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light
+hdri	cape_recife_beach	outdoor nature natural light high contrast clear midday skies
+hdri	cape_recife_lighthouse	outdoor nature natural light high contrast clear midday
+hdri	cape_recife_rock_pools	outdoor nature natural light high contrast clear midday
+hdri	cape_st_blaize_cave	outdoor nature natural light medium contrast clear sunrise-sunset
+model	cardboard_box_01	industrial containers collection: the_shed
+hdri	carpentry_shop_01	indoor urban high contrast artificial light
+hdri	carpentry_shop_02	indoor urban high contrast artificial light
+model	carrot_cake	food props
+model	carved_wooden_elephant	props decorative
+model	carved_wooden_plate	props decorative dishes
+model	CashRegister_01	appliances props
+model	cassette_player	props electronics
+hdri	castel_st_angelo_roof	outdoor low contrast natural light urban overcast morning-afternoon
+material	castle_brick_01	brick outdoor man made wall dirty
+material	castle_brick_02_red	brick outdoor man made wall dirty
+material	castle_brick_02_white	brick outdoor indoor wall dirty man made
+material	castle_brick_07	brick outdoor man made indoor wall dirty
+material	castle_brick_broken_06	brick outdoor man made indoor wall
+material	castle_wall_slates	rock outdoor wall clean man made
+material	castle_wall_varriation	rock wall outdoor clean man made
+hdri	castle_zavelstein_cellar	natural light indoor urban high contrast
+hdri	cave_wall	outdoor indoor nature morning-afternoon medium contrast natural light
+hdri	cayley_interior	indoor urban sunrise-sunset artificial light natural light high contrast
+hdri	cayley_lookout	outdoor skies nature morning-afternoon partly cloudy medium contrast natural light
+hdri	cedar_bridge	outdoor skies urban partly cloudy morning-afternoon low contrast natural light
+hdri	cedar_bridge_2	natural light outdoor urban high contrast partly cloudy midday skies
+hdri	cedar_bridge_sunset_1	outdoor natural light skies partly cloudy sunrise-sunset medium contrast urban
+hdri	cedar_bridge_sunset_2	outdoor natural light urban partly cloudy sunrise-sunset skies low contrast
+model	ceiling_fan	appliances electronics
+material	ceiling_interior	indoor man made
+model	celandine_01	nature plants ground cover flowers
+model	cement_bag	props collection: project_lighthouse
+model	ceramic_pot	containers props decorative dishes collection: project_lighthouse
+material	ceramic_roof_01	roofing outdoor man made dirty
+model	ceramic_vase_01	vases containers decorative
+model	ceramic_vase_02	decorative containers vases
+model	ceramic_vase_03	containers decorative vases
+model	ceramic_vase_04	containers decorative vases
+hdri	champagne_castle_1	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+model	Chandelier_01	lighting decorative
+model	Chandelier_02	lighting
+model	Chandelier_03	lighting decorative
+hdri	chapel_day	indoor urban artificial light natural light low contrast midday
+hdri	chapmans_drive	outdoor nature morning-afternoon clear high contrast natural light
+hdri	charolettenbrunn_park	outdoor natural light nature partly cloudy high contrast midday
+material	checkered_pavement_tiles	floor man made tiles
+model	CheeseBox_01	props containers collection: the_shed
+model	cheiridopsis_succulent	collection: namaqualand nature plants ground cover
+model	chemistry_set	collection: project_lighthouse industrial props tools
+material	cherry_veneer	wood raw wood
+model	chess_set	decorative props
+hdri	childrens_hospital	indoor urban high contrast artificial light
+model	chinese_armchair	furniture seating
+model	chinese_cabinet	shelves furniture
+material	chinese_cedar_bark	natural bark
+model	chinese_chandelier	lighting decorative
+model	chinese_commode	furniture shelves
+model	chinese_console_table	table furniture
+hdri	chinese_garden	outdoor nature morning-afternoon clear high contrast natural light
+material	chinese_hackberry_bark	natural bark
+model	chinese_screen_panels	furniture
+model	chinese_sofa	furniture seating
+model	chinese_stool	seating furniture
+model	chinese_tea_table	table furniture
+material	chipped_concrete	floor man made plaster-concrete
+hdri	christmas_photo_studio_01	indoor urban night high contrast artificial light studio
+hdri	christmas_photo_studio_02	indoor studio urban medium contrast artificial light
+hdri	christmas_photo_studio_03	indoor studio urban artificial light medium contrast night
+hdri	christmas_photo_studio_04	indoor studio urban night low contrast artificial light
+hdri	christmas_photo_studio_05	indoor studio morning-afternoon natural light artificial light low contrast urban
+hdri	christmas_photo_studio_06	medium contrast urban indoor artificial light studio
+hdri	christmas_photo_studio_07	artificial light studio urban indoor medium contrast high contrast
+material	church_bricks_02	brick man made outdoor
+material	church_bricks_03	brick man made outdoor
+hdri	church_meeting_room	indoor low contrast natural light urban morning-afternoon
+hdri	church_museum	indoor natural light urban medium contrast morning-afternoon
+hdri	church_museum_table	indoor urban natural light high contrast morning-afternoon
+hdri	church_stairway	indoor natural light high contrast urban morning-afternoon artificial light
+model	cigarette_case	collection: project_lighthouse props
+model	cigarette_pack	containers props collection: project_lighthouse
+hdri	cinema_hall	indoor urban medium contrast artificial light
+hdri	cinema_lobby	indoor urban medium contrast artificial light
+model	circuit_board	collection: project_lighthouse electronics
+hdri	circus_arena	indoor urban medium contrast artificial light
+hdri	circus_maximus_1	outdoor skies nature morning-afternoon partly cloudy low contrast natural light
+hdri	circus_maximus_2	outdoor skies nature midday clear high contrast natural light
+hdri	citrus_orchard	outdoor natural light nature skies partly cloudy sunrise-sunset low contrast
+hdri	citrus_orchard_puresky	outdoor natural light nature skies partly cloudy sunrise-sunset low contrast pure skies
+hdri	citrus_orchard_road	outdoor natural light nature partly cloudy sunrise-sunset skies low contrast
+hdri	citrus_orchard_road_puresky	outdoor natural light nature partly cloudy sunrise-sunset skies low contrast pure skies
+hdri	clarens_midday	natural light nature outdoor low contrast midday partly cloudy skies
+hdri	clarens_night_01	natural light nature outdoor partly cloudy high contrast skies night
+hdri	clarens_night_02	natural light outdoor nature partly cloudy high contrast skies night
+hdri	clark_bay_beach_night	outdoor nature urban artificial light high contrast partly cloudy night
+model	classic_laptop	collection: project_lighthouse office electronics
+model	ClassicConsole_01	furniture table
+model	ClassicNightstand_01	furniture table
+material	clay_block_wall	wall man made
+material	clay_floor_001	floor man made plaster-concrete dirty
+material	clay_plaster	wall man made plaster-concrete outdoor
+material	clay_roof_tiles	roofing
+material	clay_roof_tiles_02	man made roofing outdoor
+material	clay_roof_tiles_03	man made outdoor roofing
+material	clean_asphalt	floor asphalt
+material	clean_pebbles	rock natural outdoor
+model	cleaner_tin_01	containers tools industrial collection: the_shed
+material	cliff_side	outdoor rock natural collection: namaqualand
+hdri	cliffside	outdoor nature midday clear high contrast natural light
+hdri	climbing_gym	indoor urban artificial light medium contrast
+material	climbing_wall	wall man made indoor
+material	climbing_wall_02	wall man made concrete indoor plaster-concrete
+material	climbing_wall_base	wall man made indoor
+model	clipboard	collection: project_lighthouse office props
+hdri	cloud_layers	outdoor skies nature midday partly cloudy natural light high contrast
+hdri	cloudy_cliffside_road	outdoor nature urban midday overcast low contrast natural light
+hdri	cloudy_netted_nursery	medium contrast natural light nature outdoor partly cloudy midday
+hdri	cloudy_vondelpark	outdoor nature midday overcast low contrast natural light
+material	coast_land_rocks_01	outdoor natural terrain aerial sand collection: smugglers_cove
+model	coast_land_rocks_02	nature rocks collection: smugglers_cove
+model	coast_land_rocks_03	nature rocks collection: smugglers_cove
+model	coast_land_rocks_04	nature rocks collection: smugglers_cove
+model	coast_line_01	nature rocks collection: smugglers_cove
+model	coast_line_02	nature rocks collection: smugglers_cove
+model	coast_rocks_01	nature rocks collection: smugglers_cove
+model	coast_rocks_02	nature rocks collection: smugglers_cove
+model	coast_rocks_03	nature rocks collection: smugglers_cove
+model	coast_rocks_05	nature rocks collection: smugglers_cove collection: verdant_trail
+material	coast_sand_01	outdoor terrain sand natural aerial collection: smugglers_cove collection: verdant_trail
+material	coast_sand_02	outdoor terrain sand natural collection: smugglers_cove aerial
+material	coast_sand_03	sand terrain rock outdoor natural collection: smugglers_cove
+material	coast_sand_04	outdoor terrain sand natural
+material	coast_sand_05	sand natural terrain dirty rock outdoor aerial
+material	coast_sand_rocks_02	outdoor natural terrain aerial rock collection: smugglers_cove
+model	coastal_cliff_01	nature collection: smugglers_cove
+model	coastal_cliff_02	nature collection: smugglers_cove collection: verdant_trail
+model	coastal_cliff_04	nature rocks collection: smugglers_cove collection: verdant_trail
+hdri	coastal_rocks	outdoor nature natural light low contrast clear skies sunrise-sunset
+material	coated_pine	wood
+material	coated_pine_02	wood
+material	cobblestone_01	floor man made outdoor dirty cobblestone
+material	cobblestone_02	man made floor outdoor cobblestone
+material	cobblestone_03	floor man made dirty cobblestone
+material	cobblestone_04	floor man made cobblestone plaster-concrete concrete
+material	cobblestone_05	floor man made outdoor dirty road cobblestone
+material	cobblestone_color	floor man made outdoor dirty cobblestone
+material	cobblestone_embedded_asphalt	floor man made asphalt
+material	cobblestone_floor_001	road man made outdoor dirty floor cobblestone
+material	cobblestone_floor_01	outdoor floor man made dirty cobblestone
+material	cobblestone_floor_02	floor outdoor man made cobblestone
+material	cobblestone_floor_03	floor outdoor dirty man made cobblestone
+material	cobblestone_floor_04	floor outdoor dirty man made cobblestone
+material	cobblestone_floor_05	floor outdoor dirty man made road cobblestone
+material	cobblestone_floor_06	floor cobblestone man made dirty
+material	cobblestone_floor_07	floor outdoor man made dirty cobblestone
+material	cobblestone_floor_08	road floor man made dirty cobblestone
+material	cobblestone_floor_09	floor cobblestone
+material	cobblestone_floor_13	floor outdoor man made dirty cobblestone
+material	cobblestone_large_01	floor outdoor man made road cobblestone
+hdri	cobblestone_parish_road	outdoor urban natural light low contrast overcast morning-afternoon
+material	cobblestone_pavement	floor cobblestone
+material	cobblestone_square	floor outdoor man made dirty cobblestone
+hdri	cobblestone_street_night	outdoor night urban artificial light high contrast clear
+model	coffee_table_round_01	furniture table
+model	CoffeeCart_01	appliances props furniture office
+model	CoffeeTable_01	furniture table
+hdri	colorful_studio	indoor urban high contrast artificial light
+hdri	colosseum	outdoor urban morning-afternoon clear high contrast natural light
+hdri	combination_room	indoor urban medium contrast natural light artificial light
+model	combination_wrench	collection: project_lighthouse tools industrial
+hdri	comfy_cafe	indoor urban low contrast artificial light
+model	compost_bag_02	containers industrial collection: the_shed
+model	compost_bags	props collection: the_shed
+material	concrete	plaster-concrete man made dirty outdoor wall concrete
+material	concrete_block_wall	wall man made concrete plaster-concrete
+material	concrete_block_wall_02	wall man made concrete plaster-concrete dirty
+material	concrete_block_wall_03	outdoor man made concrete plaster-concrete
+material	concrete_brick_wall_001	sandstone wall man made outdoor indoor brick
+model	concrete_cat_statue	decorative
+material	concrete_debris	man made plaster-concrete concrete plaster
+material	concrete_floor	outdoor man made floor plaster-concrete concrete
+material	concrete_floor_01	concrete clean plaster-concrete man made outdoor
+material	concrete_floor_02	concrete plaster-concrete dirty man made outdoor indoor wall floor
+material	concrete_floor_03	man made floor outdoor
+material	concrete_floor_damaged_01	floor man made concrete plaster-concrete
+material	concrete_floor_painted	concrete outdoor wall floor plaster-concrete dirty plaster man made
+material	concrete_floor_worn_001	floor man made indoor dirty concrete plaster-concrete
+material	concrete_floor_worn_02	floor man made concrete plaster-concrete
+material	concrete_layers	wall plaster-concrete outdoor
+material	concrete_layers_02	man made concrete plaster-concrete
+material	concrete_moss	floor concrete plaster-concrete
+material	concrete_panels	man made outdoor wall plaster-concrete
+material	concrete_pavement	floor man made concrete plaster-concrete
+material	concrete_pavement_02	outdoor road cobblestone
+material	concrete_pavement_03	floor man made concrete outdoor plaster-concrete
+material	concrete_pavers	floor man made
+material	concrete_pavers_02	concrete outdoor floor
+material	concrete_pavers_03	concrete outdoor floor plaster-concrete
+model	concrete_road_barrier	industrial structures collection: hidden_alley
+model	concrete_road_barrier_02	industrial structures collection: hidden_alley
+material	concrete_rock_path	outdoor man made dirty floor concrete rock plaster-concrete
+material	concrete_slab_wall	wall concrete plaster-concrete
+material	concrete_slab_wall_02	outdoor man made plaster-concrete concrete wall
+material	concrete_tile_facade	wall man made concrete plaster-concrete
+material	concrete_tiles	floor man made outdoor concrete plaster-concrete
+material	concrete_tiles_02	floor tiles concrete plaster-concrete
+hdri	concrete_tunnel	indoor urban high contrast artificial light
+hdri	concrete_tunnel_02	indoor urban midday medium contrast natural light
+material	concrete_wall_001	outdoor man made wall plaster concrete plaster-concrete collection: the_shed
+material	concrete_wall_003	man made wall concrete plaster outdoor dirty plaster-concrete
+material	concrete_wall_004	man made wall plaster-concrete concrete collection: the_shed
+material	concrete_wall_005	outdoor wall concrete plaster-concrete
+material	concrete_wall_006	man made wall dirty plaster-concrete concrete
+material	concrete_wall_007	outdoor man made wall plaster-concrete concrete plaster
+material	concrete_wall_008	outdoor man made wall plaster-concrete concrete plaster
+material	concrete_wall_009	outdoor man made wall plaster-concrete
+hdri	construction_yard	outdoor urban morning-afternoon partly cloudy high contrast natural light
+material	container_side	man made metal
+material	coral_fort_wall_01	wall outdoor man made rock plaster plaster-concrete dirty
+material	coral_fort_wall_02	wall man made outdoor dirty plaster-concrete concrete plaster
+material	coral_fort_wall_03	outdoor wall man made rock
+material	coral_gravel	terrain outdoor rock natural
+material	coral_ground_02	terrain outdoor rock natural
+material	coral_mud_01	terrain outdoor road natural
+material	coral_stone_wall	wall man made
+material	corrugated_iron	man made roofing wall metal
+material	corrugated_iron_02	man made wall metal
+material	corrugated_iron_03	wall man made metal
+material	cotton_jersey	fabric cotton stretchy
+hdri	country_club	indoor urban natural light high contrast morning-afternoon
+hdri	countrytrax_midday	outdoor natural light nature clear high contrast midday
+hdri	courtyard	outdoor urban morning-afternoon clear medium contrast natural light
+hdri	courtyard_night	outdoor urban night clear high contrast artificial light
+model	covered_car	props industrial collection: hidden_alley
+hdri	cowboy_town_hall	indoor urban natural light artificial light medium contrast morning-afternoon
+hdri	cowboy_town_saloon	indoor urban artificial light natural light medium contrast morning-afternoon
+material	cracked_concrete	floor man made concrete plaster-concrete
+material	cracked_concrete_02	man made floor plaster-concrete
+material	cracked_concrete_wall	outdoor man made wall dirty brick plaster-concrete plaster
+material	cracked_red_ground	outdoor natural dirty floor sand
+hdri	creepy_bathroom	indoor urban artificial light night low contrast
+material	crepe_georgette	fabric crepe
+material	crepe_satin	fabric crepe satin
+model	croissant	props food
+model	cross_pein_hammer	collection: project_lighthouse props tools
+hdri	crossfit_gym	indoor urban artificial light medium contrast
+hdri	crosswalk	outdoor urban morning-afternoon clear high contrast natural light
+model	crowbar_01	tools industrial props collection: the_shed
+hdri	crystal_falls	outdoor nature clear midday high contrast natural light
+model	crystalline_iceplant	nature plants ground cover collection: namaqualand
+material	curly_teddy_checkered	fabric fur
+material	curly_teddy_natural	fabric fur
+hdri	cyclorama_hard_light	studio indoor high contrast urban artificial light
+hdri	dalkey_view	low contrast partly cloudy overcast outdoor natural light nature morning-afternoon
+hdri	dam_bridge	overcast natural light outdoor urban low contrast
+hdri	dam_road	outdoor nature partly cloudy sunrise-sunset medium contrast natural light
+hdri	dam_wall	natural light outdoor nature partly cloudy high contrast midday
+material	damaged_concrete_floor	floor concrete dirty man made plaster-concrete
+material	damaged_concrete_floor_02	concrete floor plaster-concrete
+material	damaged_concrete_floor_03	floor concrete plaster-concrete
+material	damaged_plaster	wall brick plaster-concrete
+material	damp_beach_sand	outdoor natural
+material	damp_beach_sand_02	outdoor sand
+material	damp_sand	outdoor sand
+hdri	dancing_hall	urban medium contrast indoor artificial light
+model	dandelion_01	plants flowers nature ground cover
+hdri	dark_autumn_forest	natural light outdoor nature medium contrast sunrise-sunset
+material	dark_brick_wall	outdoor man made wall brick
+material	dark_paneled_wood	wood
+material	dark_planks	wood outdoor wall man made
+material	dark_rock	natural outdoor rock
+material	dark_rock_02	outdoor natural rock
+material	dark_wood	wood indoor
+material	dark_wooden_planks	floor man made indoor wood raw wood
+model	dartboard	props decorative wall decoration collection: the_shed
+material	dashed_anti_skid_tiles	floor man made
+hdri	de_balie	indoor urban medium contrast artificial light
+model	dead_quiver_branch_01	nature plants ground cover collection: namaqualand
+model	dead_quiver_branch_02	nature collection: namaqualand plants ground cover
+model	dead_quiver_trunk	collection: namaqualand nature trees
+model	dead_tree_trunk	nature plants ground cover collection: pine_forest collection: verdant_trail
+model	dead_tree_trunk_02	nature plants trees collection: verdant_trail
+hdri	debris_basement_corridor	indoor urban artificial light high contrast
+hdri	decor_shop	indoor urban morning-afternoon medium contrast artificial light
+model	decorative_book_set_01	props decorative books
+material	decrepit_wallpaper	wall man made
+material	defense_wall	wall rock outdoor man made
+material	defense_wall_02	outdoor wall rock man made aerial
+hdri	delta_2	outdoor skies nature midday partly cloudy high contrast natural light
+material	denim_fabric	fabric denim
+material	denim_fabric_03	fabric denim
+material	denim_fabric_04	fabric denim
+material	denim_fabric_05	fabric denim
+material	denim_fabric_06	fabric denim
+material	denmin_fabric_02	fabric denim
+material	dense_sand	outdoor sand natural
+hdri	derelict_airfield_01	outdoor natural light nature partly cloudy high contrast morning-afternoon
+hdri	derelict_airfield_02	outdoor natural light nature urban partly cloudy morning-afternoon high contrast
+hdri	derelict_highway_midday	midday natural light outdoor nature clear high contrast
+hdri	derelict_highway_noon	outdoor nature midday clear high contrast natural light
+hdri	derelict_overpass	outdoor skies urban morning-afternoon partly cloudy high contrast natural light
+hdri	derelict_underpass	outdoor urban midday clear low contrast natural light
+model	desk_lamp_arm_01	lighting rigged collection: the_shed
+material	diagonal_parquet	floor man made wood indoor
+material	diamond_concrete_pavers	man made outdoor plaster-concrete
+model	didelta_spinosa	plants collection: namaqualand
+model	digital_wrist_watch	collection: project_lighthouse props electronics
+hdri	dikhololo_night	outdoor nature night clear low contrast natural light
+hdri	dikhololo_sunset	outdoor nature sunrise-sunset partly cloudy low contrast natural light
+model	dining_chair_02	furniture seating
+model	dining_table	collection: project_lighthouse furniture table
+material	dirt	floor dirty sand
+material	dirt_aerial_02	terrain outdoor sand natural aerial
+material	dirt_aerial_03	terrain outdoor sand natural aerial
+hdri	dirt_bike_track_01	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+material	dirt_floor	outdoor natural terrain collection: verdant_trail
+material	dirty_carpet	floor fabric carpet
+material	dirty_concrete	concrete outdoor floor man made sand dirty plaster-concrete
+model	dirty_football	props
+material	dirty_tiles	floor tiles
+material	distressed_painted_planks	man made wood
+hdri	distribution_board	natural light urban medium contrast indoor morning-afternoon
+hdri	docklands_01	low contrast partly cloudy urban natural light outdoor morning-afternoon
+hdri	docklands_02	high contrast clear urban outdoor natural light morning-afternoon
+hdri	donkin_reserve	outdoor urban artificial light high contrast overcast night
+material	double_brick_floor	man made plaster-concrete brick
+hdri	drachenfels_cellar	indoor nature urban medium contrast natural light
+hdri	drackenstein_quarry	outdoor skies partly cloudy nature natural light low contrast sunrise-sunset
+hdri	drackenstein_quarry_puresky	outdoor skies partly cloudy nature natural light low contrast sunrise-sunset pure skies
+model	drain_cleaner	industrial props tools
+hdri	drakensberg_solitary_mountain	natural light outdoor nature skies clear morning-afternoon high contrast
+hdri	drakensberg_solitary_mountain_puresky	natural light outdoor nature skies clear morning-afternoon high contrast pure skies
+model	drawer_cabinet	furniture
+hdri	dreifaltigkeitsberg	outdoor skies nature natural light midday clear
+hdri	dresden_moat	outdoor nature overcast low contrast natural light
+hdri	dresden_square	outdoor urban morning-afternoon partly cloudy low contrast natural light
+hdri	dresden_station_night	indoor urban night medium contrast artificial light
+model	Drill_01	props tools electronics collection: the_shed
+model	drill_press_01	collection: project_lighthouse appliances electronics industrial tools
+hdri	driving_school	outdoor skies urban morning-afternoon partly cloudy high contrast natural light
+model	dry_branches_medium_01	props nature plants ground cover collection: pine_forest collection: verdant_trail
+hdri	dry_cracked_lake	natural light outdoor nature high contrast skies partly cloudy morning-afternoon
+material	dry_decay_leaves	outdoor natural terrain
+hdri	dry_field	outdoor skies nature partly cloudy morning-afternoon high contrast natural light
+material	dry_ground_01	terrain outdoor natural
+material	dry_ground_rocks	terrain outdoor natural
+hdri	dry_hay_field	outdoor nature partly cloudy natural light midday low contrast
+hdri	dry_meadow	high contrast outdoor partly cloudy natural light nature morning-afternoon
+material	dry_mud_field_001	outdoor terrain natural
+hdri	dry_orchard_meadow	outdoor natural light nature partly cloudy high contrast morning-afternoon
+model	dry_quiver_leaf	nature plants ground cover collection: namaqualand
+material	dry_river_pebbles	outdoor natural rock
+material	dry_riverbed_rock	floor natural terrain rock outdoor
+hdri	durban_north_beach	outdoor urban natural light low contrast overcast sunrise-sunset
+hdri	durban_pier_dawn	outdoor urban artificial light natural light high contrast overcast sunrise-sunset
+hdri	dusseldorf_bridge	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+model	dustpan	collection: project_lighthouse props tools
+model	dutch_ship_large_01	ships collection: smugglers_cove
+model	dutch_ship_large_02	ships collection: smugglers_cove
+model	dutch_ship_medium	ships collection: smugglers_cove
+hdri	ehingen_hillside	natural light outdoor nature high contrast skies sunrise-sunset partly cloudy
+hdri	ehingen_hillside_02	natural light outdoor nature high contrast partly cloudy morning-afternoon skies
+hdri	eilenriede_labyrinth	outdoor nature overcast low contrast natural light
+hdri	eilenriede_park	outdoor nature sunrise-sunset partly cloudy low contrast natural light
+model	electric_stove	electronics appliances rigged props
+material	embedded_plank_flooring	floor man made plaster-concrete wood
+material	embedded_rock_floor	floor man made plaster-concrete rock
+hdri	emmarentia	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	empty_play_room	indoor urban natural light artificial light medium contrast morning-afternoon
+hdri	empty_warehouse_01	indoor urban morning-afternoon medium contrast artificial light
+hdri	empty_workshop	medium contrast indoor urban midday natural light
+hdri	en_suite	indoor urban artificial light high contrast
+hdri	entrance_hall	indoor urban midday medium contrast natural light artificial light
+hdri	epping_forest_01	outdoor nature midday partly cloudy medium contrast natural light
+hdri	epping_forest_02	outdoor nature midday partly cloudy medium contrast natural light
+hdri	etzwihl	outdoor sunrise-sunset skies natural light nature partly cloudy low contrast
+material	eucalyptus_bark	bark natural outdoor
+material	european_walnut_veneer_04	wood raw wood
+material	european_walnut_veneer_05	wood raw wood
+hdri	evening_field	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset
+hdri	evening_meadow	outdoor nature morning-afternoon partly cloudy natural light medium contrast
+hdri	evening_museum_courtyard	outdoor natural light urban low contrast partly cloudy morning-afternoon artificial light
+hdri	evening_road_01	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	evening_road_01_puresky	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light pure skies
+hdri	events_hall_interior	indoor medium contrast urban natural light midday
+material	excavated_soil_wall	outdoor wall sand
+model	exterior_aircon_unit	appliances industrial electronics collection: hidden_alley
+material	exterior_wall_cladding	outdoor man made brick
+material	exterior_wall_cladding_02	outdoor man made wall brick
+material	exterior_wall_cladding_03	outdoor man made wall plaster-concrete
+material	fabric_leather_01	fabric leather
+material	fabric_leather_02	fabric leather
+material	fabric_pattern_05	fabric cotton
+material	fabric_pattern_07	fabric cotton
+material	factory_brick	brick man made clean indoor outdoor
+material	factory_wall	metal outdoor wall clean roofing man made
+hdri	factory_yard	outdoor urban morning-afternoon partly cloudy low contrast natural light
+model	fancy_picture_frame_01	decorative wall decoration
+model	fancy_picture_frame_02	decorative wall decoration
+hdri	farm_field	natural light outdoor nature partly cloudy low contrast midday skies
+hdri	farm_field_puresky	natural light outdoor nature partly cloudy low contrast midday skies pure skies
+material	farm_furrows	outdoor floor
+hdri	farm_road	outdoor natural light nature skies low contrast overcast midday
+material	farm_soil	floor natural dirty
+hdri	farm_sunset	outdoor natural light nature clear sunrise-sunset skies low contrast
+hdri	farmland_overcast	outdoor low contrast natural light nature skies overcast morning-afternoon
+material	faux_fur_geometric	fabric fur
+hdri	felsenlabyrinth	outdoor nature morning-afternoon clear low contrast natural light
+model	fern_02	plants nature collection: smugglers_cove collection: pine_forest
+hdri	ferndale_studio_01	studio indoor artificial light urban high contrast
+hdri	ferndale_studio_02	studio indoor artificial light urban high contrast
+hdri	ferndale_studio_03	studio indoor artificial light urban medium contrast
+hdri	ferndale_studio_04	studio indoor artificial light urban medium contrast
+hdri	ferndale_studio_05	studio indoor artificial light urban high contrast
+hdri	ferndale_studio_06	studio indoor artificial light urban high contrast
+hdri	ferndale_studio_07	studio indoor artificial light urban medium contrast
+hdri	ferndale_studio_08	studio indoor artificial light urban medium contrast
+hdri	ferndale_studio_09	studio indoor artificial light urban high contrast
+hdri	ferndale_studio_10	studio indoor artificial light urban high contrast
+hdri	ferndale_studio_11	studio indoor artificial light urban medium contrast
+hdri	ferndale_studio_12	studio indoor artificial light urban medium contrast
+hdri	festival_island_dusk	outdoor urban natural light low contrast partly cloudy sunrise-sunset
+material	fever_tree_bark	outdoor natural
+model	filmstrip_projector_8mm	electronics appliances collection: project_lighthouse
+material	fine_grained_wood	wood man made dirty raw wood
+model	fir_sapling	nature plants trees collection: pine_forest
+model	fir_sapling_medium	plants nature trees collection: pine_forest
+model	fir_tree_01	nature plants trees collection: pine_forest
+model	fire_alarm	collection: project_lighthouse industrial office wall decoration
+model	fire_hydrant	industrial structures collection: hidden_alley
+hdri	fireplace	indoor urban night high contrast artificial light
+hdri	fish_eagle_hill	outdoor nature partly cloudy sunrise-sunset medium contrast natural light
+hdri	fish_hoek_beach	outdoor skies nature sunrise-sunset overcast low contrast natural light
+model	fish_knife	collection: project_lighthouse props
+model	fishermans_hat	collection: project_lighthouse props
+material	flamed_black_veneer	wood raw wood
+hdri	flamingo_pan	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset
+model	flathead_screwdriver	tools props industrial collection: the_shed
+model	flood_lights	lighting industrial electronics
+material	floor_bricks_02	floor outdoor man made dirty brick
+material	floor_klinkers_01	floor brick outdoor dirty man made
+material	floor_klinkers_04	floor brick outdoor dirty man made wall
+material	floor_pattern_01	floor road outdoor man made dirty cobblestone
+material	floor_pattern_02	floor road outdoor man made cobblestone
+material	floor_pavement	man made dirty brick floor outdoor
+material	floor_pebbles_01	terrain outdoor natural
+material	floor_tiles_02	floor wall outdoor indoor clean man made
+material	floor_tiles_04	floor wall outdoor indoor clean man made
+material	floor_tiles_06	floor indoor clean man made
+material	floor_tiles_08	floor clean indoor outdoor man made
+material	floor_tiles_09	floor outdoor man made clean
+material	floral_jacquard	fabric jacquard
+hdri	floral_tent	indoor nature urban midday medium contrast natural light
+material	flour	man made food clean
+model	flower_empodium	nature plants flowers ground cover collection: namaqualand
+model	flower_gazania	nature plants flowers ground cover collection: namaqualand
+model	flower_heliophila	nature plants ground cover grass collection: namaqualand
+hdri	flower_hillside	outdoor nature morning-afternoon partly cloudy low contrast natural light
+hdri	flower_road	outdoor skies nature morning-afternoon clear high contrast natural light
+material	flower_scattered_asphalt	floor asphalt
+material	flower_scattered_dirt	floor outdoor natural sand
+material	flower_scattered_gravel	floor gravel
+model	flower_stinkkruid	nature plants flowers collection: namaqualand
+model	flower_ursinia	nature plants flowers collection: namaqualand ground cover
+model	folding_wooden_stool	seating furniture
+model	food_apple_01	food nature
+model	food_avocado_01	food nature
+model	food_ginger_01	food nature
+model	food_kiwi_01	food nature
+model	food_lime_01	food nature
+model	food_lychee_01	food nature
+model	food_pears_asian_01	food nature
+model	food_pomegranate_01	food nature
+model	football	props collection: the_shed
+hdri	forest_cave	outdoor nature morning-afternoon low contrast natural light
+material	forest_floor	outdoor natural terrain
+material	forest_ground_04	outdoor natural terrain rock collection: pine_forest collection: verdant_trail
+material	forest_ground_05	outdoor terrain natural sand
+material	forest_ground_06	outdoor natural terrain floor
+hdri	forest_grove	outdoor natural light nature low contrast sunrise-sunset clear
+material	forest_leaves_02	outdoor terrain natural
+material	forest_leaves_03	outdoor natural terrain
+material	forest_leaves_04	outdoor terrain natural collection: pine_forest collection: verdant_trail
+hdri	forest_slope	outdoor nature morning-afternoon low contrast natural light
+hdri	forgotten_miniland	natural light outdoor nature partly cloudy high contrast sunrise-sunset
+material	forrest_ground_01	terrain outdoor natural
+material	forrest_ground_03	terrain outdoor natural
+material	forrest_sand_01	terrain outdoor natural sand
+hdri	fort_schanskop_morning	outdoor natural light partly cloudy overcast low contrast midday urban
+hdri	fouriesburg_mountain_cloudy	natural light outdoor nature low contrast morning-afternoon overcast skies
+hdri	fouriesburg_mountain_lookout	outdoor nature natural light partly cloudy sunrise-sunset high contrast skies
+hdri	fouriesburg_mountain_lookout_2	outdoor natural light nature clear skies low contrast sunrise-sunset
+hdri	fouriesburg_mountain_midday	natural light outdoor nature partly cloudy midday high contrast skies
+hdri	fransmanshoek_hill	outdoor nature natural light high contrast partly cloudy skies midday
+hdri	fransmanshoek_house	outdoor nature natural light high contrast partly cloudy skies midday
+hdri	freight_station	outdoor skies urban sunrise-sunset partly cloudy medium contrast natural light
+hdri	frozen_lake	natural light outdoor nature low contrast clear morning-afternoon
+hdri	furry_clouds	outdoor skies nature urban morning-afternoon partly cloudy high contrast natural light
+hdri	furstenstein	outdoor natural light urban high contrast morning-afternoon partly cloudy
+hdri	future_parking	outdoor urban morning-afternoon partly cloudy high contrast natural light
+model	gallinera_chair	furniture seating
+model	gallinera_table	furniture table
+model	gamepad	props
+model	gaming_console	appliances electronics
+hdri	gamrig	outdoor nature morning-afternoon partly cloudy high contrast natural light
+material	ganges_river_pebbles	natural rock outdoor terrain
+hdri	garage	indoor urban high contrast natural light artificial light
+material	garage_floor	man made plaster-concrete indoor floor concrete
+model	garden_gloves_01	props collection: the_shed
+model	garden_gnome	decorative collection: the_shed
+model	garden_hose_wall_mounted_01	wall decoration plants collection: the_shed
+hdri	garden_nook	outdoor natural light nature partly cloudy high contrast morning-afternoon
+model	garden_sprinkler_01	tools appliances collection: the_shed
+model	gate_latch_01	industrial buildings structures collection: the_shed
+hdri	gear_store	indoor artificial light urban medium contrast
+hdri	geislingen_an_der_steige	natural light outdoor nature high contrast clear morning-afternoon
+hdri	georgentor	indoor urban medium contrast natural light
+hdri	german_town_street	outdoor natural light urban high contrast morning-afternoon partly cloudy
+material	gingham_check	fabric cotton
+hdri	glass_passage	indoor nature urban low contrast natural light artificial light
+hdri	glasshouse_interior	indoor urban natural light nature low contrast morning-afternoon partly cloudy
+hdri	glasshouse_sunset	outdoor nature natural light low contrast partly cloudy sunrise-sunset
+hdri	glencairn_expressway	outdoor natural light nature overcast midday low contrast
+hdri	goegap	outdoor nature midday clear high contrast natural light collection: namaqualand
+hdri	goegap_road	natural light outdoor nature skies partly cloudy high contrast sunrise-sunset collection: namaqualand
+hdri	golden_bay	outdoor night urban artificial light high contrast clear
+hdri	golden_gate_hills	outdoor natural light nature skies partly cloudy high contrast midday morning-afternoon
+hdri	golf_course_sunrise	natural light outdoor nature clear low contrast sunrise-sunset
+model	gothic_coffee_table	furniture table
+hdri	gothic_manor_01	natural light outdoor nature clear sunrise-sunset low contrast
+hdri	gothic_manor_02	natural light outdoor nature clear high contrast morning-afternoon
+model	gothic_statue	collection: project_lighthouse decorative
+model	GothicBed_01	furniture bed
+model	GothicCabinet_01	furniture shelves
+model	GothicCommode_01	furniture shelves
+hdri	gqeberha_port	outdoor natural light urban high contrast clear morning-afternoon
+hdri	graaff_reinet_groote_kerk	indoor urban artificial light medium contrast
+hdri	graffiti_shelter	indoor urban midday overcast medium contrast natural light
+material	granite_tile	floor man made
+material	granite_tile_02	floor man made
+material	granite_tile_03	wall tiles
+material	granite_tile_04	floor outdoor
+material	granite_wall	wall outdoor
+material	granular_concrete	concrete man made floor plaster-concrete
+model	grass_bermuda_01	grass nature ground cover collection: smugglers_cove
+material	grass_concrete_pavement	man made outdoor cobblestone
+material	grass_ground	outdoor natural terrain dirty
+model	grass_medium_01	grass nature ground cover collection: pine_forest
+model	grass_medium_02	nature ground cover grass plants collection: verdant_trail
+material	grass_path_2	terrain natural outdoor
+material	grass_path_3	terrain outdoor natural
+hdri	grasslands_sunset	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset
+material	grassy_cobblestone	natural sand outdoor floor cobblestone
+material	gravel	floor outdoor
+material	gravel_concrete	floor outdoor man made concrete plaster-concrete
+material	gravel_concrete_02	outdoor man made floor plaster-concrete concrete
+material	gravel_concrete_03	floor man made concrete plaster-concrete
+material	gravel_concrete_04	floor man made concrete plaster-concrete
+material	gravel_embedded_concrete	outdoor man made plaster-concrete concrete floor
+material	gravel_embedded_concrete_02	floor plaster-concrete man made
+material	gravel_floor	outdoor gravel
+material	gravel_floor_02	floor gravel
+material	gravel_floor_03	floor outdoor
+material	gravel_floor_04	floor gravel
+material	gravel_ground_01	terrain outdoor natural
+material	gravel_road	outdoor natural terrain rock road asphalt dirty man made
+material	gravel_stones	outdoor gravel natural
+material	gravelly_sand	outdoor natural terrain sand gravel collection: namaqualand
+hdri	graveyard_pathways	outdoor natural light nature partly cloudy high contrast midday
+hdri	gray_pier	outdoor nature midday overcast low contrast natural light
+material	gray_rocks	outdoor terrain natural rock
+material	green_metal_rust	metal outdoor indoor man made dirty
+hdri	green_point_park	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+material	green_rough_planks	wood outdoor man made dirty wall
+hdri	green_sanctuary	outdoor nature morning-afternoon low contrast natural light
+model	GreenChair_01	furniture seating
+hdri	greenwich_park	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	greenwich_park_02	outdoor nature morning-afternoon low contrast natural light
+hdri	greenwich_park_03	outdoor nature morning-afternoon overcast low contrast natural light
+material	grey_cartago_01	floor tiles
+material	grey_cartago_02	floor man made
+material	grey_cartago_03	floor tiles
+material	grey_lati_veneer	wood raw wood
+material	grey_oak_veneer_01	wood raw wood
+material	grey_oak_veneer_02	raw wood wood
+material	grey_plaster	plaster outdoor indoor man made wall floor plaster-concrete
+material	grey_plaster_02	plaster outdoor indoor man made dirty wall floor plaster-concrete collection: the_shed
+material	grey_plaster_03	plaster outdoor indoor man made dirty wall floor plaster-concrete
+material	grey_roof_01	roofing outdoor man made clean
+material	grey_roof_tiles	roofing outdoor man made clean
+material	grey_roof_tiles_02	roofing outdoor man made clean
+material	grey_stone_path	man made outdoor
+material	grey_tiles	outdoor floor man made
+material	grooved_concrete_driveway	man made concrete plaster-concrete
+material	ground_grey	terrain outdoor natural road
+hdri	gum_trees	outdoor natural light nature clear low contrast morning-afternoon
+hdri	gym_01	indoor urban medium contrast artificial light
+hdri	gym_entrance	indoor urban medium contrast artificial light
+material	hacked_concrete	wall plaster-concrete man made
+hdri	hall_of_finfish	indoor urban low contrast artificial light
+hdri	hall_of_mammals	indoor urban medium contrast artificial light
+hdri	hamburg_canal	outdoor urban sunrise-sunset clear medium contrast natural light
+hdri	hamburg_hbf	indoor urban morning-afternoon medium contrast natural light
+model	hamburger_buns	props food collection: project_lighthouse
+model	hand_plane_no4	tools collection: the_shed
+model	hand_truck	collection: project_lighthouse industrial props
+model	handsaw_wood	props tools industrial collection: the_shed
+material	hangar_concrete_floor	floor man made concrete indoor plaster-concrete
+hdri	hangar_interior	indoor urban natural light medium contrast midday
+hdri	hanger_exterior_cloudy	outdoor natural light overcast midday urban low contrast
+model	hanging_industrial_lamp	lighting
+model	hanging_picture_frame_01	decorative wall decoration
+model	hanging_picture_frame_02	decorative wall decoration
+model	hanging_picture_frame_03	wall decoration decorative
+hdri	hansaplatz	outdoor urban night clear high contrast artificial light
+hdri	harties	outdoor skies nature midday partly cloudy high contrast natural light
+hdri	harties_cliff_view	outdoor natural light nature clear high contrast midday
+hdri	harvest	outdoor natural light nature skies clear high contrast morning-afternoon
+model	hatchet	tools
+hdri	hausdorf_clear_sky	outdoor natural light nature skies clear morning-afternoon high contrast
+hdri	hausdorf_meadow	outdoor natural light nature overcast low contrast morning-afternoon
+hdri	hay_bales	outdoor natural light nature skies partly cloudy high contrast midday
+hdri	hayloft	indoor urban natural light medium contrast midday
+hdri	herkulessaulen	outdoor nature midday partly cloudy medium contrast natural light
+material	herringbone_brick	man made outdoor floor brick
+material	herringbone_brick_02	floor brick
+material	herringbone_brick_03	floor man made brick
+material	herringbone_concrete_tile	concrete outdoor man made plaster-concrete
+material	herringbone_concrete_tile_02	wall concrete plaster-concrete
+material	herringbone_concrete_tile_03	man made outdoor plaster-concrete
+material	herringbone_parquet	man made floor wood
+material	herringbone_pavement	floor man made brick outdoor
+material	herringbone_pavement_02	outdoor road man made dirty
+material	herringbone_pavement_03	dirty brick outdoor
+material	herringbone_pavement_04	man made road outdoor
+material	hessian_230	fabric hessian
+material	hessian_380	fabric hessian
+material	hexagonal_concrete_paving	outdoor floor concrete plaster-concrete
+hdri	highway_bridge_sunset	outdoor urban natural light low contrast clear sunrise-sunset
+hdri	hikers_cave	indoor nature midday medium contrast natural light
+hdri	hilltop_construction	outdoor skies nature midday clear high contrast natural light
+hdri	hilly_terrain_01	outdoor nature partly cloudy sunrise-sunset medium contrast natural light skies
+hdri	hilly_terrain_01_puresky	outdoor nature partly cloudy sunrise-sunset medium contrast natural light skies pure skies
+material	hinoki_planks	raw wood wood
+hdri	historic_cloister_passage	indoor urban natural light medium contrast midday
+hdri	hochsal_field	outdoor natural light nature skies high contrast clear morning-afternoon
+hdri	hochsal_forest	overcast low contrast midday natural light nature outdoor
+hdri	hole_in_the_wall	outdoor nature natural light high contrast partly cloudy midday
+hdri	hole_in_the_wall_sunrise	outdoor nature natural light low contrast partly cloudy sunrise-sunset
+hdri	homecoming_center_rooftop	outdoor urban natural light high contrast clear midday
+hdri	horn-koppe_snow	outdoor natural light nature skies high contrast clear morning-afternoon
+hdri	horn-koppe_spring	outdoor natural light nature skies partly cloudy midday high contrast
+model	horse_head	decorative
+model	horse_statue_01	props decorative
+hdri	hospital_room	indoor urban medium contrast artificial light
+hdri	hospital_room_2	indoor urban artificial light medium contrast
+hdri	hotel_rooftop_balcony	outdoor natural light urban low contrast midday overcast
+hdri	hotel_room	indoor urban high contrast natural light artificial light
+hdri	illovo_beach_balcony	outdoor urban natural light morning-afternoon high contrast clear
+hdri	immenstadter_horn	outdoor nature midday partly cloudy medium contrast natural light
+hdri	indoor_pool	indoor urban low contrast artificial light
+model	industrial_caged_sconce	collection: project_lighthouse lighting industrial
+model	industrial_coffee_table	furniture table
+model	industrial_microscope	collection: project_lighthouse industrial tools appliances
+model	industrial_pastic_container	collection: project_lighthouse containers office industrial
+hdri	industrial_pipe_and_valve_01	indoor urban high contrast artificial light
+hdri	industrial_pipe_and_valve_02	artificial light high contrast indoor urban
+model	industrial_pipe_lamp	collection: project_lighthouse industrial lighting
+model	industrial_storage_cart	collection: project_lighthouse table furniture industrial
+hdri	industrial_sunset	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	industrial_sunset_02	outdoor skies nature natural light partly cloudy medium contrast sunrise-sunset
+hdri	industrial_sunset_02_puresky	outdoor skies nature natural light partly cloudy medium contrast sunrise-sunset pure skies
+hdri	industrial_sunset_puresky	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light pure skies
+model	industrial_wall_lamp	lighting
+model	industrial_wall_sconce	lighting decorative
+hdri	industrial_wooden_attic	indoor urban natural light midday high contrast
+hdri	industrial_workshop_foundry	indoor medium contrast artificial light natural light urban
+hdri	ingwe_beach_dawn	outdoor nature natural light low contrast overcast sunrise-sunset skies
+hdri	ingwe_beach_dusk	outdoor nature natural light low contrast overcast sunrise-sunset
+hdri	ingwe_beach_dusk_2	skies outdoor nature natural light low contrast overcast sunrise-sunset
+hdri	ingwe_beach_estuary	skies outdoor nature natural light high contrast partly cloudy midday
+hdri	ingwe_beach_morning	skies outdoor nature natural light low contrast overcast morning-afternoon
+hdri	ingwe_beach_sunny	skies outdoor nature natural light high contrast partly cloudy midday
+hdri	interior_construction	indoor low contrast urban midday natural light
+material	interior_tiles	floor man made tiles
+material	interlocking_concrete_pavers	floor concrete plaster-concrete
+hdri	irish_institute	medium contrast outdoor urban natural light morning-afternoon partly cloudy
+model	island_tree_01	nature plants trees collection: verdant_trail
+model	island_tree_02	nature plants trees
+model	island_tree_03	nature plants trees
+hdri	ivy_beach_afternoon	outdoor nature natural light low contrast partly cloudy morning-afternoon
+hdri	ivy_beach_boulders	outdoor nature natural light low contrast overcast morning-afternoon
+hdri	ivy_beach_dawn	outdoor nature natural light medium contrast partly cloudy sunrise-sunset
+hdri	ivy_beach_dunes	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	ivy_beach_dusk	outdoor nature natural light medium contrast clear skies sunrise-sunset
+hdri	ivy_beach_high_tide	outdoor nature natural light low contrast overcast morning-afternoon skies
+hdri	ivy_beach_moonrise	outdoor nature natural light high contrast clear night
+hdri	ivy_beach_overcast	outdoor nature natural light low contrast overcast morning-afternoon
+hdri	ivy_beach_rock_shelf	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	ivy_beach_sunrise	outdoor nature natural light medium contrast partly cloudy sunrise-sunset
+hdri	ivy_beach_tidal_pools	outdoor nature natural light low contrast clear sunrise-sunset
+model	jacaranda_tree	nature plants trees collection: verdant_trail
+material	japanese_camphor_bark	natural bark
+material	japanese_cedar_bark	outdoor natural bark
+material	japanese_cedar_planks	wood
+material	japanese_hackberry_bark	outdoor bark natural wood
+material	japanese_stone_wall	outdoor man made rock
+material	japanese_sycamore	outdoor natural bark wood
+material	japanese_wooden_wall	wood wall outdoor
+material	japanese_zelkova_bark	natural bark wood
+hdri	je_gray_02	outdoor nature morning-afternoon natural light high contrast
+hdri	je_gray_park	outdoor nature morning-afternoon partly cloudy natural light high contrast skies
+material	jersey_melange	fabric stretchy knitted
+material	jogging_melange	fabric fleece stretchy
+material	jolcham_oak_bark_01	outdoor natural bark
+hdri	jongersfontein_night	outdoor nature natural light high contrast clear skies night
+hdri	jongersfontein_rocks	outdoor nature natural light high contrast clear skies sunrise-sunset
+hdri	jongersfontein_rocks_2	outdoor nature natural light high contrast clear partly cloudy sunrise-sunset
+model	jug_01	props decorative dishes containers
+hdri	kart_club	indoor urban natural light high contrast midday
+model	katana_stand_01	props decorative
+hdri	kiara_1_dawn	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	kiara_2_sunrise	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light
+hdri	kiara_3_morning	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+hdri	kiara_4_mid-morning	outdoor skies nature midday clear high contrast natural light
+hdri	kiara_5_noon	outdoor skies nature midday clear high contrast natural light
+hdri	kiara_6_afternoon	outdoor skies morning-afternoon nature clear high contrast natural light
+hdri	kiara_7_late-afternoon	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	kiara_8_sunset	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	kiara_9_dusk	outdoor skies nature sunrise-sunset clear low contrast natural light
+hdri	kiara_interior	indoor urban sunrise-sunset medium contrast natural light artificial light
+hdri	killesberg_park	outdoor nature urban morning-afternoon overcast low contrast natural light
+material	kitchen_wood	wood man made clean
+model	kite_shield	props collection: the_shed
+hdri	klippad_dawn_1	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset collection: namaqualand
+hdri	klippad_dawn_2	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset collection: namaqualand
+hdri	klippad_sunrise_1	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset collection: namaqualand
+hdri	klippad_sunrise_2	outdoor natural light nature skies partly cloudy sunrise-sunset medium contrast collection: namaqualand
+hdri	kloetzle_blei	outdoor skies nature morning-afternoon overcast low contrast natural light
+hdri	kloofendal_28d_misty	outdoor skies natural light nature partly cloudy medium contrast morning-afternoon collection: verdant_trail
+hdri	kloofendal_28d_misty_puresky	outdoor skies natural light nature partly cloudy medium contrast morning-afternoon pure skies
+hdri	kloofendal_38d_partly_cloudy	outdoor nature partly cloudy natural light midday high contrast skies collection: verdant_trail
+hdri	kloofendal_38d_partly_cloudy_puresky	outdoor nature partly cloudy natural light midday high contrast skies pure skies
+hdri	kloofendal_43d_clear	outdoor natural light nature partly cloudy clear skies high contrast midday collection: verdant_trail
+hdri	kloofendal_43d_clear_puresky	outdoor natural light nature partly cloudy clear skies high contrast midday pure skies
+hdri	kloofendal_48d_partly_cloudy	outdoor skies nature midday partly cloudy high contrast natural light collection: verdant_trail
+hdri	kloofendal_48d_partly_cloudy_puresky	outdoor skies nature midday partly cloudy high contrast natural light pure skies
+hdri	kloofendal_misty_morning	outdoor skies natural light nature overcast low contrast morning-afternoon collection: verdant_trail
+hdri	kloofendal_misty_morning_puresky	outdoor skies natural light nature overcast low contrast morning-afternoon pure skies
+hdri	kloofendal_overcast	outdoor skies nature natural light overcast low contrast morning-afternoon collection: verdant_trail
+hdri	kloofendal_overcast_puresky	outdoor skies nature natural light overcast low contrast morning-afternoon pure skies
+hdri	kloppenheim_01	outdoor skies nature sunrise-sunset overcast low contrast natural light
+hdri	kloppenheim_01_puresky	outdoor skies nature sunrise-sunset overcast low contrast natural light pure skies
+hdri	kloppenheim_02	outdoor skies nature night clear high contrast natural light
+hdri	kloppenheim_02_puresky	outdoor skies nature night clear high contrast natural light pure skies
+hdri	kloppenheim_03	outdoor skies nature midday partly cloudy medium contrast natural light
+hdri	kloppenheim_03_puresky	outdoor skies nature midday partly cloudy medium contrast natural light pure skies
+hdri	kloppenheim_04	outdoor skies nature night overcast low contrast artificial light
+hdri	kloppenheim_05	outdoor skies nature midday partly cloudy high contrast natural light
+hdri	kloppenheim_05_puresky	outdoor skies nature midday partly cloudy high contrast natural light pure skies
+hdri	kloppenheim_06	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	kloppenheim_06_puresky	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light pure skies
+hdri	kloppenheim_07	outdoor skies nature night overcast low contrast natural light artificial light
+hdri	kloppenheim_07_puresky	outdoor skies nature night overcast low contrast natural light artificial light pure skies
+material	knitted_fleece	fabric knitted fleece wool
+material	knotted_pine_bark	bark natural
+hdri	konigsallee	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+hdri	konzerthaus	outdoor urban overcast low contrast natural light
+model	korean_fire_extinguisher_01	industrial props
+model	korean_public_payphone_01	props
+hdri	kourion_ancient_amphitheater	outdoor nature natural light high contrast clear sunrise-sunset
+hdri	kourion_stadium	outdoor nature natural light medium contrast clear skies sunrise-sunset
+material	lacquered_cherry_wood	wood
+model	ladder_sectioned_01	industrial tools collection: the_shed
+hdri	ladybrand_heritage_house	outdoor urban artificial light high contrast clear night
+hdri	lago_disola	natural light outdoor nature high contrast partly cloudy midday
+hdri	lake_pier	outdoor urban natural light medium contrast low contrast sunrise-sunset skies partly cloudy
+hdri	lakes	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light
+hdri	lakeside	outdoor nature morning-afternoon clear high contrast natural light
+hdri	lakeside_dawn	outdoor natural light nature sunrise-sunset clear low contrast
+hdri	lakeside_night	outdoor natural light night low contrast nature clear
+hdri	lakeside_sunrise	outdoor natural light nature sunrise-sunset clear high contrast
+model	lambis_shell	decorative nature
+material	laminate_floor	floor man made wood
+material	laminate_floor_02	floor man made indoor clean wood
+material	laminate_floor_03	man made floor wood
+model	Lantern_01	props lighting
+model	lantern_chandelier_01	lighting
+hdri	lapa	indoor urban medium contrast natural light artificial light
+model	large_castle_door	structures buildings collection: hidden_alley
+hdri	large_corridor	indoor urban morning-afternoon medium contrast natural light
+material	large_floor_tiles_02	floor man made outdoor dirty
+material	large_grey_tiles	floor man made outdoor dirty
+model	large_iron_gate	structures buildings collection: hidden_alley
+material	large_pebbles	outdoor natural man made road
+material	large_red_bricks	brick wall man made outdoor indoor clean
+material	large_sandstone_blocks	wall outdoor sandstone man made dirty
+material	large_sandstone_blocks_01	wall floor man made dirty brick
+material	large_square_pattern_01	floor man made outdoor clean
+model	lateral_sea_marker	props
+hdri	laufenurg_church	outdoor urban night artificial light high contrast partly cloudy
+hdri	lauter_waterfall	outdoor nature low contrast natural light
+hdri	leadenhall_market	indoor urban morning-afternoon medium contrast natural light artificial light
+material	leaf_scattered_gravel	outdoor natural terrain gravel rock
+material	leafy_grass	outdoor floor
+hdri	learner_park	outdoor skies urban sunrise-sunset partly cloudy low contrast natural light
+model	leather_cleaner_can	props containers collection: the_shed
+material	leather_red_02	fabric leather
+material	leather_red_03	fabric leather
+material	leather_white	fabric leather
+material	leaves_forest_ground	outdoor natural terrain
+hdri	lebombo	indoor urban morning-afternoon low contrast natural light artificial light
+hdri	leibstadt	outdoor nature sunrise-sunset natural light partly cloudy low contrast
+model	leipoldtia_schultzei	plants collection: namaqualand
+model	lemon	props food
+hdri	lenong_1	outdoor skies nature morning-afternoon overcast low contrast natural light
+hdri	lenong_2	outdoor skies nature clear sunrise-sunset high contrast natural light
+hdri	lenong_3	outdoor skies nature midday overcast low contrast natural light
+material	lichen_rock	collection: verdant_trail rock terrain natural
+model	life_jacket	collection: project_lighthouse props
+model	lifebuoy	collection: project_lighthouse wall decoration industrial
+model	lightbulb_01	lighting collection: the_shed
+model	lightbulb_led	electronics lighting collection: the_shed
+hdri	lighthouse_interior	indoor urban natural light medium contrast morning-afternoon
+hdri	lighthouse_top	outdoor urban natural light high contrast partly cloudy morning-afternoon
+hdri	lilienstein	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	limehouse	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	limpopo_golf_course	natural light outdoor nature partly cloudy high contrast morning-afternoon skies
+material	linoleum_brown	floor man made
+model	lion_head	decorative
+hdri	little_paris_eiffel_tower	outdoor nature natural light high contrast sunrise-sunset
+hdri	little_paris_under_tower	outdoor natural light nature clear high contrast sunrise-sunset urban
+hdri	lonely_road_afternoon	outdoor natural light nature skies clear sunrise-sunset high contrast
+hdri	lonely_road_afternoon_puresky	outdoor natural light nature skies clear sunrise-sunset high contrast pure skies
+model	long_life_food	collection: project_lighthouse food containers props
+material	long_white_tiles	floor man made
+hdri	lookout	indoor urban nature medium contrast natural light
+hdri	lot_01	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	lot_02	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+material	low_tide_rocks	floor outdoor natural sand
+model	lubricant_spray	props containers tools decorative collection: the_shed
+hdri	ludwikowice_farmland	outdoor natural light nature skies partly cloudy medium contrast morning-afternoon
+hdri	lush_dirt_path	outdoor nature medium contrast natural light midday partly cloudy
+hdri	lythwood_field	outdoor nature morning-afternoon overcast low contrast natural light
+hdri	lythwood_lounge	indoor urban midday overcast medium contrast natural light artificial light
+hdri	lythwood_room	indoor urban midday overcast low contrast natural light artificial light
+hdri	lythwood_terrace	outdoor nature midday overcast low contrast natural light
+model	machete	props collection: the_shed
+hdri	machine_shop_01	indoor urban medium contrast natural light
+hdri	machine_shop_02	indoor urban medium contrast natural light
+hdri	machine_shop_03	indoor urban morning-afternoon medium contrast natural light
+material	macro_flour	man made clean food
+hdri	magalies_field_sunset	outdoor natural light nature skies clear sunrise-sunset low contrast
+model	magnifying_glass_01	props tools
+hdri	malagas_ferry_road	outdoor nature natural light high contrast partly cloudy morning-afternoon skies
+hdri	mall_parking_lot	outdoor urban morning-afternoon partly cloudy high contrast natural light
+model	mantel_clock_01	decorative appliances rigged
+material	marble_01	floor man made indoor clean wall
+model	marble_bust_01	decorative
+material	marble_cliff_01	natural rock aerial
+material	marble_cliff_02	natural rock outdoor aerial
+material	marble_cliff_03	outdoor rock natural aerial
+material	marble_cliff_04	outdoor natural rock aerial
+material	marble_cliff_05	aerial rock natural outdoor
+material	marble_cliff_06	outdoor aerial natural rock
+material	marble_mosaic_tiles	floor man made
+material	marble_rock_01	outdoor rock natural
+material	marble_rock_02	outdoor natural rock
+material	marble_rock_03	rock outdoor natural
+material	marble_tiles	floor man made outdoor dirty
+hdri	marry_hall	studio indoor urban natural light morning-afternoon artificial light low contrast
+hdri	meadow	outdoor natural light nature partly cloudy low contrast midday
+hdri	meadow_2	outdoor natural light nature partly cloudy clear high contrast morning-afternoon
+hdri	mealie_road	outdoor skies nature sunrise-sunset clear high contrast natural light
+model	measuring_tape_01	industrial tools props collection: the_shed
+model	medical_box	collection: project_lighthouse props containers
+model	medical_tape	collection: project_lighthouse props industrial tools
+material	medieval_blocks_02	wall man made dirty outdoor rock
+material	medieval_blocks_03	wall brick man made outdoor indoor clean
+material	medieval_blocks_05	wall rock man made outdoor dirty floor
+material	medieval_blocks_06	wall man made rock dirty outdoor
+hdri	medieval_cafe	outdoor urban natural light low contrast nature partly cloudy morning-afternoon
+material	medieval_red_brick	wall brick man made
+material	medieval_wall_01	plaster-concrete wall man made outdoor indoor dirty
+material	medieval_wall_02	wall man made rock outdoor
+material	medieval_wood	wood wall man made outdoor indoor
+model	Megaphone_01	props electronics tools
+model	metal_detector	props electronics
+material	metal_grate_rusty	man made metal outdoor
+model	metal_jerrycan	collection: project_lighthouse props containers
+model	metal_jerrycan_green	collection: project_lighthouse props containers
+model	metal_jug	containers decorative vases
+model	metal_office_desk	collection: project_lighthouse furniture table office
+material	metal_plate	metal floor man made indoor outdoor dirty
+material	metal_plate_02	man made metal
+model	metal_stool_01	collection: project_lighthouse furniture seating
+model	metal_stool_02	collection: project_lighthouse furniture seating
+model	metal_stool_03	collection: project_lighthouse furniture seating
+model	metal_tool_chest	props tools industrial containers rigged collection: the_shed
+model	metal_toolbox	collection: project_lighthouse containers tools industrial
+model	metal_trash_can	industrial containers collection: hidden_alley
+material	metasequoia_bark	natural bark
+hdri	metro_noord	indoor urban artificial light night medium contrast
+hdri	metro_vijzelgracht	indoor urban artificial light low contrast night
+model	mid_century_lounge_chair	furniture seating
+hdri	minedump_flats	outdoor natural light nature skies partly cloudy medium contrast sunrise-sunset
+hdri	mirrored_hall	indoor urban medium contrast natural light midday
+hdri	missile_launch_facility_01	indoor urban medium contrast natural light
+hdri	missile_launch_facility_02	outdoor nature morning-afternoon overcast low contrast natural light
+hdri	missile_launch_facility_03	outdoor nature midday overcast low contrast natural light
+hdri	mission_rocks_beach	outdoor nature natural light low contrast overcast morning-afternoon
+hdri	misty_dawn	outdoor nature sunrise-sunset clear low contrast natural light
+hdri	misty_farm_road	natural light outdoor nature overcast low contrast morning-afternoon skies
+hdri	misty_pines	outdoor nature overcast morning-afternoon low contrast natural light
+material	mixed_brick_wall	wall brick
+material	mixed_rock_tiles	floor rock
+material	mixed_stone_tiles	floor man made
+material	mocha_oak_veneer	wood raw wood
+model	modern_arm_chair_01	furniture seating office
+hdri	modern_bathroom	indoor midday low contrast natural light
+hdri	modern_buildings	outdoor urban sunrise-sunset partly cloudy medium contrast natural light
+hdri	modern_buildings_2	outdoor natural light urban high contrast morning-afternoon partly cloudy
+hdri	modern_buildings_night	outdoor urban night partly cloudy high contrast artificial light
+model	modern_ceiling_lamp_01	lighting
+model	modern_coffee_table_01	furniture table
+model	modern_coffee_table_02	furniture table
+hdri	modern_evening_street	outdoor urban natural light low contrast partly cloudy morning-afternoon
+model	modern_wooden_cabinet	furniture table
+model	modified_thermos	collection: project_lighthouse props containers
+model	modular_airduct_circular_01	industrial structures collection: hidden_alley
+model	modular_airduct_rectangular_01	industrial
+model	modular_chainlink_fence	structures industrial buildings collection: hidden_alley
+model	modular_electric_cables	industrial
+model	modular_electricity_poles	industrial structures collection: hidden_alley
+model	modular_factory_facade	collection: hidden_alley structures buildings
+model	modular_fire_escape	industrial structures collection: hidden_alley
+model	modular_fort_01	structures buildings collection: smugglers_cove
+model	modular_industrial_pipes_01	industrial structures
+model	modular_metal_gutter	industrial structures buildings collection: hidden_alley
+model	modular_pipes	industrial structures
+model	modular_pipes_plastic_01	industrial structures collection: the_shed
+model	modular_street_seating	furniture seating collection: hidden_alley
+model	modular_urban_apartments_facade	collection: hidden_alley structures buildings
+model	modular_wooden_pier	structures collection: smugglers_cove
+material	monastery_stone_floor	rock outdoor floor man made
+hdri	monbachtal_riverbank	outdoor nature natural light medium contrast midday
+hdri	monks_forest	outdoor nature morning-afternoon medium contrast natural light
+hdri	monkstown_castle	low contrast indoor outdoor natural light urban morning-afternoon partly cloudy
+hdri	monochrome_studio_01	studio indoor artificial light urban high contrast
+hdri	monochrome_studio_02	studio indoor artificial light urban medium contrast
+hdri	monochrome_studio_03	studio indoor artificial light urban low contrast
+hdri	monochrome_studio_04	studio indoor artificial light urban medium contrast
+hdri	monte_scherbelino	outdoor nature morning-afternoon partly cloudy low contrast natural light
+hdri	montorfano	outdoor natural light nature partly cloudy morning-afternoon low contrast
+hdri	moodies_cave	outdoor nature natural light medium contrast clear sunrise-sunset
+hdri	moodies_well	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	moodies_well_overlook	outdoor nature natural light low contrast clear sunrise-sunset
+material	moon_01	outdoor sand terrain collection: moon
+material	moon_02	outdoor sand terrain collection: moon
+material	moon_03	outdoor sand terrain collection: moon
+material	moon_04	outdoor sand terrain collection: moon
+material	moon_dusted_01	outdoor sand terrain collection: moon
+material	moon_dusted_02	outdoor sand terrain collection: moon
+material	moon_dusted_03	outdoor sand terrain collection: moon
+material	moon_dusted_04	outdoor sand terrain collection: moon
+material	moon_dusted_05	outdoor sand terrain collection: moon
+material	moon_flat_macro_01	outdoor sand terrain collection: moon
+material	moon_flat_macro_02	outdoor sand terrain collection: moon
+material	moon_footprints_01	outdoor sand terrain collection: moon
+material	moon_footprints_02	outdoor sand terrain collection: moon
+hdri	moon_lab	indoor urban artificial light high contrast studio collection: moon
+material	moon_macro_01	outdoor sand terrain collection: moon
+material	moon_meteor_01	outdoor sand terrain collection: moon
+material	moon_meteor_02	outdoor sand terrain collection: moon
+model	moon_rock_01	rocks collection: moon nature
+model	moon_rock_02	rocks collection: moon nature
+model	moon_rock_03	rocks collection: moon nature
+model	moon_rock_04	rocks collection: moon nature
+model	moon_rock_05	rocks collection: moon nature
+model	moon_rock_06	rocks collection: moon nature
+model	moon_rock_07	rocks collection: moon nature
+material	moon_track_01	sand terrain outdoor collection: moon
+material	moon_track_02	outdoor sand terrain collection: moon
+material	moon_track_03	outdoor sand terrain collection: moon
+material	moon_track_04	outdoor sand terrain collection: moon
+hdri	moonless_golf	outdoor skies nature night clear medium contrast natural light artificial light
+hdri	moonlit_golf	outdoor skies nature night clear high contrast natural light
+hdri	morris_point	outdoor nature natural light low contrast clear skies partly cloudy sunrise-sunset
+hdri	mosaic_tunnel	indoor urban medium contrast artificial light
+model	moss_01	nature plants ground cover collection: pine_forest
+material	moss_wood	wood wall floor man made outdoor
+hdri	mosselbay	outdoor nature natural light low contrast partly cloudy morning-afternoon
+material	mossy_brick	brick
+material	mossy_brick_floor	floor brick man made
+material	mossy_cobblestone	floor outdoor man made cobblestone
+hdri	mossy_forest	outdoor nature morning-afternoon low contrast natural light
+material	mossy_rock	rock natural outdoor terrain
+material	mossy_sandstone	wall man made sandstone
+material	mossy_stone_wall	wall man made rock
+hdri	moulton_falls_train_tunnel_east	outdoor nature midday clear high contrast natural light
+hdri	moulton_station_train_tunnel_west	outdoor nature morning-afternoon clear low contrast
+model	mountainside	nature rocks collection: verdant_trail
+model	mounted_fluorescent_lights	collection: project_lighthouse lighting industrial
+model	mousetrap	props
+hdri	mpumalanga_veld	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	mpumalanga_veld_puresky	outdoor skies nature sunrise-sunset clear high contrast natural light pure skies
+material	mud_cracked_dry_03	outdoor natural terrain sand
+material	mud_cracked_dry_riverbed_002	outdoor natural terrain sand
+material	mud_forest	outdoor floor natural dirty
+hdri	mud_road	outdoor skies nature midday overcast low contrast natural light
+hdri	mud_road_puresky	outdoor skies nature midday overcast low contrast natural light pure skies
+hdri	muddy_autumn_forest	outdoor nature midday overcast low contrast natural light
+material	muddy_tracks	floor natural outdoor sand dirty
+model	multi_cleaner_5_litre	props containers industrial collection: the_shed
+model	multi_cleaner_bottle	containers props collection: the_shed
+material	multicolored_pebble_floor	outdoor floor man made cobblestone
+hdri	museum_of_ethnography	indoor urban medium contrast artificial light
+hdri	museum_of_history	outdoor urban morning-afternoon partly cloudy high contrast natural light
+hdri	museumplein	outdoor skies nature urban morning-afternoon partly cloudy medium contrast natural light
+hdri	music_hall_01	indoor urban medium contrast artificial light
+hdri	music_hall_02	indoor urban medium contrast artificial light natural light
+hdri	mutianyu	indoor urban morning-afternoon clear low contrast natural light
+hdri	nagoya_wall_path	outdoor nature morning-afternoon low contrast natural light
+model	namaqualand_boulder_02	nature rocks collection: namaqualand
+model	namaqualand_boulder_03	nature rocks collection: namaqualand
+model	namaqualand_boulder_04	nature rocks collection: namaqualand
+model	namaqualand_boulder_05	collection: namaqualand nature rocks
+model	namaqualand_boulder_06	nature rocks collection: namaqualand
+model	namaqualand_boulders_01	nature rocks collection: namaqualand
+model	namaqualand_cliff_01	nature rocks collection: namaqualand
+model	namaqualand_cliff_02	nature rocks collection: namaqualand
+model	namaqualand_rocks_01	nature rocks collection: namaqualand
+model	namaqualand_stones_01	nature rocks collection: namaqualand
+hdri	narrow_moonlit_road	outdoor natural light nature clear night high contrast
+material	natural_walnut_veneer	wood raw wood
+hdri	nature_reserve_forest	natural light outdoor nature low contrast sunrise-sunset
+hdri	near_the_river_01	outdoor natural light nature morning-afternoon partly cloudy high contrast
+hdri	near_the_river_02	outdoor natural light nature partly cloudy medium contrast sunrise-sunset
+hdri	neon_photostudio	urban indoor medium contrast artificial light natural light studio
+hdri	netball_court	outdoor natural light clear urban sunrise-sunset low contrast
+model	nettle_plant	nature plants ground cover collection: the_shed
+hdri	neuer_zollhof	outdoor urban night partly cloudy high contrast artificial light
+hdri	neurathen_rock_castle	outdoor nature sunrise-sunset partly cloudy high contrast natural light
+hdri	newman_cafeteria	indoor urban artificial light medium contrast
+hdri	newman_lobby	indoor urban artificial light medium contrast
+hdri	newman_locker_room	indoor urban artificial light medium contrast
+hdri	niederwihl_forest	low contrast outdoor natural light nature midday overcast
+hdri	night_bridge	outdoor urban night overcast medium contrast artificial light
+hdri	ninomaru_teien	outdoor nature sunrise-sunset partly cloudy low contrast natural light
+hdri	nkuhlu	outdoor nature midday clear high contrast natural light
+hdri	noga	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	noon_grass	outdoor skies nature midday clear high contrast natural light
+hdri	noordhoek_sunset	outdoor nature natural light high contrast clear sunrise-sunset
+hdri	noordhoek_sunset_2	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	northcliff	outdoor nature sunrise-sunset clear low contrast natural light urban
+hdri	nowhere_road	outdoor nature natural light high contrast partly cloudy midday
+hdri	nqweba_bridge	outdoor nature natural light low contrast overcast sunrise-sunset
+hdri	nqweba_dawn	outdoor nature natural light low contrast overcast morning-afternoon
+material	oak_veneer_01	wood raw wood natural
+material	oak_veneer_02	wood raw wood
+material	oak_veneer_03	wood raw wood
+material	oak_veneer_04	wood raw wood
+material	oak_veneer_05	wood raw wood
+material	oak_wood_planks	wood
+hdri	oberer_kuhberg	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+model	ocean_buoy	collection: project_lighthouse props
+hdri	ocean_view_lookout	outdoor nature natural light low contrast partly cloudy sunrise-sunset
+model	office_notepads	collection: project_lighthouse props office
+model	oil_tin	containers props industrial collection: project_lighthouse
+material	okoume_veneer	wood raw wood
+hdri	old_apartments_walkway	indoor urban midday clear low contrast natural light
+model	old_bed_frame	collection: project_lighthouse bed furniture
+hdri	old_bus_depot	indoor urban midday medium contrast natural light
+hdri	old_depot	indoor urban morning-afternoon clear low contrast natural light
+model	old_drill_press	collection: project_lighthouse tools industrial
+model	old_gas_mask	collection: project_lighthouse props industrial tools
+hdri	old_hall	indoor urban morning-afternoon medium contrast natural light
+material	old_linoleum_flooring_01	floor man made
+model	old_military_compressor	collection: project_lighthouse industrial tools
+model	old_military_crate	collection: project_lighthouse containers props
+material	old_mosaic_floor	floor plaster-concrete concrete
+hdri	old_outdoor_theater	outdoor skies urban midday partly cloudy high contrast natural light
+material	old_planks_02	wood wall floor man made outdoor indoor
+hdri	old_quarry_gerlingen	outdoor natural light nature overcast low contrast midday
+hdri	old_room	indoor urban morning-afternoon low contrast natural light
+material	old_sandstone_02	outdoor man made sandstone wall
+material	old_stone_wall	wall outdoor
+material	old_stone_wall_02	wall rock
+hdri	old_tree_in_city_park	outdoor nature morning-afternoon low contrast natural light
+model	old_tyre	industrial props collection: hidden_alley
+material	old_wood_floor	outdoor man made floor wood dirty
+material	old_wooden_floor_01	wood
+material	old_wooden_floor_02	wood
+material	old_wooden_floor_03	floor wood
+material	olive_veneer	wood raw wood
+hdri	orbita	outdoor nature natural light sunrise-sunset low contrast clear
+material	oriented_strand_board	wood
+hdri	orlando_stadium	natural light outdoor urban midday clear high contrast
+model	ornate_medieval_dagger	props
+model	ornate_medieval_mace	props
+model	ornate_mirror_01	decorative wall decoration furniture
+model	ornate_war_hammer	props
+hdri	ostrich_road	outdoor skies nature morning-afternoon partly cloudy low contrast natural light
+model	othonna_cerarioides	nature plants trees collection: namaqualand
+model	Ottoman_01	furniture seating
+hdri	ouchy_pier	outdoor natural light nature partly cloudy overcast skies low contrast morning-afternoon
+hdri	outdoor_chapel	indoor urban nature natural light medium contrast morning-afternoon
+model	outdoor_table_chair_set_01	furniture seating
+hdri	outdoor_umbrellas	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+hdri	outdoor_workshop	natural light outdoor morning-afternoon partly cloudy high contrast nature
+hdri	overcast_industrial_courtyard	outdoor low contrast natural light urban morning-afternoon partly cloudy
+hdri	overcast_soil	outdoor skies natural light nature low contrast overcast morning-afternoon
+hdri	overcast_soil_2	outdoor skies natural light nature low contrast overcast morning-afternoon
+hdri	overcast_soil_puresky	outdoor skies natural light nature low contrast overcast morning-afternoon pure skies
+material	overgrown_concrete_pavers	outdoor floor
+model	overhead_crane	collection: project_lighthouse industrial tools
+hdri	ox_bridge_morning	outdoor natural light nature clear high contrast midday morning-afternoon
+model	pachira_aquatica_01	plants nature collection: smugglers_cove
+material	painted_brick	wall brick plaster man made outdoor indoor
+material	painted_concrete	floor indoor plaster-concrete concrete
+material	painted_concrete_02	floor man made concrete plaster-concrete
+material	painted_metal_shutter	man made metal
+material	painted_plaster_wall	wall plaster-concrete outdoor
+model	painted_wooden_bench	furniture seating
+model	painted_wooden_cabinet	furniture shelves
+model	painted_wooden_cabinet_02	furniture shelves
+model	painted_wooden_chair_01	furniture seating
+model	painted_wooden_chair_02	furniture seating
+model	painted_wooden_nightstand	furniture table
+model	painted_wooden_shelves	furniture shelves
+model	painted_wooden_sofa	furniture seating
+model	painted_wooden_stool	seating furniture
+model	painted_wooden_table	furniture table
+material	painted_worn_brick	wall brick outdoor man made
+hdri	palermo_park	outdoor nature urban morning-afternoon low contrast natural light
+hdri	palermo_sidewalk	outdoor urban morning-afternoon clear low contrast natural light
+hdri	palermo_square	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+material	palm_bark	natural bark
+material	palm_tree_bark	outdoor bark wood natural
+hdri	pansy_shell_bank	outdoor nature natural light high contrast partly cloudy midday
+hdri	paradise_ridge	outdoor nature natural light low contrast partly cloudy sunrise-sunset
+hdri	parched_canal	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	park_bench	outdoor nature sunrise-sunset clear high contrast natural light
+material	park_dirt	outdoor natural terrain sand
+hdri	park_music_stage	outdoor natural light nature urban partly cloudy high contrast morning-afternoon
+hdri	park_parking	outdoor nature midday natural light clear high contrast
+material	park_sand	outdoor natural sand
+hdri	parking_garage	indoor urban natural light high contrast
+hdri	partial_eclipse	outdoor nature clear midday high contrast natural light
+hdri	passendorf_snow	outdoor natural light nature high contrast skies clear morning-afternoon
+model	pastic_torch_6v	collection: project_lighthouse lighting tools electronics props
+hdri	pathway_morning	outdoor natural light nature low contrast clear sunrise-sunset
+material	patio_tiles	man made floor clean indoor outdoor
+material	patterned_brick_floor	man made outdoor floor
+material	patterned_brick_floor_02	floor outdoor brick
+material	patterned_brick_floor_03	floor outdoor
+material	patterned_brick_wall	man made brick wall
+material	patterned_brick_wall_02	outdoor man made wall brick plaster-concrete
+material	patterned_brick_wall_03	wall brick
+material	patterned_clay_plaster	wall outdoor plaster-concrete man made
+material	patterned_clay_wall	outdoor man made wall
+material	patterned_cobblestone	man made outdoor cobblestone floor brick
+material	patterned_cobblestone_02	floor cobblestone
+material	patterned_concrete_pavers	man made outdoor concrete plaster-concrete
+material	patterned_concrete_pavers_02	man made outdoor floor
+material	patterned_concrete_pavers_03	man made outdoor floor
+material	patterned_concrete_wall	wall concrete plaster-concrete
+material	patterned_paving	floor man made outdoor
+material	patterned_paving_02	floor outdoor
+material	patterned_plaster_wall	wall plaster
+material	patterned_slate_tiles	floor man made
+material	patterned_terracotta_tiling	floor man made clean
+hdri	paul_lobe_haus	outdoor indoor urban midday overcast medium contrast natural light
+hdri	pav_studio_01	studio urban artificial light indoor high contrast
+hdri	pav_studio_02	studio urban artificial light indoor medium contrast natural light
+hdri	pav_studio_03	studio urban artificial light indoor low contrast natural light
+material	pavement_01	floor outdoor man made
+material	pavement_02	outdoor man made floor plaster-concrete plaster
+material	pavement_03	outdoor man made floor brick
+material	pavement_04	outdoor man made floor brick
+material	pavement_05	outdoor man made floor brick cobblestone
+material	pavement_06	dirty brick floor man made
+material	pebble_bricks	floor man made brick
+material	pebble_cemented_floor	outdoor man made floor road
+material	pebble_embedded_concrete	floor outdoor man made
+material	pebble_embedded_concrete_02	floor outdoor man made
+material	pebble_embedded_pavement	floor man made outdoor concrete plaster-concrete
+material	pebble_ground_01	terrain outdoor natural road
+material	pebbles	outdoor
+hdri	pedestrian_overpass	outdoor urban sunrise-sunset partly cloudy high contrast natural light
+material	peeling_painted_wall	wall man made
+hdri	penguin_museum	indoor urban artificial light natural light medium contrast morning-afternoon
+hdri	peppermint_powerplant	indoor urban morning-afternoon medium contrast natural light
+hdri	peppermint_powerplant_2	urban natural light sunrise-sunset indoor medium contrast
+hdri	pergola_walkway	outdoor urban natural light low contrast midday clear
+model	periwinkle_plant	nature ground cover plants flowers
+hdri	petit_port	outdoor urban natural light low contrast morning-afternoon overcast
+hdri	phalzer_forest_01	outdoor nature morning-afternoon low contrast natural light
+hdri	phone_shop	indoor urban medium contrast artificial light
+hdri	photo_studio_01	indoor studio urban medium contrast artificial light
+hdri	photo_studio_broadway_hall	indoor low contrast natural light overcast urban studio morning-afternoon
+hdri	photo_studio_loft_hall	indoor medium contrast urban studio morning-afternoon natural light
+hdri	photo_studio_london_hall	indoor natural light urban low contrast midday studio
+hdri	piazza_bologni	outdoor urban morning-afternoon partly cloudy low contrast natural light
+hdri	piazza_martin_lutero	outdoor nature urban morning-afternoon clear high contrast natural light
+hdri	piazza_san_marco	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+model	picke_dirty_01	props tools collection: the_shed
+hdri	pillars	indoor urban morning-afternoon low contrast natural light
+hdri	pine_attic	indoor artificial light natural light urban medium contrast
+material	pine_bark	natural bark collection: pine_forest wood
+hdri	pine_picnic	outdoor natural light nature low contrast midday overcast
+model	pine_roots	plants nature ground cover collection: pine_forest
+model	pine_sapling_medium	nature plants trees collection: pine_forest
+model	pine_sapling_small	nature plants trees collection: pine_forest
+model	pine_tree_01	nature plants trees collection: pine_forest
+hdri	pink_sunrise	outdoor nature sunrise-sunset partly cloudy medium contrast natural light
+model	pipe_wrench	industrial tools collection: hidden_alley
+hdri	pisztyk	natural light nature outdoor skies sunrise-sunset partly cloudy high contrast
+hdri	pizzo_pernice	natural light outdoor nature high contrast skies clear midday
+hdri	pizzo_pernice_puresky	natural light outdoor nature high contrast skies clear midday pure skies
+hdri	plac_wolnosci	outdoor natural light urban low contrast morning-afternoon overcast
+hdri	plains_sunset	natural light nature outdoor skies clear low contrast sunrise-sunset
+material	plank_flooring	floor wood indoor
+material	plank_flooring_02	floor wood indoor
+material	plank_flooring_03	floor wood raw wood
+material	plank_flooring_04	floor wood
+material	planks_brown_10	wood wall man made outdoor
+model	planter_box_01	decorative containers potted plants collection: the_shed
+model	planter_box_02	containers decorative potted plants collection: the_shed
+model	planter_box_03	containers decorative potted plants collection: the_shed
+model	planter_pot_clay	containers vases collection: the_shed
+material	plaster_brick_01	brick plaster-concrete wall man made dirty outdoor
+material	plaster_brick_pattern	wall man made plaster brick plaster-concrete
+material	plaster_grey_04	plaster-concrete wall man made clean outdoor indoor
+material	plaster_stone_wall_01	wall plaster plaster-concrete
+material	plaster_stone_wall_02	plaster-concrete plaster concrete
+material	plastered_stone_wall	wall man made plaster-concrete rock
+material	plastered_wall	wall plaster
+material	plastered_wall_02	wall man made outdoor plaster plaster-concrete
+material	plastered_wall_03	wall plaster-concrete
+material	plastered_wall_04	wall plaster-concrete indoor
+material	plastered_wall_05	wall man made outdoor plaster plaster-concrete
+model	plastic_bottle_gallon	containers collection: the_shed
+model	plastic_broom	collection: project_lighthouse props tools
+model	plastic_container	collection: project_lighthouse props containers
+model	plastic_crate_01	collection: project_lighthouse props containers
+model	plastic_crate_02	collection: project_lighthouse props containers
+model	plastic_crate_03	collection: project_lighthouse containers industrial
+model	plastic_jerrycan	collection: project_lighthouse props containers
+model	plastic_monobloc_chair_01	furniture seating collection: the_shed
+model	plastic_thermos	collection: project_lighthouse props containers
+material	playground_sand	outdoor floor sand
+model	pliers	collection: project_lighthouse tools props industrial
+model	plunger	tools
+material	plywood	wood clean man made natural raw wood
+model	pocket_watch	collection: project_lighthouse props
+hdri	point_beach_promenade	outdoor urban natural light low contrast overcast partly cloudy midday
+material	polar_fleece	fabric fleece
+hdri	poly_haven_studio	low contrast indoor urban artificial light natural light midday
+material	poly_wool_herringbone	fabric wool
+material	polystyrene	man made dirty indoor
+hdri	pond	outdoor nature midday medium contrast natural light
+hdri	pond_bridge_night	outdoor nature urban partly cloudy night low contrast natural light artificial light
+hdri	pool	outdoor urban morning-afternoon partly cloudy low contrast natural light
+hdri	poolbeg	outdoor natural light nature skies partly cloudy high contrast midday
+model	portable_cassette_player	collection: project_lighthouse props electronics
+model	portable_generator	industrial appliances collection: project_lighthouse
+model	portable_searchlight	collection: project_lighthouse lighting electronics tools props
+model	portable_welding_cart	collection: project_lighthouse industrial containers
+hdri	portland_landing_pad	outdoor urban midday partly cloudy medium contrast natural light
+model	postcard_set_01	props
+model	pot_enamel_01	props decorative dishes
+hdri	potsdamer_platz	outdoor urban morning-afternoon overcast low contrast natural light
+model	potted_plant_01	decorative plants potted plants nature
+model	potted_plant_02	decorative plants potted plants nature
+model	potted_plant_04	decorative plants potted plants succulent nature
+model	power_box_01	industrial props electronics tools rigged collection: the_shed
+material	precast_concrete_wall	wall man made plaster-concrete
+material	precast_stone_paving	floor man made outdoor
+material	preconcrete_wall_001	concrete wall outdoor man made dirty plaster plaster-concrete
+material	preconcrete_wall_001_long	wall plaster-concrete concrete outdoor man made dirty
+hdri	preller_drive	outdoor urban nature partly cloudy night high contrast artificial light
+hdri	pretoria_gardens	high contrast midday natural light outdoor nature partly cloudy
+hdri	pretville_cinema	indoor artificial light medium contrast urban
+hdri	pretville_street	natural light outdoor urban high contrast partly cloudy morning-afternoon
+model	projector_screen	collection: project_lighthouse office
+hdri	promenade_de_vidy	outdoor natural light nature overcast low contrast morning-afternoon
+model	propane_tank	collection: project_lighthouse props industrial
+model	propane_torch	collection: project_lighthouse props tools
+model	propane_torch_02	collection: project_lighthouse industrial tools props
+hdri	provence_studio	studio indoor urban artificial light low contrast
+model	pull_chain_light_socket	lighting collection: hidden_alley
+hdri	pump_house	indoor urban morning-afternoon high contrast natural light
+hdri	pump_station	outdoor urban morning-afternoon clear high contrast natural light
+hdri	purple_foil_room	indoor urban artificial light high contrast
+hdri	pylons	outdoor urban morning-afternoon low contrast natural light
+hdri	quadrangle_cloudy	outdoor natural light urban low contrast overcast partly cloudy midday
+hdri	quadrangle_sunny	outdoor high contrast urban natural light midday partly cloudy
+hdri	quarry_01	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	quarry_01_puresky	outdoor skies nature sunrise-sunset clear high contrast natural light pure skies
+hdri	quarry_02	outdoor skies nature midday partly cloudy high contrast natural light
+hdri	quarry_03	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+hdri	quarry_04	outdoor skies sunrise-sunset low contrast partly cloudy natural light nature
+hdri	quarry_04_puresky	outdoor skies sunrise-sunset low contrast partly cloudy natural light nature pure skies
+hdri	quarry_cloudy	outdoor natural light nature skies partly cloudy low contrast morning-afternoon midday
+material	quarry_wall	outdoor natural rock
+material	quarry_wall_02	wall outdoor rock
+material	quatrefoil_jacquard_fabric	fabric jacquard
+hdri	quattro_canti	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+model	quiver_tree_01	nature plants trees collection: namaqualand
+model	quiver_tree_02	nature trees plants collection: namaqualand
+hdri	qwantani	outdoor skies nature morning-afternoon clear high contrast natural light
+hdri	qwantani_afternoon	outdoor natural light nature skies clear high contrast morning-afternoon
+hdri	qwantani_afternoon_puresky	outdoor natural light nature skies clear high contrast morning-afternoon pure skies
+hdri	qwantani_dawn	outdoor natural light nature skies clear low contrast sunrise-sunset
+hdri	qwantani_dawn_puresky	outdoor natural light nature skies clear low contrast sunrise-sunset pure skies
+hdri	qwantani_dusk_1	outdoor natural light nature low contrast partly cloudy clear skies sunrise-sunset
+hdri	qwantani_dusk_1_puresky	outdoor natural light nature low contrast partly cloudy clear skies sunrise-sunset pure skies
+hdri	qwantani_dusk_2	outdoor natural light nature skies clear low contrast sunrise-sunset partly cloudy
+hdri	qwantani_dusk_2_puresky	outdoor natural light nature skies clear low contrast sunrise-sunset partly cloudy pure skies
+hdri	qwantani_late_afternoon	outdoor natural light nature skies high contrast morning-afternoon clear
+hdri	qwantani_late_afternoon_puresky	outdoor natural light nature skies high contrast morning-afternoon clear pure skies
+hdri	qwantani_mid_morning	outdoor natural light nature skies high contrast morning-afternoon clear
+hdri	qwantani_mid_morning_puresky	outdoor natural light nature skies high contrast morning-afternoon clear pure skies
+hdri	qwantani_moon_noon	outdoor natural light nature skies high contrast clear night
+hdri	qwantani_moon_noon_puresky	outdoor natural light nature skies high contrast clear night pure skies
+hdri	qwantani_moonrise	outdoor natural light nature skies high contrast clear night
+hdri	qwantani_moonrise_puresky	outdoor natural light nature skies high contrast clear night pure skies
+hdri	qwantani_morning	outdoor natural light nature skies clear high contrast morning-afternoon
+hdri	qwantani_morning_puresky	outdoor natural light nature skies clear high contrast morning-afternoon pure skies
+hdri	qwantani_night	outdoor natural light nature skies clear low contrast night
+hdri	qwantani_night_puresky	outdoor natural light nature skies clear low contrast night pure skies
+hdri	qwantani_noon	outdoor natural light nature skies high contrast midday clear
+hdri	qwantani_noon_puresky	outdoor natural light nature skies high contrast midday clear pure skies
+hdri	qwantani_patio	outdoor nature urban natural light medium contrast morning-afternoon
+hdri	qwantani_puresky	outdoor skies nature morning-afternoon clear high contrast natural light pure skies
+hdri	qwantani_sunrise	outdoor natural light nature skies clear low contrast sunrise-sunset
+hdri	qwantani_sunrise_puresky	outdoor natural light nature skies clear low contrast sunrise-sunset pure skies
+hdri	qwantani_sunset	outdoor natural light nature skies medium contrast sunrise-sunset partly cloudy
+hdri	qwantani_sunset_puresky	outdoor natural light nature skies medium contrast sunrise-sunset partly cloudy pure skies
+material	rabdentse_ruins_wall	outdoor man made rock
+hdri	radkow_lake	outdoor natural light nature clear high contrast morning-afternoon midday
+hdri	railway_bridge_02	outdoor nature sunrise-sunset clear high contrast natural light
+hdri	railway_bridges	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	rainforest_trail	natural light outdoor nature low contrast midday
+material	raked_dirt	outdoor natural dirty floor
+material	random_bricks_thick	outdoor wall dirty man made brick
+model	ratchet_wrench	props tools industrial collection: the_shed rigged
+hdri	rathaus	outdoor urban night overcast medium contrast natural light
+material	raw_plank_wall	wall man made raw wood wood
+material	raw_wooden_floor_01	wood floor man made raw wood dirty
+hdri	reading_room	indoor urban morning-afternoon medium contrast natural light
+material	rebar_reinforced_concrete	concrete plaster-concrete
+material	rectangular_facade_tiles	wall tiles
+material	rectangular_facade_tiles_02	wall tiles
+material	rectangular_parquet	floor wood indoor man made
+material	rectangular_paving	floor outdoor man made
+material	recycled_brick_floor	floor brick
+material	red_brick	wall brick man made
+material	red_brick_03	outdoor wall clean man made brick
+material	red_brick_floor	brick man made wall
+material	red_brick_pavers	floor man made outdoor
+material	red_brick_plaster_patch_02	outdoor wall dirty man made brick
+material	red_bricks_02	outdoor wall dirty man made brick
+material	red_bricks_04	outdoor man made wall brick
+hdri	red_church	outdoor natural light urban clear morning-afternoon high contrast
+material	red_dirt_mud_01	terrain outdoor natural
+hdri	red_hill_cloudy	outdoor natural light nature overcast low contrast midday
+hdri	red_hill_curve	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	red_hill_straight	outdoor nature morning-afternoon partly cloudy high contrast natural light
+material	red_laterite_soil_stones	outdoor natural terrain rock road sand
+material	red_mud_stones	terrain outdoor natural
+material	red_oak_veneer	wood raw wood
+material	red_plaster_weathered	outdoor man made wall dirty plaster-concrete plaster
+material	red_sand	floor sand outdoor
+material	red_sandstone_pavement	outdoor floor sandstone man made rock
+material	red_sandstone_tiles	floor outdoor man made
+material	red_sandstone_wall	man made wall outdoor dirty sandstone
+material	red_slate_roof_tiles_01	roofing outdoor man made dirty
+hdri	red_wall	outdoor urban morning-afternoon clear medium contrast natural light
+material	reed_roof_03	roofing outdoor man made
+material	reed_roof_04	roofing outdoor man made
+hdri	reichstag_1	outdoor skies nature urban midday overcast low contrast natural light
+hdri	reinforced_concrete_01	outdoor indoor urban sunrise-sunset clear medium contrast natural light
+hdri	reinforced_concrete_02	outdoor urban sunrise-sunset clear medium contrast natural light
+hdri	relax_inn_seaview_suite	indoor urban natural light artificial light medium contrast midday morning-afternoon
+hdri	residential_garden	outdoor urban midday overcast low contrast natural light
+hdri	resting_place	outdoor natural light nature partly cloudy skies high contrast morning-afternoon
+hdri	resting_place_2	outdoor natural light nature clear high contrast morning-afternoon
+model	retro_multimeter	collection: project_lighthouse electronics industrial tools instrument props
+hdri	rhodes_memorial	outdoor urban morning-afternoon partly cloudy high contrast natural light
+material	ribbed_block_wall	wall man made outdoor plaster-concrete
+material	ribbed_concrete_wall	wall concrete plaster-concrete
+material	ribbed_corduroy	fabric corduroy
+material	riet_01	roofing outdoor man made
+hdri	river_alcove	outdoor natural light nature clear high contrast midday
+hdri	river_rocks	outdoor nature morning-afternoon partly cloudy high contrast natural light
+material	river_small_rocks	terrain rock natural outdoor
+hdri	river_walk_1	outdoor nature sunrise-sunset medium contrast natural light
+hdri	river_walk_2	outdoor nature sunrise-sunset low contrast natural light
+material	road_damaged	man made road asphalt
+material	road_damaged_2	road asphalt man made
+material	road_damaged_clean	asphalt outdoor man made
+material	rock_01	rock outdoor terrain natural
+material	rock_04	rock outdoor terrain natural
+material	rock_05	rock outdoor terrain natural
+material	rock_06	rock outdoor terrain natural
+model	rock_07	rocks nature collection: verdant_trail
+material	rock_08	rock outdoor terrain natural
+model	rock_09	nature rocks collection: verdant_trail
+material	rock_2	rock outdoor terrain natural
+material	rock_3	rock outdoor terrain natural
+material	rock_boulder_cracked	outdoor terrain rock natural
+material	rock_boulder_dry	rock outdoor natural terrain
+material	rock_embedded_concrete	floor man made cobblestone
+material	rock_embedded_concrete_wall	man made outdoor rock concrete plaster-concrete
+material	rock_embedded_floor	floor rock cobblestone
+material	rock_embedded_tiles	wall rock
+material	rock_face	outdoor terrain natural rock collection: namaqualand
+model	rock_face_01	rocks nature collection: verdant_trail
+model	rock_face_02	rocks nature collection: verdant_trail
+material	rock_face_03	natural terrain rock outdoor collection: verdant_trail
+material	rock_face_04	outdoor natural rock
+material	rock_ground	terrain natural rock outdoor
+material	rock_ground_02	terrain natural rock outdoor
+model	rock_moss_set_01	rocks nature collection: pine_forest
+model	rock_moss_set_02	rocks nature collection: pine_forest
+material	rock_path	natural outdoor floor
+material	rock_pitted_mossy	outdoor rock terrain natural sandstone
+material	rock_surface	natural rock
+material	rock_tile_floor	outdoor floor rock man made
+material	rock_tile_floor_02	floor man made rock
+material	rock_wall	wall rock outdoor
+material	rock_wall_02	rock natural terrain outdoor
+material	rock_wall_03	outdoor wall rock man made
+material	rock_wall_04	outdoor wall rock man made
+material	rock_wall_05	wall rock outdoor
+material	rock_wall_06	wall dirty rock outdoor
+material	rock_wall_07	outdoor man made wall rock
+material	rock_wall_08	outdoor man made wall rock
+material	rock_wall_09	wall rock man made dirty
+material	rock_wall_10	outdoor wall rock
+material	rock_wall_11	man made wall rock
+material	rock_wall_12	floor man made rock
+material	rock_wall_13	wall man made rock
+material	rock_wall_14	wall rock man made
+material	rock_wall_15	wall rock man made
+material	rock_wall_16	wall outdoor rock
+material	rock_wall_17	wall rock plaster-concrete
+model	Rockingchair_01	furniture seating
+material	rocks_ground_01	terrain natural outdoor rock collection: verdant_trail
+material	rocks_ground_02	terrain natural outdoor rock
+material	rocks_ground_03	terrain natural outdoor rock
+material	rocks_ground_04	terrain outdoor rock natural
+material	rocks_ground_05	terrain outdoor rock natural
+material	rocks_ground_06	terrain outdoor rock natural
+material	rocks_ground_08	terrain natural outdoor
+material	rocks_ground_09	terrain natural outdoor
+material	rocky_gravel	outdoor floor gravel dirty
+hdri	rocky_ridge	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	rocky_ridge_puresky	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light pure skies
+material	rocky_terrain	outdoor terrain natural rock aerial
+material	rocky_terrain_02	outdoor terrain natural aerial
+material	rocky_terrain_03	outdoor natural rock aerial terrain
+material	rocky_trail	outdoor natural terrain rock collection: pine_forest
+material	rocky_trail_02	outdoor natural dirty sand floor
+hdri	rogland_clear_night	outdoor natural light nature skies clear low contrast night collection: namaqualand
+hdri	rogland_moonlit_night	outdoor natural light nature skies partly cloudy high contrast night collection: namaqualand
+hdri	rogland_overcast	outdoor natural light nature skies overcast low contrast morning-afternoon collection: namaqualand
+hdri	rogland_sunset	outdoor natural light nature skies clear high contrast sunrise-sunset collection: namaqualand
+model	rollershutter_door	structures industrial buildings collection: hidden_alley
+model	rollershutter_window_01	structures industrial buildings collection: hidden_alley
+model	rollershutter_window_02	industrial structures buildings collection: hidden_alley
+model	rollershutter_window_03	industrial buildings structures collection: hidden_alley
+hdri	rolling_hills	natural light outdoor nature high contrast clear sunrise-sunset skies
+material	romantic_veneer	wood raw wood
+material	roof_07	roofing man made outdoor dirty
+material	roof_09	roofing man made outdoor dirty
+material	roof_3	roofing man made outdoor dirty
+hdri	roof_garden	outdoor nature urban morning-afternoon partly cloudy low contrast natural light
+material	roof_planks	wood
+material	roof_slates_02	roofing man made outdoor
+material	roof_slates_03	roofing man made outdoor clean
+material	roof_tiles	roofing man made
+material	roof_tiles_14	roofing man made outdoor dirty
+hdri	roofless_ruins	outdoor urban morning-afternoon clear low contrast natural light
+hdri	rooftop_day	outdoor urban morning-afternoon partly cloudy high contrast natural light
+hdri	rooftop_night	outdoor skies urban sunrise-sunset partly cloudy high contrast artificial light night
+hdri	rooitou_park	outdoor skies nature sunrise-sunset clear high contrast natural light
+model	root_cluster_01	nature collection: verdant_trail plants ground cover
+model	root_cluster_02	collection: verdant_trail nature ground cover
+material	roots	outdoor natural floor
+hdri	rosendal_mountain_midmorning	outdoor natural light nature clear skies high contrast midday
+hdri	rosendal_park_sunset	outdoor natural light nature clear skies low contrast sunrise-sunset
+hdri	rosendal_park_sunset_puresky	outdoor natural light nature clear skies low contrast sunrise-sunset pure skies
+hdri	rosendal_plains_1	outdoor natural light nature partly cloudy skies high contrast midday
+hdri	rosendal_plains_2	outdoor natural light nature partly cloudy skies high contrast midday
+material	rosewood_veneer1	natural wood
+material	rosewood_veneer_02	wood raw wood
+hdri	rostock_arches	indoor artificial light night urban low contrast
+hdri	rostock_laage_airport	indoor low contrast natural light artificial light urban
+hdri	rotes_rathaus	natural light sunrise-sunset outdoor urban low contrast clear
+material	rough_block_wall	man made outdoor brick wall
+material	rough_concrete	man made plaster-concrete concrete
+material	rough_linen	fabric cotton hessian
+material	rough_pine_door	wood outdoor
+material	rough_plaster_03	plaster-concrete man made outdoor brick wall
+material	rough_plaster_brick	plaster-concrete man made outdoor brick wall
+material	rough_plaster_brick_02	plaster-concrete man made brick wall outdoor dirty
+material	rough_plaster_brick_04	plaster-concrete man made wall outdoor dirty
+material	rough_plaster_broken	plaster-concrete man made wall outdoor dirty
+material	rough_plasterbrick_05	plaster-concrete man made wall outdoor floor
+material	rough_wood	wood natural outdoor
+hdri	round_platform	outdoor skies urban morning-afternoon overcast low contrast natural light
+model	round_spectacles	collection: project_lighthouse props
+model	round_wooden_table_01	furniture table
+model	round_wooden_table_02	furniture table
+material	rounded_square_tiled_wall	wall
+hdri	royal_esplanade	indoor urban high contrast artificial light
+model	rubber_boots	collection: project_lighthouse props
+model	rubber_duck_toy	props decorative collection: the_shed
+material	rubber_tiles	floor man made
+material	rubberized_track	floor man made
+material	rubble	floor dirty indoor
+hdri	ruckenkreuz	outdoor skies nature midday overcast low contrast natural light
+material	running_track	man made floor outdoor indoor
+hdri	rural_asphalt_road	outdoor natural light nature skies partly cloudy high contrast midday
+hdri	rural_crossroads	outdoor natural light nature clear high contrast morning-afternoon
+hdri	rural_evening_road	outdoor natural light nature skies partly cloudy low contrast sunrise-sunset
+hdri	rural_graffiti_tower	outdoor nature morning-afternoon overcast low contrast natural light
+hdri	rural_landscape	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	rural_winter_roadside	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+model	russian_food_cans_01	containers props food
+material	rust_coarse_01	metal outdoor man made dirty wall
+model	rusted_hacksaw	collection: project_lighthouse tools props
+material	rusted_shutter	outdoor metal
+model	rusted_spade_01	tools props collection: the_shed
+model	rusted_wheel_rim_01	industrial props collection: hidden_alley
+model	rusted_wheel_rim_02	industrial props collection: hidden_alley
+material	rustic_stone_wall	outdoor wall rock man made
+material	rustic_stone_wall_02	man made outdoor wall rock
+hdri	rustig_koppie	outdoor skies nature partly cloudy morning-afternoon high contrast natural light
+hdri	rustig_koppie_puresky	outdoor skies nature partly cloudy morning-afternoon high contrast natural light pure skies
+material	rusty_corrugated_iron	metal industrial
+material	rusty_metal	metal man made wall dirty outdoor
+material	rusty_metal_02	metal man made dirty wall indoor outdoor
+material	rusty_metal_03	man made metal
+material	rusty_metal_04	man made metal
+material	rusty_metal_05	metal man made
+material	rusty_metal_grid	wall metal
+material	rusty_metal_sheet	man made metal
+material	rusty_metal_shutter	metal outdoor
+material	rusty_painted_metal	man made metal
+hdri	sabie_tent	outdoor nature sunrise-sunset clear medium contrast natural light
+hdri	safari_sunset	outdoor natural light nature sunrise-sunset clear low contrast skies
+material	sakura_bark	outdoor bark natural wood
+hdri	salt_rock_beach_cloudy	outdoor nature natural light medium contrast low contrast partly cloudy morning-afternoon
+hdri	salt_rock_beach_dusk	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	salt_rock_beach_sunrise	outdoor nature natural light high contrast clear sunrise-sunset
+hdri	salt_rock_tidal_pool	outdoor nature natural light high contrast partly cloudy morning-afternoon
+hdri	san_giuseppe_bridge	outdoor urban morning-afternoon clear high contrast natural light
+material	sand_01	terrain sand outdoor natural
+material	sand_02	floor sand
+material	sand_03	floor sand
+model	sand_rocks_small_01	nature rocks collection: smugglers_cove collection: verdant_trail
+hdri	sandsloot	artificial light night outdoor nature high contrast partly cloudy skies
+material	sandstone_blocks_04	wall man made outdoor clean brick
+material	sandstone_blocks_05	wall man made outdoor brick
+material	sandstone_blocks_08	wall floor man made outdoor clean indoor
+material	sandstone_brick_wall_01	wall brick man made outdoor sandstone
+material	sandstone_cracks	wall floor natural man made outdoor road terrain
+material	sandy_gravel	outdoor sand gravel
+material	sandy_gravel_02	outdoor terrain natural sand gravel collection: namaqualand
+hdri	santos_beach_pavillion	morning-afternoon outdoor nature natural light high contrast partly cloudy
+material	sapele_veneer	raw wood wood
+material	sapele_veneer_02	wood raw wood
+hdri	satara_night	outdoor skies nature clear night high contrast artificial light
+hdri	satara_night_no_lamps	outdoor skies nature clear night low contrast natural light
+model	scandinavian_masonry_heater	appliances
+hdri	schachen_forest	low contrast overcast morning-afternoon natural light nature outdoor
+hdri	schadowplatz	outdoor urban midday overcast low contrast natural light
+hdri	school_hall	indoor natural light artificial light urban medium contrast morning-afternoon
+hdri	school_quad	indoor urban natural light artificial light medium contrast morning-afternoon
+model	SchoolChair_01	furniture seating
+model	SchoolDesk_01	furniture
+model	screwdriver	collection: project_lighthouse tools props
+model	screwdrivers_02	collection: project_lighthouse tools props
+material	scuba_suede	fabric suede
+material	scuffed_cement	man made floor indoor plaster-concrete concrete
+hdri	sculpture_exhibition	indoor urban medium contrast artificial light
+hdri	scythian_tombs	natural light outdoor nature partly cloudy low contrast skies sunrise-sunset
+hdri	scythian_tombs_2	natural light outdoor nature partly cloudy sunrise-sunset medium contrast skies
+hdri	scythian_tombs_puresky	natural light outdoor nature partly cloudy low contrast skies sunrise-sunset pure skies
+model	seadogs_compass	props tools decorative collection: project_lighthouse
+hdri	seal_point_lighthouse	outdoor nature natural light low contrast partly cloudy morning-afternoon
+hdri	seal_point_rocks	outdoor nature natural light partly cloudy morning-afternoon medium contrast
+model	searsia_burchellii	nature trees collection: namaqualand
+model	searsia_lucida	nature plants trees collection: namaqualand
+material	seaside_rock	natural rock
+material	seaworn_sandstone_brick	brick sandstone outdoor wall man made
+material	seaworn_stone_tiles	sandstone brick wall man made
+hdri	secluded_beach	outdoor nature morning-afternoon partly cloudy high contrast natural light collection: smugglers_cove
+model	security_camera_01	electronics appliances industrial rigged collection: hidden_alley
+model	security_camera_02	industrial electronics appliances rigged collection: hidden_alley
+model	security_light	lighting industrial collection: hidden_alley
+model	seeding_tray_01	containers collection: the_shed
+hdri	sepulchral_chapel_basement	indoor urban medium contrast natural light artificial light
+hdri	sepulchral_chapel_rotunda	indoor urban medium contrast natural light
+model	service_pistol	collection: project_lighthouse props weapons firearms
+hdri	shady_patch	outdoor nature midday low contrast natural light
+hdri	shanghai_bund	outdoor urban night partly cloudy high contrast artificial light
+hdri	shanghai_riverside	outdoor urban medium contrast sunrise-sunset clear natural light skies
+hdri	shark_rock_pier	outdoor urban artificial light medium contrast partly cloudy night
+hdri	shark_rock_pier_2	outdoor urban artificial light medium contrast partly cloudy night
+model	Shelf_01	furniture shelves
+material	shell_floor_01	terrain natural outdoor
+model	ship_pinnace	ships rigged collection: smugglers_cove
+material	short_bricks_floor	man made outdoor floor brick
+hdri	short_tunnel	indoor urban midday overcast medium contrast natural light
+model	shrub_01	nature plants ground cover flowers collection: verdant_trail
+model	shrub_02	nature plants ground cover collection: verdant_trail
+model	shrub_03	nature plants ground cover collection: verdant_trail
+model	shrub_04	nature plants ground cover collection: verdant_trail
+model	shrub_sorrel_01	plants flowers nature collection: smugglers_cove
+hdri	shudu_lake	outdoor nature overcast natural light low contrast midday
+model	side_table_01	furniture table
+model	side_table_tall_01	furniture table
+model	signal_flashlight	collection: project_lighthouse props electronics
+hdri	signal_hill_dawn	outdoor skies urban sunrise-sunset clear low contrast natural light
+hdri	signal_hill_sunrise	outdoor nature urban sunrise-sunset partly cloudy high contrast natural light
+material	silver_oak_veneer_01	wood raw wood
+material	silver_oak_veneer_02	wood raw wood
+hdri	simons_town_harbour	outdoor urban morning-afternoon partly cloudy high contrast natural light
+hdri	simons_town_road	outdoor natural light nature clear high contrast morning-afternoon
+hdri	simons_town_rocks	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+model	single_root	nature plants ground cover collection: verdant_trail
+hdri	sisulu	outdoor nature sunrise-sunset clear high contrast natural light
+hdri	skate_park	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	skidpan	natural light outdoor partly cloudy low contrast morning-afternoon urban skies
+hdri	skukuza_golf	outdoor nature midday low contrast natural light
+hdri	skylit_garage	indoor urban medium contrast natural light
+material	slab_tiles	floor man made rock indoor
+material	slate_driveway	man made outdoor floor
+material	slate_floor	floor man made
+material	slate_floor_02	floor cobblestone rock
+material	slate_floor_03	floor man made indoor
+model	sledgehammer_01	props tools industrial collection: the_shed
+material	slumped_mortar_brick	outdoor man made wall brick plaster-concrete
+hdri	small_cathedral	indoor urban low contrast natural light
+hdri	small_cathedral_02	outdoor urban sunrise-sunset partly cloudy medium contrast natural light indoor
+hdri	small_cave	indoor nature morning-afternoon medium contrast natural light
+hdri	small_empty_house	indoor urban morning-afternoon medium contrast natural light
+hdri	small_empty_room_1	indoor urban natural light medium contrast midday
+hdri	small_empty_room_2	indoor urban artificial light medium contrast night
+hdri	small_empty_room_3	indoor urban artificial light medium contrast morning-afternoon
+hdri	small_empty_room_4	indoor urban natural light medium contrast midday
+hdri	small_hangar_01	indoor urban morning-afternoon low contrast natural light
+hdri	small_hangar_02	indoor urban morning-afternoon medium contrast natural light
+hdri	small_harbor_01	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	small_harbor_02	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+hdri	small_harbour_morning	outdoor natural light nature morning-afternoon clear high contrast
+hdri	small_harbour_sunset	outdoor skies natural light sunrise-sunset nature clear medium contrast
+model	small_lpg_tank	collection: project_lighthouse props industrial
+model	small_oil_can_01	industrial tools props collection: the_shed
+model	small_plastic_torch	collection: project_lighthouse tools props
+hdri	small_rural_road	outdoor skies nature midday partly cloudy low contrast natural light
+hdri	small_rural_road_02	outdoor nature sunrise-sunset clear low contrast natural light
+model	small_wooden_table_01	furniture table
+hdri	small_workshop	artificial light natural light indoor urban low contrast medium contrast morning-afternoon
+hdri	smelting_tower_01	outdoor high contrast natural light nature partly cloudy midday
+hdri	smelting_tower_02	outdoor natural light nature partly cloudy low contrast midday
+hdri	smelting_tower_interior	natural light indoor urban high contrast
+material	smoke_speckled_veneer	wood raw wood
+material	smoked_walnut_veneer	wood raw wood
+material	smooth_concrete_floor	floor indoor concrete plaster-concrete
+material	snow_01	terrain natural outdoor snow
+material	snow_02	terrain natural outdoor snow
+material	snow_03	terrain natural snow dirty outdoor
+material	snow_04	terrain snow outdoor natural dirty
+material	snow_05	terrain snow outdoor dirty road
+hdri	snow_field	natural light outdoor skies overcast low contrast nature morning-afternoon
+hdri	snow_field_2	natural light outdoor nature overcast low contrast morning-afternoon skies
+hdri	snow_field_2_puresky	natural light outdoor nature overcast low contrast morning-afternoon skies pure skies
+material	snow_field_aerial	terrain snow outdoor dirty natural aerial
+hdri	snow_field_puresky	natural light outdoor skies overcast low contrast nature morning-afternoon pure skies
+material	snow_floor	outdoor man made floor snow asphalt
+hdri	snowy_cemetery	outdoor urban morning-afternoon high contrast clear natural light
+hdri	snowy_field	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+hdri	snowy_forest	outdoor low contrast overcast natural light nature morning-afternoon
+hdri	snowy_forest_path_01	outdoor nature morning-afternoon clear low contrast natural light
+hdri	snowy_forest_path_02	outdoor nature morning-afternoon clear low contrast natural light
+hdri	snowy_hillside	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	snowy_hillside_02	outdoor nature midday low contrast natural light overcast
+hdri	snowy_park_01	outdoor nature midday overcast low contrast natural light
+model	Sofa_01	furniture seating
+model	sofa_02	furniture seating
+model	sofa_03	furniture seating
+hdri	soliltude	natural light outdoor nature urban low contrast overcast morning-afternoon
+hdri	solitude_interior	indoor medium contrast urban natural light morning-afternoon
+hdri	solitude_night	outdoor urban night partly cloudy high contrast artificial light natural light
+hdri	spaichingen_hill	outdoor nature natural light sunrise-sunset morning-afternoon partly cloudy high contrast
+material	sparse_grass	floor natural
+hdri	spiaggia_di_mondello	outdoor skies nature morning-afternoon clear high contrast natural light collection: smugglers_cove
+model	spinning_wheel_01	props tools
+hdri	spooky_bamboo_morning	outdoor natural light nature sunrise-sunset low contrast
+model	spray_paint_bottles	props containers industrial collection: the_shed
+model	spray_paint_bottles_02	industrial props tools collection: hidden_alley
+hdri	spree_bank	outdoor natural light urban clear low contrast sunrise-sunset
+hdri	spruit_dawn	outdoor skies nature sunrise-sunset clear low contrast natural light
+hdri	spruit_sunrise	outdoor skies nature sunrise-sunset clear high contrast natural light
+material	square_brick_floor	indoor brick man made
+material	square_brick_paving	floor man made brick
+material	square_cobblestone	outdoor rock floor man made cobblestone
+material	square_concrete_pavers	man made floor outdoor concrete plaster-concrete
+material	square_floor	floor man made indoor outdoor clean wall
+material	square_floor_patern_01	floor man made outdoor clean road
+material	square_pavers	floor man made outdoor brick
+material	square_tiled_wall	wall man made outdoor
+material	square_tiles	floor man made outdoor indoor dirty
+material	square_tiles_02	floor man made
+material	square_tiles_03	outdoor road floor
+hdri	squash_court	indoor artificial light urban medium contrast
+hdri	st_blaize_cafe_01	outdoor urban natural light high contrast partly cloudy morning-afternoon
+hdri	st_blaize_cafe_02	outdoor urban natural light low contrast medium contrast partly cloudy morning-afternoon
+hdri	st_fagans_interior	indoor urban low contrast artificial light
+hdri	st_peters_square_night	outdoor artificial light urban high contrast partly cloudy night
+material	stacked_brick_wall	outdoor wall man made brick
+material	stacked_stone_wall	wall rock
+hdri	stadium_01	outdoor urban sunrise-sunset clear low contrast natural light
+hdri	stadium_exterior	outdoor low contrast natural light urban overcast partly cloudy morning-afternoon
+material	stadium_limestone_gravel_floor	outdoor floor natural dirty
+material	stained_pine	wood
+material	stair_planks	wood
+model	standing_chalkboard_01	decorative
+model	standing_picture_frame_01	decorative
+model	standing_picture_frame_02	decorative
+model	stationery_supplies	collection: project_lighthouse props office
+model	steel_frame_shelves_01	furniture shelves industrial collection: the_shed
+model	steel_frame_shelves_02	furniture industrial shelves collection: the_shed
+model	steel_frame_shelves_03	shelves furniture
+hdri	steinbach_field	natural light nature sunrise-sunset clear outdoor low contrast
+material	stenciled_brick_floor	outdoor man made floor brick
+hdri	sterkspruit_falls	outdoor nature sunrise-sunset partly cloudy low contrast natural light
+model	stick_grenade	collection: project_lighthouse weapons
+hdri	stierberg_sunrise	outdoor natural light nature clear high contrast sunrise-sunset
+model	stone_01	rocks nature collection: verdant_trail
+hdri	stone_alley	outdoor urban midday partly cloudy medium contrast natural light
+hdri	stone_alley_02	outdoor urban morning-afternoon medium contrast natural light
+hdri	stone_alley_03	outdoor urban morning-afternoon medium contrast natural light
+material	stone_block_wall	wall outdoor
+material	stone_brick_wall_001	outdoor wall brick
+material	stone_embedded_concrete	outdoor wall man made cobblestone
+material	stone_embedded_tiles	floor man made tiles
+model	stone_fire_pit	structures buildings furniture collection: the_shed
+material	stone_floor	outdoor man made floor rock cobblestone
+material	stone_pathway	outdoor man made rock
+material	stone_pathway_02	floor outdoor cobblestone
+material	stone_pavers	floor man made
+hdri	stone_pines	outdoor nature midday partly cloudy low contrast natural light
+material	stone_tile_wall	wall man made
+material	stone_tiles	man made wall floor indoor outdoor
+material	stone_tiles_02	floor rock outdoor wall
+material	stone_tiles_03	outdoor man made floor rock
+material	stone_wall	outdoor rock wall
+material	stone_wall_02	wall man made rock
+material	stone_wall_03	outdoor man made plaster-concrete concrete rock
+material	stone_wall_04	wall rock man made
+material	stone_wall_05	wall outdoor
+material	stony_dirt_path	dirty floor outdoor natural
+hdri	storeroom	indoor urban high contrast artificial light
+hdri	story_studio_01	studio indoor artificial light urban natural light medium contrast
+hdri	story_studio_02	studio indoor artificial light urban medium contrast
+hdri	story_studio_03	studio indoor artificial light urban medium contrast
+hdri	story_studio_04	studio indoor artificial light urban medium contrast
+hdri	story_studio_05	studio indoor artificial light urban high contrast
+hdri	straw_rolls_field_01	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+model	strawberry_chocolate_cake	props food
+hdri	stream	outdoor nature morning-afternoon clear high contrast natural light
+hdri	street_lamp	outdoor urban night partly cloudy high contrast artificial light
+model	street_lamp_01	lighting industrial collection: hidden_alley
+model	street_lamp_02	lighting industrial collection: hidden_alley
+model	street_rat	nature creature collection: hidden_alley
+material	stretch_poplin	fabric stretchy
+hdri	studio_country_hall	indoor medium contrast urban studio morning-afternoon natural light
+hdri	studio_garden	outdoor nature midday clear natural light high contrast urban
+hdri	studio_kominka_01	studio indoor artificial light urban high contrast
+hdri	studio_kominka_02	studio indoor artificial light urban medium contrast
+hdri	studio_kominka_03	studio indoor artificial light urban low contrast
+hdri	studio_kominka_04	studio indoor artificial light urban medium contrast
+hdri	studio_kontrast_01	studio urban artificial light indoor medium contrast
+hdri	studio_kontrast_02	studio urban artificial light indoor low contrast
+hdri	studio_kontrast_03	studio urban artificial light indoor medium contrast
+hdri	studio_kontrast_04	studio urban artificial light indoor low contrast
+hdri	studio_small_01	indoor urban studio high contrast artificial light
+hdri	studio_small_02	indoor urban studio high contrast artificial light
+hdri	studio_small_03	indoor urban studio high contrast artificial light
+hdri	studio_small_04	indoor studio urban high contrast artificial light
+hdri	studio_small_05	indoor urban studio high contrast artificial light
+hdri	studio_small_06	indoor urban studio high contrast artificial light
+hdri	studio_small_07	indoor studio urban high contrast artificial light
+hdri	studio_small_08	low contrast indoor urban artificial light studio
+hdri	studio_small_09	medium contrast indoor urban artificial light studio
+hdri	studio_wizja_01	studio artificial light urban indoor medium contrast
+hdri	studio_wizja_02	studio artificial light urban indoor medium contrast
+hdri	studio_wizja_03	studio artificial light urban indoor medium contrast
+hdri	stuttgart_hillside	outdoor nature natural light low contrast overcast midday
+hdri	stuttgart_suburbs	outdoor urban natural light partly cloudy sunrise-sunset low contrast
+hdri	suburban_field_01	outdoor nature midday overcast low contrast natural light
+hdri	suburban_field_02	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	suburban_football_field	outdoor natural light nature low contrast overcast midday
+hdri	suburban_garden	outdoor natural light nature high contrast clear midday urban
+hdri	suburban_parking_area	outdoor urban sunrise-sunset clear low contrast natural light
+hdri	suburban_soccer_park	outdoor natural light nature overcast low contrast morning-afternoon
+hdri	subway_entrance	indoor urban midday medium contrast artificial light
+hdri	summer_stage_01	outdoor urban sunrise-sunset clear low contrast natural light
+hdri	summer_stage_02	outdoor urban nature morning-afternoon clear low contrast natural light
+hdri	sundowner_deck	indoor outdoor natural light medium contrast morning-afternoon
+hdri	sundowner_overlook	outdoor natural light nature clear high contrast morning-afternoon
+hdri	sunflowers	outdoor skies nature midday partly cloudy high contrast natural light
+hdri	sunflowers_puresky	outdoor skies nature midday partly cloudy high contrast natural light pure skies
+model	sungka_board	decorative props collection: the_shed
+model	sungka_board_02	decorative props
+hdri	sunny_country_road	outdoor natural light nature partly cloudy high contrast midday
+hdri	sunny_rose_garden	high contrast natural light nature outdoor skies partly cloudy midday
+hdri	sunny_vondelpark	outdoor nature partly cloudy sunrise-sunset high contrast natural light
+hdri	sunset_fairway	outdoor skies nature sunrise-sunset clear medium contrast natural light
+hdri	sunset_forest	outdoor nature sunrise-sunset partly cloudy low contrast natural light
+hdri	sunset_in_the_chalk_quarry	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	sunset_jhbcentral	outdoor sunrise-sunset urban low contrast partly cloudy
+hdri	sunset_meadow_path	outdoor nature natural light low contrast partly cloudy sunrise-sunset skies
+hdri	surgery	indoor urban medium contrast artificial light
+model	sweet_potato	food nature
+hdri	syferfontein_0d_clear	outdoor skies nature sunrise-sunset clear low contrast natural light
+hdri	syferfontein_0d_clear_puresky	outdoor skies nature sunrise-sunset clear low contrast natural light pure skies
+hdri	syferfontein_18d_clear	outdoor skies nature morning-afternoon clear high contrast natural light
+hdri	syferfontein_18d_clear_puresky	outdoor skies nature morning-afternoon clear high contrast natural light pure skies
+hdri	syferfontein_1d_clear	outdoor skies nature sunrise-sunset clear high contrast natural light
+hdri	syferfontein_1d_clear_puresky	outdoor skies nature sunrise-sunset clear high contrast natural light pure skies
+hdri	syferfontein_6d_clear	outdoor skies nature sunrise-sunset clear low contrast natural light
+hdri	syferfontein_6d_clear_puresky	outdoor skies nature sunrise-sunset clear low contrast natural light pure skies
+hdri	symmetrical_garden	outdoor skies nature midday partly cloudy high contrast natural light
+hdri	symmetrical_garden_02	natural light nature outdoor high contrast partly cloudy midday
+material	synthetic_wood	man made wall wood outdoor
+material	t_brick_floor_002	floor outdoor man made clean brick
+material	t_concrete_wall_002	brick wall man made outdoor
+hdri	table_mountain_1	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light
+hdri	table_mountain_1_puresky	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light pure skies
+hdri	table_mountain_2	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light
+hdri	table_mountain_2_puresky	outdoor skies nature sunrise-sunset partly cloudy high contrast natural light pure skies
+material	tarred_gravel	asphalt gravel
+material	tatami_mat	floor woven
+material	tatami_mat_borderless	woven floor
+model	tea_set_01	props dishes
+material	teak_veneer	wood raw wood
+hdri	tears_of_steel_bridge	outdoor urban sunrise-sunset partly cloudy high contrast natural light
+hdri	teatro_massimo	outdoor urban sunrise-sunset partly cloudy low contrast natural light
+model	Television_01	props electronics collection: the_shed
+model	television_02	collection: project_lighthouse electronics
+material	terlenka	fabric stretchy
+material	terracotta_floor_tiles	man made indoor tiles
+material	terrain_red_01	terrain natural outdoor road rock
+material	terrazzo_tiles	tiles
+material	terry_cloth	fabric knitted
+hdri	teufelsberg_ground_1	outdoor urban morning-afternoon partly cloudy low contrast natural light
+hdri	teufelsberg_ground_2	outdoor urban morning-afternoon partly cloudy medium contrast natural light
+hdri	teufelsberg_inner	indoor urban midday overcast medium contrast natural light
+hdri	teufelsberg_lookout	indoor urban morning-afternoon partly cloudy medium contrast natural light
+hdri	teufelsberg_roof	outdoor urban morning-afternoon partly cloudy low contrast natural light
+hdri	teutonic_castle_moat	outdoor natural light urban high contrast midday clear
+hdri	thatch_chapel	artificial light indoor urban high contrast morning-afternoon
+material	thatch_roof_angled	outdoor man made roofing
+hdri	the_lost_city	outdoor nature sunrise-sunset partly cloudy high contrast natural light
+hdri	the_sky_is_on_fire	outdoor skies urban sunrise-sunset partly cloudy medium contrast natural light
+hdri	theater_01	indoor urban medium contrast artificial light
+hdri	theater_02	indoor urban medium contrast artificial light
+hdri	thompsons_bay_dawn	outdoor nature natural light low contrast clear partly cloudy sunrise-sunset
+hdri	thompsons_beach_overlook	outdoor nature natural light high contrast clear midday
+model	throw_pillows_01	decorative
+hdri	tiber_1	outdoor nature urban midday clear low contrast natural light
+hdri	tiber_2	outdoor urban morning-afternoon partly cloudy medium contrast natural light
+hdri	tiber_island	outdoor skies urban morning-afternoon partly cloudy high contrast natural light
+hdri	ticknock_01	outdoor natural light nature low contrast sunrise-sunset clear
+hdri	ticknock_02	outdoor natural light nature high contrast clear sunrise-sunset
+hdri	ticknock_03	outdoor natural light nature partly cloudy low contrast morning-afternoon
+hdri	ticknock_04	outdoor natural light nature partly cloudy low contrast morning-afternoon
+hdri	tief_etz	outdoor natural light nature clear low contrast morning-afternoon
+hdri	tiergarten	outdoor nature midday overcast low contrast natural light
+material	tiger_rock	collection: namaqualand rock terrain natural outdoor
+material	tiled_floor_001	floor indoor man made outdoor clean wall
+model	tire_pump	tools props collection: the_shed
+model	tongue_groove_pliers	collection: project_lighthouse tools
+model	tool_cart	collection: project_lighthouse industrial furniture table
+hdri	toposcope_sunset	outdoor nature natural light low contrast clear sunrise-sunset skies
+model	trashbag	collection: project_lighthouse props
+model	treasure_chest	props containers decorative collection: smugglers_cove
+material	tree_bark_03	wood natural outdoor bark
+hdri	tree_lined_driveway	outdoor natural light nature partly cloudy high contrast midday
+model	tree_small_02	nature plants trees collection: verdant_trail
+model	tree_stump_01	nature plants ground cover trees collection: pine_forest
+model	tree_stump_02	nature plants ground cover trees collection: pine_forest
+hdri	treetop_balcony	low contrast sunrise-sunset outdoor natural light nature partly cloudy
+hdri	trekker_monument	natural light indoor urban medium contrast overcast midday
+material	trident_maple_bark	natural bark
+hdri	troodos_pond_footbridge	outdoor nature natural light low contrast clear sunrise-sunset
+model	trowel_01	props tools collection: the_shed
+hdri	tucker_wreck	outdoor nature midday overcast low contrast natural light
+hdri	turning_area	outdoor nature morning-afternoon partly cloudy high contrast natural light
+hdri	tv_studio	indoor urban high contrast artificial light
+hdri	twilight_sunset	low contrast outdoor natural light sunrise-sunset urban partly cloudy
+model	Ukulele_01	props instrument
+hdri	ulmer_muenster	outdoor urban morning-afternoon clear high contrast natural light
+hdri	umhlanga_sunrise	outdoor skies nature sunrise-sunset partly cloudy natural light low contrast collection: smugglers_cove
+hdri	under_bridge	outdoor urban sunrise-sunset partly cloudy high contrast natural light
+hdri	unfinished_office	natural light indoor urban morning-afternoon low contrast
+hdri	unfinished_office_night	artificial light urban night indoor medium contrast
+hdri	university_workshop	indoor urban natural light medium contrast midday
+hdri	urban_alley_01	outdoor urban morning-afternoon clear medium contrast natural light
+hdri	urban_courtyard	outdoor urban morning-afternoon partly cloudy high contrast natural light
+hdri	urban_courtyard_02	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	urban_street_01	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	urban_street_02	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	urban_street_03	outdoor urban morning-afternoon overcast low contrast natural light
+hdri	urban_street_04	outdoor urban morning-afternoon high contrast natural light partly cloudy
+hdri	ushaka_dolphin_stadium	outdoor urban natural light low contrast overcast midday
+hdri	ushaka_sea_world_aquarium	indoor urban artificial light medium contrast
+model	utility_box_01	industrial structures collection: hidden_alley
+model	utility_box_02	structures industrial collection: hidden_alley
+hdri	valley_of_desolation	outdoor nature natural light high contrast clear morning-afternoon skies
+hdri	vatican_road	outdoor urban sunrise-sunset clear medium contrast natural light
+hdri	veld_fire	outdoor skies nature midday clear high contrast natural light
+material	velour_velvet	fabric velvet
+hdri	venetian_crossroads	outdoor urban midday clear high contrast natural light
+hdri	venice_dawn_1	outdoor skies nature urban sunrise-sunset partly cloudy low contrast natural light
+hdri	venice_dawn_2	outdoor urban sunrise-sunset clear low contrast natural light
+hdri	venice_sunrise	outdoor urban sunrise-sunset clear medium contrast natural light
+hdri	venice_sunset	outdoor skies nature urban sunrise-sunset clear medium contrast natural light
+hdri	veranda	indoor outdoor urban morning-afternoon medium contrast natural light
+hdri	versveldpas	outdoor skies nature midday clear high contrast natural light
+hdri	vestibule	indoor natural light medium contrast urban
+hdri	viale_giuseppe_garibaldi	outdoor urban night clear high contrast artificial light
+hdri	victoria_curve_01	outdoor natural light nature partly cloudy medium contrast morning-afternoon
+hdri	victoria_curve_02	outdoor natural light nature partly cloudy medium contrast morning-afternoon
+hdri	victoria_sunset	outdoor natural light nature partly cloudy medium contrast sunrise-sunset
+hdri	vignaioli	outdoor urban midday overcast low contrast natural light
+hdri	vignaioli_night	outdoor urban night partly cloudy high contrast artificial light
+model	vintage_binocular	collection: project_lighthouse instrument props
+model	vintage_cabinet_01	furniture shelves
+model	vintage_crutches_01	props collection: the_shed
+model	vintage_day_bed	collection: project_lighthouse furniture bed seating
+model	vintage_electric_kettle	collection: project_lighthouse decorative appliances
+model	vintage_flashlight	collection: project_lighthouse lighting electronics props tools
+model	vintage_grandfather_clock_01	decorative appliances rigged
+model	vintage_hand_drill	tools props rigged collection: the_shed
+model	vintage_lighter	collection: project_lighthouse props tools
+hdri	vintage_measuring_lab	indoor urban medium contrast natural light artificial light
+model	vintage_microscope	collection: project_lighthouse instrument industrial tools
+model	vintage_microwave	collection: project_lighthouse appliances electronics
+model	vintage_oil_lamp	lighting decorative
+model	vintage_pocket_watch	props
+model	vintage_radio_transceiver	appliances electronics collection: project_lighthouse
+model	vintage_spacecraft_instrument	collection: project_lighthouse instrument electronics industrial
+model	vintage_stapler	collection: project_lighthouse props tools office
+model	vintage_suitcase	decorative props
+model	vintage_telephone_wall_clock	props decorative wall decoration collection: project_lighthouse
+model	vintage_video_camera	electronics appliances
+model	vintage_wooden_drawer_01	furniture shelves table
+material	volcanic_herringbone_01	outdoor man made rock
+material	volcanic_rock_tiles	wall man made
+hdri	voortrekker_interior	indoor urban natural light medium contrast low contrast morning-afternoon
+hdri	vulture_hide	indoor urban medium contrast natural light
+material	waffle_pique_cotton	fabric cotton
+material	wall_bricks_plaster	plaster-concrete brick man made outdoor dirty wall
+model	wall_clock	collection: project_lighthouse decorative appliances
+material	walnut_veneer	wood raw wood
+material	walnut_veneer_02	wood raw wood
+hdri	warm_bar	indoor urban artificial light night medium contrast
+hdri	warm_reception_dinner	indoor artificial light urban medium contrast morning-afternoon
+hdri	warm_restaurant	indoor medium contrast natural light urban morning-afternoon
+hdri	warm_restaurant_night	indoor urban artificial light night medium contrast
+material	washed_grey_oak_veneer	wood raw wood
+hdri	wasteland_clouds	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light
+hdri	wasteland_clouds_puresky	outdoor skies nature sunrise-sunset partly cloudy medium contrast natural light pure skies
+model	water_manhole_cover	industrial structures collection: hidden_alley
+hdri	waterbuck_trail	outdoor skies nature midday overcast low contrast natural light
+model	watering_can_metal_01	containers tools props collection: the_shed
+hdri	waterkloof_farm	outdoor nature natural light high contrast partly cloudy skies morning-afternoon
+material	weathered_brown_planks	man made wood dirty wall outdoor floor
+material	weathered_peeling_timber	outdoor wood man made
+material	weathered_plank_siding	outdoor wall wood
+material	weathered_planks	outdoor wood man made wall floor
+material	weathered_pvc_tank	man made dirty
+model	weed_plant_02	nature plants ground cover collection: the_shed
+material	wet_mossy_concrete_wall	plaster-concrete wall concrete man made outdoor
+model	WetFloorSign_01	props industrial office
+hdri	whale_skeleton	indoor urban medium contrast artificial light
+model	wheelchair_01	props
+hdri	whipple_creek_gazebo	outdoor nature midday clear high contrast natural light
+hdri	whipple_creek_regional_park_01	outdoor nature midday overcast low contrast natural light
+hdri	whipple_creek_regional_park_04	outdoor nature midday overcast medium contrast natural light
+material	white_bricks	brick wall outdoor man made dirty
+hdri	white_chapel	indoor urban natural light medium contrast midday
+hdri	white_cliff_top	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+hdri	white_home_studio	studio indoor artificial light urban high contrast medium contrast
+material	white_maple_veneer	wood raw wood
+material	white_oak_veneer	wood raw wood
+material	white_planks_clean	wall wood
+material	white_plaster_02	plaster-concrete wall man made outdoor indoor clean floor
+material	white_plaster_rough_01	plaster-concrete wall floor man made outdoor
+material	white_plaster_rough_02	plaster-concrete wall man made outdoor dirty
+material	white_rough_plaster	plaster-concrete man made wall outdoor indoor dirty
+material	white_sandstone_blocks_02	brick man made outdoor wall collection: the_shed
+material	white_sandstone_bricks	brick man made outdoor wall
+material	white_sandstone_bricks_03	brick man made outdoor wall clean
+material	white_stucco	wall man made wall man made plaster indoor
+material	white_stucco_02	outdoor wall plaster plaster-concrete man made
+hdri	white_studio_01	studio indoor artificial light urban medium contrast
+hdri	white_studio_02	studio indoor artificial light urban low contrast
+hdri	white_studio_03	studio indoor artificial light urban medium contrast
+hdri	white_studio_04	studio indoor artificial light urban low contrast
+hdri	white_studio_05	studio indoor artificial light urban low contrast
+hdri	white_studio_06	studio indoor urban low contrast natural light
+material	whitewashed_brick	wall brick man made
+model	wicker_basket_01	containers decorative collection: the_shed
+model	wicker_basket_02	containers decorative
+hdri	wide_street_01	outdoor urban midday clear high contrast natural light
+hdri	wide_street_02	outdoor urban morning-afternoon clear high contrast natural light
+model	wild_rooibos_bush	nature plants collection: namaqualand
+hdri	wilderness_beach	outdoor nature natural light high contrast clear midday
+hdri	wildflower_field	outdoor natural light nature clear sunrise-sunset skies low contrast
+hdri	willards_beach	outdoor nature natural light low contrast medium contrast partly cloudy sunrise-sunset
+model	wine_barrel_01	containers
+model	wine_bottles_01	props containers dishes
+hdri	winter_evening	outdoor urban night overcast medium contrast artificial light
+hdri	winter_lake_01	outdoor skies nature sunrise-sunset partly cloudy low contrast natural light
+material	winter_leaves	outdoor floor natural
+hdri	winter_orchard	natural light outdoor nature partly cloudy sunrise-sunset low contrast
+hdri	winter_river	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+hdri	winter_sky	outdoor skies nature morning-afternoon clear high contrast natural light
+material	withered_grass	natural outdoor floor
+hdri	witsand_beach	outdoor nature natural light medium contrast clear skies partly cloudy sunrise-sunset
+hdri	witsand_beach_overlook	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	witsand_mossy_beach	outdoor nature natural light high contrast partly cloudy midday
+hdri	witsand_private_harbor	outdoor nature natural light high contrast clear midday
+hdri	witsand_rocks	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	witsand_rocky_beach	outdoor nature natural light low contrast clear sunrise-sunset
+hdri	witsand_woolshop	indoor urban natural light artificial light medium contrast morning-afternoon
+hdri	wobbly_bridge	outdoor nature clear morning-afternoon medium contrast natural light
+material	wood_cabinet_worn_long	man made wood indoor wall floor
+material	wood_chip_path	outdoor terrain
+material	wood_chips	outdoor natural raw wood wood
+material	wood_floor	floor wood man made clean
+material	wood_floor_deck	man made wood floor outdoor
+material	wood_floor_worn	floor wood man made
+material	wood_inlaid_concrete_wall	wall concrete plaster-concrete wood
+material	wood_inlaid_stone_wall	wall rock outdoor
+material	wood_peeling_paint_weathered	outdoor man made wall wood dirty
+material	wood_plank_wall	outdoor wall wood man made dirty
+material	wood_planks	floor wood raw wood man made
+material	wood_planks_dirt	wood wall man made outdoor indoor clean
+material	wood_planks_grey	floor wall wood outdoor man made
+material	wood_shutter	wood raw wood
+material	wood_stone_pathway	outdoor man made rock raw wood
+material	wood_table	wood
+material	wood_table_001	wood clean man made
+material	wood_table_large	wood
+material	wood_table_worn	man made wood dirty raw wood
+material	wood_textured_concrete	outdoor wall concrete plaster-concrete plaster
+material	wood_trunk_wall	outdoor wall wood man made
+model	wooden_axe	props
+model	wooden_axe_02	props
+model	wooden_axe_03	props tools
+material	wooden_barrel	man made wood
+model	wooden_barrels_01	containers props collection: smugglers_cove
+model	wooden_bookshelf_worn	furniture shelves collection: the_shed
+model	wooden_bowl_01	props decorative dishes
+model	wooden_bowl_02	props decorative dishes
+model	wooden_broom	collection: project_lighthouse props tools
+model	wooden_bucket_01	props containers collection: smugglers_cove
+model	wooden_bucket_02	props containers collection: smugglers_cove
+model	wooden_candlestick	decorative lighting
+model	wooden_crate_01	containers collection: smugglers_cove
+model	wooden_crate_02	containers props collection: smugglers_cove
+model	wooden_cutting_board	props food
+model	wooden_display_shelves_01	furniture shelves
+material	wooden_floor_01	floor wood
+material	wooden_floor_02	floor wood raw wood
+material	wooden_garage_door	man made outdoor wood
+material	wooden_gate	man made wood
+model	wooden_hammer_01	industrial tools props collection: the_shed
+model	wooden_handle_saber	props collection: hidden_alley
+model	wooden_ladder	collection: project_lighthouse tools industrial
+model	wooden_ladder_02	collection: project_lighthouse tools
+model	wooden_lantern_01	props lighting collection: smugglers_cove
+hdri	wooden_lounge	indoor urban high contrast artificial light
+model	wooden_military_crate	collection: project_lighthouse containers
+hdri	wooden_motel	outdoor urban morning-afternoon clear high contrast natural light
+material	wooden_panels	wood man made
+model	wooden_picnic_table	furniture seating table
+material	wooden_planks	wood raw wood outdoor
+material	wooden_rough_planks	wood wall man made outdoor
+model	wooden_spoon	props dishes
+model	wooden_stool_01	seating furniture collection: the_shed
+model	wooden_stool_02	seating furniture
+hdri	wooden_studio_01	studio indoor artificial light urban medium contrast
+hdri	wooden_studio_02	studio indoor artificial light urban medium contrast
+hdri	wooden_studio_03	studio indoor artificial light urban medium contrast
+hdri	wooden_studio_04	studio artificial light indoor urban low contrast
+hdri	wooden_studio_05	studio indoor artificial light urban low contrast
+hdri	wooden_studio_06	studio indoor artificial light urban medium contrast
+hdri	wooden_studio_07	studio indoor artificial light urban medium contrast high contrast
+hdri	wooden_studio_08	studio indoor artificial light urban medium contrast high contrast
+hdri	wooden_studio_09	studio indoor artificial light urban high contrast
+hdri	wooden_studio_10	studio indoor artificial light urban high contrast
+hdri	wooden_studio_11	studio indoor artificial light urban high contrast
+hdri	wooden_studio_12	studio indoor artificial light urban medium contrast
+hdri	wooden_studio_13	studio indoor artificial light urban high contrast
+hdri	wooden_studio_14	studio indoor artificial light urban high contrast
+hdri	wooden_studio_15	studio indoor artificial light urban high contrast medium contrast
+hdri	wooden_studio_16	studio indoor artificial light urban medium contrast
+hdri	wooden_studio_17	studio indoor artificial light urban medium contrast low contrast
+hdri	wooden_studio_18	studio indoor artificial light urban low contrast
+hdri	wooden_studio_19	studio indoor artificial light urban low contrast
+model	wooden_table_02	furniture table
+model	WoodenChair_01	furniture seating
+model	WoodenTable_01	furniture
+model	WoodenTable_02	furniture table
+model	WoodenTable_03	furniture collection: the_shed
+hdri	woods	outdoor nature morning-afternoon medium contrast natural light
+material	wool_boucle	fabric wool knitted
+hdri	workshop	indoor high contrast artificial light urban
+material	worn_asphalt	floor asphalt
+material	worn_brick_floor	floor brick
+material	worn_brick_path	outdoor floor brick
+material	worn_brick_wall	wall man made brick
+material	worn_concrete_floor	floor concrete plaster-concrete
+material	worn_corrugated_iron	outdoor man made metal
+material	worn_cracked_plaster	wall man made plaster-concrete plaster
+model	worn_metal_rack	collection: project_lighthouse furniture shelves industrial
+material	worn_mossy_plasterwall	wall outdoor plaster plaster-concrete
+material	worn_patterned_pavers	man made floor
+material	worn_planks	wood
+material	worn_plaster_wall	wall concrete plaster-concrete plaster
+material	worn_rock_natural_01	outdoor natural terrain rock sandstone
+material	worn_shutter	man made metal
+material	worn_tile_floor	floor man made tiles
+hdri	wrestling_gym	indoor urban natural light low contrast midday morning-afternoon
+hdri	xanderklinge	outdoor nature midday overcast low contrast natural light
+hdri	xiequ_yuan	outdoor midday clear high contrast natural light
+hdri	yaris_interior_garage	indoor urban midday medium contrast natural light artificial light
+material	yellow_brick	brick wall man made outdoor indoor clean
+material	yellow_bricks	brick wall man made outdoor dirty
+hdri	yellow_field	outdoor skies nature morning-afternoon partly cloudy high contrast natural light
+material	yellow_flower_mulch	floor bark
+model	yellow_onion	props food
+material	yellow_plaster	wall plaster-concrete man made indoor outdoor dirty
+material	yellow_plaster_02	outdoor man made wall plaster-concrete wood concrete plaster
+material	yellow_stone_wall	outdoor rock man made
+hdri	yoga_room	indoor urban artificial light medium contrast
+hdri	ystervarkpunt_lighthouse	outdoor nature natural light low contrast overcast partly cloudy midday
+hdri	ystervarkpunt_rocky_beach	outdoor nature natural light medium contrast partly cloudy skies midday
+hdri	zavelstein	outdoor urban midday overcast low contrast natural light
+hdri	zawiszy_czarnego	outdoor natural light partly cloudy morning-afternoon low contrast urban
+hdri	zhengyang_gate	outdoor urban morning-afternoon clear high contrast natural light
+hdri	zula_beach	outdoor nature urban natural light high contrast clear midday
+hdri	zwartkops_curve_afternoon	outdoor urban natural light high contrast clear midday
+hdri	zwartkops_curve_morning	outdoor natural light clear high contrast morning-afternoon urban
+hdri	zwartkops_curve_sunset	outdoor urban natural light sunrise-sunset clear high contrast
+hdri	zwartkops_pit	outdoor indoor natural light medium contrast urban midday
+hdri	zwartkops_start_afternoon	outdoor natural light urban high contrast clear midday
+hdri	zwartkops_start_morning	outdoor urban clear high contrast natural light sunrise-sunset
+hdri	zwartkops_start_sunset	outdoor urban clear high contrast natural light sunrise-sunset
+hdri	zwartkops_straight_afternoon	outdoor urban skies natural light clear high contrast midday
+hdri	zwartkops_straight_morning	outdoor urban skies natural light clear morning-afternoon high contrast
+hdri	zwartkops_straight_sunset	outdoor urban skies natural light clear sunrise-sunset low contrast
+hdri	zwinger_night	outdoor urban night overcast high contrast artificial light

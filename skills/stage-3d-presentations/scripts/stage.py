@@ -5,6 +5,7 @@ import base64
 import html
 import json
 import math
+import runpy
 import re
 import sys
 from pathlib import Path
@@ -13,9 +14,11 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 A = ROOT / "assets"
 SCENES = A / "scenes"
+MODELS = runpy.run_path(str(ROOT/"scripts/models.py"))
+DESIGN = runpy.run_path(str(ROOT/'scripts/designs.py'))
 FIELDS = ['bg', 'fg', 'accent', 'soft', 'metal']
 LAYOUT = {'right', 'left', 'poster', 'center'}
-SCHEMA = {'id','title','body','metric','kicker','notes','source','seconds','timer','style','layout','values','labels','image','alt','link','choices','next','model','unit','palette','lang','variant','audio','captions','backdrop'}
+SCHEMA = {'design','asset','id','title','body','metric','kicker','notes','source','seconds','timer','style','layout','values','labels','image','alt','link','choices','next','model','unit','palette','lang','variant','audio','captions','backdrop'}
 GENERIC = set('the and with from into how why one what new for pitch deck animation animated slides presentation design html visual visuals slide about company brand data product project audience team business people make create interactive show professional style student students explain'.split())
 SIGNALS = {
  'precision-launch':'watch watches showroom watchmaking wristwatch precision luxury timepiece craftsmanship',
@@ -59,7 +62,7 @@ def catalog():
             need(name not in rows, 'Duplicate style '+name)
             record['module']=src.stem
             rows[name]=record
-    need(set(rows)==set(SIGNALS),'Catalog differs from the routing table')
+    need({k for k,r in rows.items() if r['module']!='studio'}==set(SIGNALS),'Catalog differs from the routing table')
     return rows
 
 def tokens(s):
@@ -75,12 +78,18 @@ def ranking(brief, rows, slides=()):
     attrs={'gallery-walk':'image','crossroads':'choices','stopwatch':'timer','kinetic-type':'metric'}
     choices=[]
     for key,row in rows.items():
-        specific=tokens(SIGNALS[key])
+        specific=tokens(SIGNALS.get(key,''))
+        if row['module']=='studio':
+            specific=tokens(row['tags'][0])-GENERIC
         tags=tokens(' '.join(row['tags'])+' '+row['name'])-GENERIC-specific
         hits=words & specific
         extra=(words & tags)
         other=(content-words) & ((specific|tags)-GENERIC)
         pts=6*len(hits)+2*min(len(extra),4)+2*min(len(other),4)
+        if row['module']=='studio':
+            # Avoid displacing a purpose-built data scene on a weak tag match.
+            pts-=2
+            if row['name'].casefold() in raw: pts+=14
         why=sorted(hits)+sorted(extra)+sorted(other)
         if key in attrs and any(s.get(attrs[key]) for s in slides):
             weight=sum(bool(s.get(attrs[key])) for s in slides)/len(slides)
@@ -132,12 +141,12 @@ def picture(name,base):
 
 def prepare(data,base,styles,override=None):
     need(isinstance(data,dict),'Provide a JSON object')
-    need(set(data)<={'title','brief','audience','goal','style','slides','lang','palette','brand','cinema'},'Unknown deck fields. Check references/format.md')
+    need(set(data)<={'design','title','brief','audience','goal','style','slides','lang','palette','brand','cinema'},'Unknown deck fields. Check references/format.md')
     for k in ('title','audience','goal','brief','brand','lang','style'):
         need(isinstance(data.get(k,''),str),'Expected text for '+k)
     need(data.get('title','').strip(),'A deck title is required')
     slides=data.get('slides')
-    need(isinstance(slides,list) and 1<=len(slides)<=100,'Use 1 to 100 cues')
+    need(isinstance(slides,list) and 1<=len(slides)<=150,'Use 1 to 150 cues')
     need(type(data.get('cinema',False)) is bool,'cinema must be true or false')
     clips={}
     ids={}
@@ -221,8 +230,21 @@ def prepare(data,base,styles,override=None):
     main=override or data.get('style','auto')
     if main=='auto': main=ranked[0]['id']
     need(main in styles,'Unknown style '+str(main))
+    if 'design' in data:need(isinstance(data['design'],str) and data['design'] in DESIGN['ROWS'],'Unknown deck design')
     for s in slides:
+        design=s.get('design',data.get('design'))
         name=s.get('style',main)
+        if design is not None:
+            need(design in DESIGN['ROWS'],'Unknown design '+str(design))
+            direction=DESIGN['ROWS'][design]
+            s['direction']=direction
+            s.setdefault('layout',direction['layout'])
+            if 'palette' not in data:s.setdefault('palette',direction['palette'])
+            if 'style' not in s and not override:
+                name=direction['scene'] or 'kinetic-type'
+            if not direction['scene'] and not any(k in s for k in ('image','values','asset','backdrop','style')):
+                s['illustrated']=True
+            if 'asset' in s and 'style' not in s:name='contour-chair'
         if name=='auto' or ('style' not in s and any(k in s for k in ('values','choices','timer','image'))):
             if 'timer' in s: name='stopwatch'
             elif 'choices' in s: name='crossroads'
@@ -233,6 +255,16 @@ def prepare(data,base,styles,override=None):
         if 'variant' in s:
             need((name,s['variant']) in [('floor-cutaway','lab'),('network-atlas','payment')],'Use lab with floor-cutaway or payment with network-atlas')
         s['style']=name
+        if 'asset' in s:
+            need(styles[name]['module']=='studio' and s['asset'] and s.get('alt','').strip(),
+                 'Choose a studio style and supply alt text for an asset override')
+        if styles[name]['module']=='studio':
+            need('backdrop' not in s,'Use a separate cue for a photographic backdrop')
+            key=s.setdefault('asset',styles[name]['asset'])
+            s.setdefault('alt',key.split('/')[-1].replace('-',' ').replace('_',' '))
+            models=data.setdefault('objects',{})
+            if key not in models:
+                models[key]=MODELS['pack'](key,base/'models')
         if 'image' in s: need(name=='gallery-walk','Use gallery-walk for image cues')
         if 'values' in s: need(name in ('trend-ribbon','data-columns'),'Use data-columns or trend-ribbon for values')
         need(s.get('layout','right') in LAYOUT,'Unknown layout')
@@ -279,21 +311,54 @@ def embed(data):
 def compile_deck(data,styles):
     used={s['style']:styles[s['style']] for s in data['slides']}
     code='\n'.join(text(SCENES/(m+'.js')) for m in sorted(set(c['module'] for c in used.values())))
-    js='\n'.join([text(A/'three.js'),'const SCENES=Object.create(null);',code,text(A/'mix.js'),text(A/'player.js')])
+    js='\n'.join([text(A/'three.js'),text(A/'objects.js'),text(A/'journey.js'),'const SCENES=Object.create(null);',code,text(A/'mix.js'),text(A/'player.js')])
     payload={'deck':data,'styles':used}
     pieces={'TITLE':html.escape(data['title']),'STYLE':text(A/'fonts.css')+text(A/'theme.css'),'DATA':embed(payload),'CODE':re.sub('</script',r'<\\/script',js,flags=re.I),'NOTICE':text(A/'NOTICE.txt').replace('--','- -')}
     return re.sub(r'@@([A-Z]+)@@',lambda m:pieces[m[1]],text(A/'page.html'))
+
+def apply_choice(args,data):
+    if args.selection:
+        choice=DESIGN['decision'](*args.selection)
+    elif args.reply:
+        answer,stream=args.reply
+        choice=DESIGN['reply'](answer,Path(stream))
+    else:
+        raise ValueError('No design choice. Run choose, show five options and wait for the user. Supply --selection or --reply with that menu.')
+    need(isinstance(data,dict) and isinstance(data.get('slides'),list),'Provide a brief with a slides array.')
+    slides=data['slides']
+    selected=choice['design']
+    need(len(slides)==choice['slides'],
+         f"The user chose {choice['slides']} slides. The brief contains {len(slides)}. Correct the brief before export.")
+    need(data.get('design',selected)==selected,'The brief conflicts with the selected design.')
+    need(all(isinstance(s,dict) and s.get('design',selected)==selected for s in slides),
+         'Use the chosen design throughout the talk. Use a cue style for a specific illustration.')
+    data['design']=selected
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     sub=parser.add_subparsers(dest='action',required=True)
     sub.add_parser('catalog')
-    sub.add_parser('recommend').add_argument('brief')
+    for name in ('recommend','choose'):
+        c=sub.add_parser(name)
+        c.add_argument('brief')
+        c.add_argument('--taste',default='')
+        c.add_argument('--avoid',default='')
+        if name=='choose':
+            c.add_argument('-o','--out',required=True,type=Path)
+            c.add_argument('--slides',type=int,default=8,help='Proposed total, including title and closing slides (default 8)')
+            c.add_argument('--force',action='store_true')
+    sub.add_parser('designs')
     for cmd in ('build','check','gallery'):
         c=sub.add_parser(cmd)
+        if cmd=='gallery':
+            c.add_argument('--reference-only',action='store_true',help='Explicitly export a preset catalog for browsing, never a finished talk')
+            c.add_argument('--collection',choices=('all','classic','studio','journeys'),default='all')
         if cmd!='gallery':
             c.add_argument('brief',type=Path)
             c.add_argument('--style')
+            selector=c.add_mutually_exclusive_group()
+            selector.add_argument('--reply',nargs=2,metavar=('USER_REPLY','SURFACE_JSONL'),help='Actual chat choice and its original chooser file')
+            selector.add_argument('--selection',type=Path,nargs=2,metavar=('CHOICE_JSON','SURFACE_JSONL'))
         if cmd!='check':
             c.add_argument('-o','--out',required=True,type=Path)
             c.add_argument('--force',action='store_true')
@@ -301,20 +366,48 @@ def main():
     args=parser.parse_args()
     styles=catalog()
     if args.action=='catalog':
-        for k,v in styles.items(): print(k.ljust(20),v['fit'])
+        for k,v in styles.items(): print(k.ljust(22),v.get('asset','').ljust(32),v.get('finish','').ljust(10),v['fit'])
+        return
+    if args.action=='designs':
+        for key,d in DESIGN['ROWS'].items():print(key.ljust(26),d['family'].ljust(21),d['subject'])
+        return
+    if args.action=='choose':
+        DESIGN['write'](args.brief,args.taste,args.avoid,args.out,args.force,args.slides)
         return
     if args.action=='recommend':
-        print(json.dumps(ranking(args.brief,styles)[:3],indent=2,ensure_ascii=False))
+        print(json.dumps([{k:v[k] for k in ('id','name','family','reason','subject')} for v in DESIGN['rank'](args.brief,args.taste,args.avoid)],indent=2,ensure_ascii=False))
         return
-    if args.action=='gallery': data=gallery(styles);base=ROOT
+    if args.action=='gallery':
+        need(args.reference_only,'Gallery exports the entire reference collection. For a talk run choose and wait for the user. Only explicit catalog requests use --reference-only.')
+    if args.action=='gallery' and args.collection=='journeys':
+        base=ROOT
+        data=dict(title='Stage · 120 directions',brand='Stage / Field guide',slides=[
+            dict(id=d['id'],design=d['id'],title=d['name'],kicker=d['family'],
+                 body=d['motion'],notes=d['focus']+'. '+d['subject'],seconds=8)
+            for d in DESIGN['ROWS'].values()])
+    elif args.action=='gallery':
+        selection={k:v for k,v in styles.items() if args.collection=='all' or
+                   (v['module']=='studio')==(args.collection=='studio')}
+        data=gallery(selection);base=ROOT
     else: data=json.loads(args.brief.read_text(encoding='utf-8-sig'));base=args.brief.resolve().parent
+    if args.action=='gallery':
+        data['brand']='Reference gallery'
+        data['title']='Design reference gallery'
+    else:
+        apply_choice(args,data)
     rank,warnings=prepare(data,base,styles,getattr(args,'style',None))
-    print('Direction',data['style'],'|',len(data['slides']),'cues |',data['duration'],'seconds on the default route')
-    print('Candidates',', '.join(c['id']+' ('+str(c['score'])+')' for c in rank[:3]))
+    print('Direction',data.get('design',data['style']),'|',len(data['slides']),'cues |',data['duration'],'seconds on the default route')
+    if 'design' not in data:print('Scene candidates',', '.join(c['id']+' ('+str(c['score'])+')' for c in rank[:3]))
     for w in warnings:print('Review',w,file=sys.stderr)
     if args.action!='check':
         need(args.out.suffix.lower()=='.html','Output must end in .html')
         need(not args.out.exists() or args.force,'Output exists. Use --force to replace it.')
+        if any(c.get('direction',{}).get('scene') for c in data['slides']):
+            previews=json.loads((ROOT/'assets/previews.json').read_text())
+            for cue in data['slides']:
+                scene=cue.get('direction',{}).get('scene')
+                if scene and scene==cue['style'] and not any(k in cue for k in ('values','variant','backdrop','image')):
+                    cue['poster']=previews[scene]
         if args.posters:
             for i,s in enumerate(data['slides'],1):
                 s['poster']=picture(f'{i:02}.webp',args.posters.resolve())
@@ -324,4 +417,4 @@ def main():
         print('Wrote',args.out)
 if __name__=='__main__':
     try:main()
-    except (KeyError,ValueError,TypeError,OSError,OverflowError) as error:sys.exit('Stage 3D — '+str(error))
+    except (KeyError,ValueError,TypeError,OSError,OverflowError,AttributeError) as error:sys.exit('Stage 3D — '+str(error))

@@ -9,12 +9,12 @@ On a WebGL 2 machine, generate the deck, capture the 3D canvas for each cue, the
 ```sh
 npm install --no-save --package-lock=false playwright
 npx playwright install chromium
-python3 skills/stage-3d-presentations/scripts/stage.py gallery -o original.html
+python3 skills/stage-3d-presentations/scripts/stage.py gallery --reference-only -o original.html
 node tools/posters.cjs original.html posters
-python3 skills/stage-3d-presentations/scripts/stage.py gallery --posters posters -o portable.html
+python3 skills/stage-3d-presentations/scripts/stage.py gallery --reference-only --posters posters -o portable.html
 ```
 
-Choose a new output directory for each capture. For a custom deck, replace both `gallery` invocations with `build brief.json`. Keep the same source, media and style overrides. A different cue order invalidates the stills. Open the result with `?lite=1`. The typography and interaction layer remain live. Verify every cue against its original. The optional CHROMIUM_PATH environment variable selects an existing Chromium executable.
+Choose a new output directory for each capture. For a custom deck, replace both `gallery --reference-only` invocations with `build brief.json --selection choice.json options.jsonl`. Keep the same source, media and style overrides. A different cue order invalidates the stills. Open the result with `?lite=1`. The typography and interaction layer remain live. Verify every cue against its original. The optional CHROMIUM_PATH environment variable selects an existing Chromium executable.
 
 ## Change a scene
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "Stage 3D Presentations"
-  short_description: "Build offline 3D talks with live controls and timed audio"
-  default_prompt: "Use $stage-3d-presentations to turn this brief into a self-contained, speaker-controlled 3D HTML presentation."
+  display_name: Stage 3D Presentations
+  short_description: Choose a design and slide count before creating a deck
+  default_prompt: Use $stage-3d-presentations to show me five design previews and propose a slide count. Ask which I want and wait for my answer before building the HTML presentation.

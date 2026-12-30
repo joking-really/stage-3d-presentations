@@ -10,3 +10,5 @@
 ## Film and manual handoff
 
 When media is present, start with a real keypress. Listen for clipped speech, repeated effects and music masking quieter voices. Check all caption windows against the actual takes. Exercise A → Space halfway through a countdown → K → K. The first Space preserves elapsed time. Wait beyond zero, advance once and confirm one reveal. Test V, C and M, a return from another tab, a rapid backward step while decoding, and repeated restarts. A failed clip should leave a readable presentation. Confirm the last cue holds the action until the speaker leaves it.
+
+Check 2560×1080, 1024×768 and 390×844. Compare both stage and live canvas bounds to all four viewport edges within one CSS pixel. Check controls and copy after rotation. In the gallery press G and search by title, style or model. Use stage3D.poster() in proof mode to capture a transparent illustration without slide text.

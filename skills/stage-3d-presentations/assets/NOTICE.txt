@@ -307,3 +307,21 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Stage Studio presets and presentation code use the Stage MIT license above.
+Kenney 3D models and texture maps by Kenney (https://kenney.nl), CC0 1.0.
+Source mirror https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d
+License https://creativecommons.org/publicdomain/zero/1.0/
+The authoring catalog also indexes Poly Haven (https://polyhaven.com) CC0 assets.
+Source pages are references. The catalog includes no Poly Haven media.
+
+Additional model sources, when used
+LDraw.org parts under CC BY 4.0 or CC BY 2.0 and 4.0 as marked.
+https://library.ldraw.org/ · https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/2.0/
+Curated geometry converted to monochrome meshes. The records retain source
+path, title, creator, license and change history. Use G for model credits.
+Objaverse 1.0 by the Allen Institute for AI, Deitke et al. (2022), ODC-By 1.0.
+https://opendatacommons.org/licenses/by/1-0/
+https://huggingface.co/datasets/codepawl/objaverse-clean-glb
+Models retain individual contributor licenses. Use G for source and credit.
