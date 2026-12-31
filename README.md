@@ -10,6 +10,10 @@ Stage includes a portable [agent skill](skills/stage-3d-presentations/SKILL.md),
 
 ## Choose a design
 
+[The City of the Future · interactive chooser](examples/City-of-the-Future.html) · [Download the HTML](https://github.com/joking-really/stage-3d-presentations/raw/refs/heads/main/examples/City-of-the-Future.html)
+
+Open the downloaded file in a browser to compare five design previews and enter a slide count. The chooser runs locally. Send the selection back to the presenter or agent to build the talk.
+
 Start by asking the user to pick one of five ranked visual options and confirm the length. The suggested length is eight slides unless specified. Wait for the reply before creating the deck. There are 120 authored designs in 12 families covering 2D, WebGL, scrolling landscapes, walking tours, zooming artwork and more. These use shared renderers and some draw on the existing scene presets. See [selection and sources](skills/stage-3d-presentations/references/selection.md).
 
 ```sh
